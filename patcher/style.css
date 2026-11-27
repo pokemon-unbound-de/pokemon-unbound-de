@@ -66,6 +66,7 @@ h1 span { color: var(--accent); }
 #rom-patcher-button-apply:disabled { opacity: .42; cursor: not-allowed; }
 .error-wrap { color: var(--bad); font-size: 12px; min-height: 0; }
 .error-wrap:not(:empty) { margin-bottom: 10px; }
+.error-wrap[hidden] { display: none; }
 .footnote { font-size: 11px; line-height: 1.5; color: var(--muted); margin: 19px 0 0; }
 .hilfe { margin-top: 14px; padding: 12px 14px; border: 1px solid var(--bad); border-radius: 6px; background: rgba(240, 132, 133, 0.08); font-size: 13px; line-height: 1.5; }
 .hilfe[hidden] { display: none; }

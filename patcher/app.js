@@ -18,7 +18,8 @@ const ui = {
   ziel: document.getElementById('ziel'),
   portHinweis: document.getElementById('port-hinweis'),
   feldHinweis: document.getElementById('field-hint'),
-  basisHinweis: document.getElementById('footnote-basis')
+  basisHinweis: document.getElementById('footnote-basis'),
+  libFehler: document.getElementById('rom-patcher-row-error-message')
 };
 const HILFE_ADRESSE = 'neviocore@pokemonunboundde.studio';
 // Gründe ohne exakte Prüfsumme: dafür nur Größenklasse und Spielcode-Familie zählen, keine Prüfsumme (I3 25.11.: keine fremden Hashes)
@@ -65,10 +66,13 @@ function hilfeZeigen(info) {
   ui.hilfeAktion.hidden = true;                  // nur fehlerZeigen blendet den Knopf bei Bedarf ein
   ui.hilfePruefsumme.hidden = true;
   ui.hilfe.hidden = false;
+  // Unsere Erklärung ersetzt die technische Bibliothekszeile („Prüfsumme der Input-ROM stimmt nicht überein“), I8 27.11.
+  ui.libFehler.hidden = true;
 }
 
 function hilfeVerbergen() {
   ui.hilfe.hidden = true;
+  ui.libFehler.hidden = false;                   // Bibliotheksmeldung (z. B. „Fehler beim Entpacken“) wieder zeigen
 }
 
 async function start() {
@@ -83,10 +87,16 @@ async function start() {
     ui.version.textContent = release.version;
     ui.unboundVersion.textContent = release.unboundVersion;
     ui.releaseLink.href = release.releaseUrl;
-    const latestResponse = await fetch('https://api.github.com/repos/pokemon-unbound-de/pokemon-unbound-de/releases/latest', { cache: 'no-store' });
-    if (!latestResponse.ok) throw new Error('Aktuellen GitHub-Release nicht prüfbar');
-    const latest = await latestResponse.json();
-    if (latest.tag_name !== release.version) {
+    // Abgleich mit GitHub nur als Wache gegen einen neueren Release. Ist die API nicht erreichbar (Rate-Limit 60/h je IP,
+    // Schul-/Firmennetz, Blocker), läuft der Patcher mit release.json weiter: Das Ergebnis prüft onpatch ohnehin per MD5.
+    // Nur ein belegt anderer Tag sperrt (I8 27.11., Spieler-Prüfung: vorher sperrte jeder API-Fehler die ganze Seite).
+    let latest = null;
+    try {
+      const latestResponse = await fetch('https://api.github.com/repos/pokemon-unbound-de/pokemon-unbound-de/releases/latest', { cache: 'no-store' });
+      if (latestResponse.ok) latest = await latestResponse.json();
+      else console.warn(`Patch-Seite: GitHub-Release nicht prüfbar (HTTP ${latestResponse.status}), weiter mit release.json`);
+    } catch (_) { console.warn('Patch-Seite: GitHub-Release nicht prüfbar (Netz), weiter mit release.json'); }
+    if (latest && latest.tag_name && latest.tag_name !== release.version) {
       throw new Error(`Neuer Release ${latest.tag_name} erkannt. Patch wird aktualisiert; bitte später erneut laden.`);
     }
     const outputName = `Pokemon_Unbound_${release.unboundVersion}_DE_${release.version}`;
@@ -233,11 +243,23 @@ async function start() {
       if (romGeladen) setStatus('Passender Patch wird geladen …');
       directPatch.href = PATCHES[modus].file;
       directPatch.download = `${PATCHES[modus].outputName}.bps`;
+      bpsBeschriften();
     }
+
+    // I8 27.11. (Spieler-Prüfung): Der Direkt-Download nennt, für welche Basis der BPS ist (vorher immer nur „BPS-Patch“,
+    // Unbound-1.0.1-Nutzer luden den FireRed-Patch und er schlug im Emulator fehl).
+    function bpsBeschriften() {
+      directPatch.textContent = `Nur BPS-Patch direkt herunterladen (für ${WEG_NAME[WEG_VON_MODUS[modus]]}${istPort(modus) ? ', Port-Beta' : ''})`;
+    }
+    bpsBeschriften();
 
     function zielSetzen(neu) {
       ziel = neu;
       for (const radio of ui.ziel.querySelectorAll('input[name=ziel]')) radio.checked = radio.value === neu;
+      // Untertitel im Dateifeld folgt der Auswahl, solange noch keine ROM gewählt ist (vorher blieb „… Unbound EN 1.0.1“ beim Port stehen)
+      if (!romGeladen) {
+        ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1' : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
+      }
     }
 
     function zielGeaendert(neu) {
@@ -339,6 +361,15 @@ async function start() {
         if (vorher) trackEvent('patch-erfolg-nach-fehler', vorher);
       }
     }, patchFireRed);
+    // I8 27.11. (Spieler-Prüfung): Ein ZIP, das sich nicht entpacken lässt, ruft keinen unserer Haken auf. Die Bibliothek
+    // schrieb nur „Fehler beim Entpacken“ und gab den Knopf frei; ein Klick zeigte englisch „Invalid input ROM checksum“.
+    new MutationObserver(() => {
+      if (/Entpacken|unzip/i.test(document.getElementById('rom-patcher-error-message').textContent)) {
+        ui.apply.disabled = true;
+        ui.fileSubtitle.textContent = 'ZIP lässt sich nicht öffnen';
+        setStatus('Diese ZIP-Datei lässt sich nicht öffnen. Bitte entpacke sie zuerst und wähle dann die .gba-Datei.', 'bad');
+      }
+    }).observe(document.getElementById('rom-patcher-error-message'), { childList: true, characterData: true, subtree: true });
     setStatus(port ? 'Bereit. Bitte FireRed (USA) Rev 0, Unbound EN 1.0.1 oder (Port) Unbound EN 2.1.1.1 wählen.'
       : 'Bereit. Bitte FireRed (USA) Rev 0 oder Unbound EN 1.0.1 wählen.');
   } catch (error) {
