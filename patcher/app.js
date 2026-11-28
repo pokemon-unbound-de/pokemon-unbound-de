@@ -22,6 +22,7 @@ const ui = {
   libFehler: document.getElementById('rom-patcher-row-error-message')
 };
 const HILFE_ADRESSE = 'neviocore@pokemonunboundde.studio';
+const GITHUB_FRIST_MS = 5000;   // Frist für den GitHub-Abgleich beim Start (I5 28.11.)
 // Gründe ohne exakte Prüfsumme: dafür nur Größenklasse und Spielcode-Familie zählen, keine Prüfsumme (I3 25.11.: keine fremden Hashes)
 const LERN_GRUENDE = ['unbekannt', 'keine_gba', 'anderes_spiel', 'firered_veraendert', 'firered_sprache', 'unbound2x', 'kopf_kaputt'];
 
@@ -90,12 +91,19 @@ async function start() {
     // Abgleich mit GitHub nur als Wache gegen einen neueren Release. Ist die API nicht erreichbar (Rate-Limit 60/h je IP,
     // Schul-/Firmennetz, Blocker), läuft der Patcher mit release.json weiter: Das Ergebnis prüft onpatch ohnehin per MD5.
     // Nur ein belegt anderer Tag sperrt (I8 27.11., Spieler-Prüfung: vorher sperrte jeder API-Fehler die ganze Seite).
+    // Frist (I5 28.11.): Ein hängender Request oder Antwortkörper darf den Start nicht aufhalten. Der AbortController
+    // bricht fetch und json() gemeinsam nach GITHUB_FRIST_MS ab; dann gilt wie bei jedem API-Fehler release.json.
     let latest = null;
+    const abbruch = new AbortController();
+    const frist = setTimeout(() => abbruch.abort(), GITHUB_FRIST_MS);
     try {
-      const latestResponse = await fetch('https://api.github.com/repos/pokemon-unbound-de/pokemon-unbound-de/releases/latest', { cache: 'no-store' });
+      const latestResponse = await fetch('https://api.github.com/repos/pokemon-unbound-de/pokemon-unbound-de/releases/latest', { cache: 'no-store', signal: abbruch.signal });
       if (latestResponse.ok) latest = await latestResponse.json();
       else console.warn(`Patch-Seite: GitHub-Release nicht prüfbar (HTTP ${latestResponse.status}), weiter mit release.json`);
-    } catch (_) { console.warn('Patch-Seite: GitHub-Release nicht prüfbar (Netz), weiter mit release.json'); }
+    } catch (_) {
+      console.warn(abbruch.signal.aborted ? `Patch-Seite: GitHub-Release nicht prüfbar (keine Antwort in ${GITHUB_FRIST_MS} ms), weiter mit release.json`
+        : 'Patch-Seite: GitHub-Release nicht prüfbar (Netz), weiter mit release.json');
+    } finally { clearTimeout(frist); }
     if (latest && latest.tag_name && latest.tag_name !== release.version) {
       throw new Error(`Neuer Release ${latest.tag_name} erkannt. Patch wird aktualisiert; bitte später erneut laden.`);
     }
