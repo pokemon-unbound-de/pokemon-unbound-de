@@ -126,11 +126,11 @@ Am besten mit: Ort im Spiel + Screenshot + (gern) deinem Textvorschlag.
 
 Alle Screenshots stammen aus der deutschen Übersetzung. Hintergrund zur Arbeitsweise: [Release Notes v0.1](docs/RELEASE_NOTES_v0.1.md).
 
-## Technik: Praxisbericht und Pipeline „Glyphwerk“ (bald öffentlich)
+## Technik: Praxisbericht und Pipeline „Glyphwerk“
 
 Beim Übersetzen eines großen GBA-ROM-Hacks stößt man auf immer dieselben Hürden: zu wenig Freispeicher, Zeiger mitten in Texten, Pixelbreiten, Puffer-Codes. Was bei uns funktioniert hat, mit Zahlen: **[docs/PRAXISBERICHT.md](docs/PRAXISBERICHT.md)** (*GBA ROM translation – lessons learned*) (für andere ROM-Hacker, ohne ROM-Daten und ohne Spieltext).
 
-Die dazugehörige Übersetzungs-Pipeline heißt **Glyphwerk** (GBA ROM Translation Pipeline: Textkodierung, Zeigerscan, Freispeicher, Prüfungen vor dem Build, Test-Bot, Patch-Werkzeug). Sie ist noch **privat** und wird nach der Beta öffentlich. *Glyphwerk, our GBA ROM translation pipeline, will be published after the beta.*
+Die dazugehörige Übersetzungs-Pipeline heißt **Glyphwerk** (GBA ROM Translation Pipeline: Textkodierung, Zeigerscan, Freispeicher, Prüfungen vor dem Build, Test-Bot, Patch-Werkzeug). Sie ist **öffentlich** und quelloffen (MIT-Lizenz): **[github.com/pokemon-unbound-de/glyphwerk](https://github.com/pokemon-unbound-de/glyphwerk)**. Beiträge sind willkommen, Einstiegsaufgaben tragen das Label „good first issue“. *Glyphwerk, our GBA ROM translation pipeline, is open source (MIT): https://github.com/pokemon-unbound-de/glyphwerk*
 
 ## Rechtliches / Legal
 
