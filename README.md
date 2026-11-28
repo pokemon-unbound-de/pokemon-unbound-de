@@ -62,7 +62,7 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 27.11.2026) -->
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 28.11.2026) -->
 - REGRESSION/Rest von #56/#113 in v1.0.0: „A critical hit on Pokémon]!“ EN …
 - Credits & Ende: „Pokémon Unbound Deutsche Edition“; Nevio als Hauptlokalisator … *(behoben, kommt mit dem nächsten Release)*
 - Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) *(eigener Track)*
@@ -140,13 +140,13 @@ Pokémon and Pokémon Unbound are owned by their respective rights holders. This
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 27.11.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 28.11.2026) -->
 ## Fehlerliste – für Interessierte & Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 27.11.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 28.11.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
