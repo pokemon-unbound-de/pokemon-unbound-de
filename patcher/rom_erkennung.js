@@ -24,6 +24,27 @@
       && /^patches\/port_[a-z0-9_]+\.bps$/.test(p.unboundPatch || '') && HEX64.test(p.unboundPatchSha256 || ''));
   }
 
+  /* EN-Speicherfix (I3 28.11. 12:58 P3): wer englisch spielt, bekommt nur den Speicherfix („en-savefix“) auf seine
+     Unbound-EN-ROM, keine Übersetzung. Feature-Flag wie beim Port: nur „bereit“, wenn release.enSavefix.enabled === true
+     UND jeder Weg vollständig und wohlgeformt ist. Live erst nach FF-GRÜN (Di 18:00) und Deploy durch I1.
+     Wege: unbound101 (EN 1.0.1, 16 MB) und port (EN 2.1.1.1, 32 MB), jeweils baseMd5/baseCrc32/outputMd5/patch/patchSha256. */
+  const SAVEFIX_WEGE = ['unbound101', 'port'];
+  function savefixWegOk(w) {
+    return !!(w && HEX32.test(w.baseMd5 || '') && HEX8.test(w.baseCrc32 || '') && HEX32.test(w.outputMd5 || '')
+      && /^patches\/ensavefix_[a-z0-9_]+\.bps$/.test(w.patch || '') && HEX64.test(w.patchSha256 || ''));
+  }
+  function enSavefixBereit(release) {
+    const s = release && release.enSavefix;
+    return !!(s && s.enabled === true && /^en-savefix-v\d+(?:\.\d+){0,2}$/.test(s.tag || '')
+      && s.wege && SAVEFIX_WEGE.every(k => savefixWegOk(s.wege[k])));
+  }
+  /* Welcher Speicherfix-Weg passt zu dieser MD5? -> 'unbound101' | 'port' | null (nur wenn bereit) */
+  function savefixWeg(md5, release) {
+    if (!enSavefixBereit(release)) return null;
+    md5 = (md5 || '').toLowerCase();
+    return SAVEFIX_WEGE.find(k => release.enSavefix.wege[k].baseMd5 === md5) || null;
+  }
+
   function anfang(u8, n) {
     let s = '';
     for (let i = 0; i < Math.min(n, u8 ? u8.length : 0); i++) s += String.fromCharCode(u8[i]);
@@ -63,6 +84,8 @@
     const beide = port ? `${v} (Unbound 1.0.1) und die Port-Beta ${pv} (Unbound 2.1.1.1)` : v;
     const keiner = 'passend: keine unserer Versionen';   // was stattdessen nötig ist, steht im Hilfetext darunter
     switch (info.grund) {
+      case 'savefix_101': return 'Das ist Unbound 1.0.1 englisch, passend: der Speicherfix (Spiel bleibt englisch).';
+      case 'savefix_port': return 'Das ist Unbound 2.1.1.1 englisch, passend: der Speicherfix (Spiel bleibt englisch).';
       case 'firered': return `Das ist FireRed (USA) Rev 0 englisch, passend: ${beide}.`;
       case 'unbound101': return `Das ist Unbound 1.0.1 englisch, passend: ${v}.`;
       case 'port': return `Das ist Unbound 2.1.1.1 englisch, passend: ${pv ? 'Port-Beta ' + pv : 'die Port-Beta (noch nicht freigegeben)'}.`;
@@ -143,6 +166,15 @@
       return { grund: 'bereits_gepatcht', version_de: `die deutsche Port-Beta ${port.version || ''}`.trim(), aktuell: true,
         titel: 'Das ist schon die aktuelle Port-Beta', untertitel: 'Port-Beta DE erkannt',
         text: 'Du musst nichts patchen: spiel einfach weiter.' };
+    }
+    if (enSavefixBereit(release)) {                               // schon englisch mit Speicherfix
+      const w = SAVEFIX_WEGE.find(k => release.enSavefix.wege[k].outputMd5 === md5);
+      if (w) {
+        const name = w === 'port' ? 'Unbound EN 2.1.1.1 mit Speicherfix' : 'Unbound EN 1.0.1 mit Speicherfix';
+        return { grund: 'bereits_gepatcht', version_de: name, aktuell: true,
+          titel: 'Der Speicherfix ist schon drin', untertitel: `${name} erkannt`,
+          text: 'Du musst nichts patchen: spiel einfach weiter.' };
+      }
     }
     const gepatcht = (kennungen.bereits_gepatcht || {})[md5];
     if (gepatcht) {
@@ -253,7 +285,8 @@
     return `mailto:${adresse}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(text)}`;
   }
 
-  const api = { erkenne, headerInfo, hilfeMail, portBereit, dateiArt, bpsQuellCrc, basisSatz, zaehlKennung };
+  const api = { erkenne, headerInfo, hilfeMail, portBereit, enSavefixBereit, savefixWeg, dateiArt, bpsQuellCrc, basisSatz,
+    zaehlKennung };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else global.RomErkennung = api;
 })(typeof window !== 'undefined' ? window : globalThis);
