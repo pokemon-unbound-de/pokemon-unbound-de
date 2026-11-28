@@ -153,7 +153,7 @@ Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKA
 |---|---|
 | v1.0.0 Stable | ✔ veröffentlicht |
 | Pokédex-Einträge offiziell (#117) | eigener Track, schrittweise |
-| Port auf Unbound 2.1.1.1 | offene Beta v2.0.0-beta.2 · Fehler aus der Beta und letzte englische Texte folgen in weiteren Betas |
+| Port auf Unbound 2.1.1.1 | offene Beta v2.0.0-beta.3 · Fehler aus der Beta und die letzten englischen Texte kommen im nächsten Sammelupdate |
 
 ## Mitmachen
 
