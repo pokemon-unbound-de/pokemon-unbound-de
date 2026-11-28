@@ -296,7 +296,9 @@ async function start() {
       for (const radio of ui.ziel.querySelectorAll('input[name=ziel]')) radio.checked = radio.value === neu;
       // Untertitel im Dateifeld folgt der Auswahl, solange noch keine ROM gewählt ist (vorher blieb „… Unbound EN 1.0.1“ beim Port stehen)
       if (!romGeladen) {
-        ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1' : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
+        ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1'
+          : neu === 'ensave' ? 'Unbound EN 1.0.1 oder Unbound EN 2.1.1.1'   // Speicherfix nur für die englischen ROMs
+          : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
       }
     }
 
