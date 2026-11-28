@@ -160,6 +160,7 @@ async function start() {
     let ziel = 'v101';       // Auswahl der Person, nur sichtbar wenn der Port freigegeben ist
     let romGrund = null;     // erkannte Basis der zuletzt gewählten ROM
     let romGeladen = false;
+    let zipKaputt = false;   // gewählte ZIP ließ sich nicht entpacken: Knopf bleibt aus, bis eine neue Datei gewählt ist
 
     if (port) {
       ui.ziel.hidden = false;
@@ -305,6 +306,7 @@ async function start() {
         fehlerGezaehlt = false;
         romGeladen = true;
         romGrund = null;
+        zipKaputt = false;
         hilfeVerbergen();
         trackEvent('rom-gewaehlt');
         ui.fileLabel.textContent = romFile.fileName || ui.fileInput.files[0]?.name || 'ROM ausgewählt';
@@ -373,11 +375,17 @@ async function start() {
     // schrieb nur „Fehler beim Entpacken“ und gab den Knopf frei; ein Klick zeigte englisch „Invalid input ROM checksum“.
     new MutationObserver(() => {
       if (/Entpacken|unzip/i.test(document.getElementById('rom-patcher-error-message').textContent)) {
+        zipKaputt = true;
         ui.apply.disabled = true;
         ui.fileSubtitle.textContent = 'ZIP lässt sich nicht öffnen';
         setStatus('Diese ZIP-Datei lässt sich nicht öffnen. Bitte entpacke sie zuerst und wähle dann die .gba-Datei.', 'bad');
       }
     }).observe(document.getElementById('rom-patcher-error-message'), { childList: true, characterData: true, subtree: true });
+    // Review #62: Ein Wechsel Stable/Port lädt den Patch neu, die Bibliothek ruft dann enableAll() und gibt den Knopf frei,
+    // obwohl die kaputte ZIP noch gewählt ist. Solange zipKaputt gilt, bleibt er aus.
+    new MutationObserver(() => {
+      if (zipKaputt && !ui.apply.disabled) ui.apply.disabled = true;
+    }).observe(ui.apply, { attributes: true, attributeFilter: ['disabled'] });
     setStatus(port ? 'Bereit. Bitte FireRed (USA) Rev 0, Unbound EN 1.0.1 oder (Port) Unbound EN 2.1.1.1 wählen.'
       : 'Bereit. Bitte FireRed (USA) Rev 0 oder Unbound EN 1.0.1 wählen.');
   } catch (error) {
