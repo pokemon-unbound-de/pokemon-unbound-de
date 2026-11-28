@@ -68,6 +68,41 @@ def cached_patch_matches(patch, expected_sha, expected_crc, source_crc=BASE_CRC3
         return False
 
 
+# --- EN-Speicherfix (I3 28.11. 12:58 P3) ---------------------------------------------------------------------------
+# Wer englisch spielt, bekommt nur den Speicherfix auf seine Unbound-EN-ROM. Der Block in release.json wird übernommen
+# (der Sync baut das Manifest sonst neu und würde ihn verwerfen). Standard AUS; live erst nach FF-GRÜN und I1-Deploy.
+# Bei enabled=true prüft der Sync jeden Weg fail-closed: Feldformat, BPS-Datei vorhanden, SHA256, BPS-Quell-CRC = baseCrc32.
+SAVEFIX_WEGE = {"unbound101": UNBOUND_MD5, "port": "9cad8e771940e7f7094d13911552cef0"}
+SAVEFIX_AUS = {"enabled": False, "tag": "en-savefix-v1.0", "wege": {}}
+
+
+def savefix_block(local_block):
+    if not isinstance(local_block, dict):
+        return dict(SAVEFIX_AUS)
+    if local_block.get("enabled") is not True:
+        return {"enabled": False, "tag": str(local_block.get("tag", SAVEFIX_AUS["tag"])),
+                "wege": local_block.get("wege") if isinstance(local_block.get("wege"), dict) else {}}
+    if not re.fullmatch(r"en-savefix-v\d+(?:\.\d+){0,2}", str(local_block.get("tag", ""))):
+        raise ValueError("enSavefix.tag invalid")
+    wege = local_block.get("wege") or {}
+    for name, base_md5 in SAVEFIX_WEGE.items():
+        w = wege.get(name)
+        if not isinstance(w, dict) or w.get("baseMd5") != base_md5:
+            raise ValueError(f"enSavefix.{name}: baseMd5 must be {base_md5}")
+        if not (re.fullmatch(r"[a-f0-9]{8}", w.get("baseCrc32", "")) and re.fullmatch(r"[a-f0-9]{32}", w.get("outputMd5", ""))
+                and re.fullmatch(r"patches/ensavefix_[a-z0-9_]+\.bps", w.get("patch", ""))
+                and re.fullmatch(r"[a-f0-9]{64}", w.get("patchSha256", ""))):
+            raise ValueError(f"enSavefix.{name}: incomplete")
+        path = SITE / w["patch"]
+        if not path.exists():
+            raise ValueError(f"enSavefix.{name}: {w['patch']} missing")
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() != w["patchSha256"]:
+            raise ValueError(f"enSavefix.{name}: patch SHA256 mismatch")
+        verify_bps(data, int(w["baseCrc32"], 16))
+    return local_block
+
+
 # --- Port-Beta (Unbound 2.1.1.1 DE) ------------------------------------------------------------------------------
 # Bei aktiviertem Port lädt der Sync das separate Release mit Prüfsummendatei und zwei BPS.
 # Für port-beta-Tags bindet das eingecheckte Manifest die Freigabe an den geprüften Kandidaten.
@@ -282,9 +317,11 @@ def main():
             weitere.append((info, weitere_block(info, label, pinned_md5, port_info)))
         if weitere:
             port_wanted["weitere"] = [block for _, block in weitere]
+    savefix_wanted = savefix_block(local.get("enSavefix"))
     if manifest_path.exists() and patch_path.exists() and unbound_path.exists():
         local_patch = patch_path.read_bytes()
         same = (local.get("version") == version and local.get("port") == port_wanted
+                and local.get("enSavefix") == savefix_wanted
                 and (port_info is None or port_cached(port_info))
                 and all(port_cached(info, block["fireredPatch"], block["unboundPatch"]) for info, block in weitere)
                 and local.get("unboundVersion") == unbound_version
@@ -340,6 +377,7 @@ def main():
         "checksumsAssetSha256": checksums_sha,
         "releaseUrl": release["html_url"],
         "port": port_wanted,
+        "enSavefix": savefix_wanted,
     }
     port_files = port_patches(port_info) if port_info else []     # nur bei port.enabled; vor dem ersten Schreiben geprüft
     for info, block in weitere:
