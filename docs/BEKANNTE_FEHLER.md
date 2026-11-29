@@ -1,6 +1,6 @@
 # Bekannte Fehler – Pokémon Unbound auf Deutsch
 
-Automatisch erzeugt aus der internen Fehlerliste (Stand 27.11.2026). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus der internen Fehlerliste (Stand 28.11.2026). Nicht von Hand bearbeiten.
 Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#stable-bugs` (Stable 1.0.1) oder `#port-bugs` (Port-Beta 2.1.1.1).
 
 | Nr. | Problem | Status |
@@ -30,9 +30,11 @@ Aus der Fehlerliste des Ports, automatisch erzeugt. Diese Punkte betreffen die P
 
 | Nr. | Problem | Status |
 |---|---|---|
+| PORT-013 | Pokédex A-Z-Liste nicht nach deutschen Namen sortiert, nur 809 von 905 Einträgen numerisch sichtbar: Pokédex, A-Z-Ansicht | offen (P2) |
 | PORT-020 | Namen und Etiketten weichen von der 1.0-Version ab (Mom, Alt): Namensschild, Rivale, Schwierigkeit, Speicherbox-Label | offen (P1) |
 | PORT-021 | Namenseingabe: Tasten englisch (Grafik): Namenseingabe, Tastatur | offen (P2) |
 | PORT-036 | Pokémon-Ruf als Attackenname übersetzt: Eishöhle, Ruf von Sandamer („Schlitzer!“) | offen (P2) |
+| PORT-038 | Entwicklung: Hintergrund zerstört: Entwicklungs-Szene, Hintergrund zerstört | offen (P1) |
 | PORT-045 | Nach Rückgabe des Pakets an Prof. Lärch: NPC erklärt Karte, das X zeigt immer das nächste Ziel (neu in 2.1.1.1, nicht in 1.0.1) | offen (P3) |
 | PORT-052 | Option "Speicherfrage: Ein" fragt vor Kaempfen und Story-Ereignissen nach dem Speichern | offen (P2) |
 | PORT-058 | Pokedex-Eintrag Nebulak: Text links abgeschnitten ("Mit gasartigem Koerper ...") | offen (P1) |
@@ -40,7 +42,7 @@ Aus der Fehlerliste des Ports, automatisch erzeugt. Diese Punkte betreffen die P
 | PORT-065 | Attackenbeschreibung: Punkte von Ä/Ö/Ü in der ersten Zeile ragen über den oberen Rand („Überträgt per Suggestion…“) | offen (P3) |
 | PORT-069 | Pokémon-Werte, Seite Fleißpunkte/IS: Die Etiketten zeigen Textreste („kte:“ in der IS-Zeile, „reme Supernase“ als KP-Etikett, ein Dialogtext als SVe-Etikett). Kein Absturz | offen (P1) |
 | PORT-070 | Trainerklassen-Namen englisch, z. B. in Kampfansagen: „Light of Ruin Leader“, „Light of Ruin Admin“, „Light of Ruin“, „Terror Granbull“, „Black Ferrothorn“, „Science Society“ | offen (P1) |
-| PORT-071 | Item-Meldung: „im Zygarde-Würfel“, gemeint ist der Cube, also der Beutel (EN „in the Cube“) | offen (P2) |
+| PORT-071 | Item-Meldung: „im Zygarde-Würfel“, gemeint ist der Würfel, also der Beutel (EN „in the Cube“) | offen (P2) |
 | PORT-072 | Ruhmeshalle/Trainer-News: „In …, took on …’s … with … and won …!“ englisch | offen (P1) |
 | PORT-073 | Zählung beim Item-Einsatz: „1, 2, and … Poof!“ englisch | offen (P1) |
 | PORT-074 | Kampf: „[Pokémon]’s [Item] hurt [Pokémon]!“ englisch (B5) | offen (P1) |
