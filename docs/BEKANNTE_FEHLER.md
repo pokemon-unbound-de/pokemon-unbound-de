@@ -39,3 +39,40 @@ Aus der Fehlerliste des Ports, automatisch erzeugt. Diese Punkte betreffen die P
 | PORT-084 | Restliste englischer Texte, Teil 2: 40 Texte noch englisch, u. a. „Pearl“, „Honey“, „See…?“, „Glimmer Isle“, „Marlon“, 2× „Battleground“; dazu 13 EasyChat-Wörter | offen (P1) |
 | PORT-097 | Musik bleibt leise, nachdem man die Box über Porygon geöffnet hat | offen (P2) |
 | PORT-098 | Statistik-Scanner, TM/VM-Liste: VM-Nummern heißen noch HM001–HM008 | offen (P1) |
+
+### Behoben, kommt mit dem nächsten Update
+
+In der aktuellen Beta noch vorhanden, im nächsten Update behoben und geprüft. Bitte nicht neu melden.
+
+| Nr. | Problem | Status |
+|---|---|---|
+| PORT-020 | Namen und Etiketten weichen von der 1.0-Version ab (Mom, Alt): Namensschild, Rivale, Schwierigkeit, Speicherbox-Label | behoben, kommt mit dem nächsten Update |
+| PORT-036 | Pokémon-Ruf als Attackenname übersetzt: Eishöhle, Ruf von Sandamer („Schlitzer!“) | behoben, kommt mit dem nächsten Update |
+| PORT-058 | Pokedex-Eintrag Nebulak: Text links abgeschnitten ("Mit gasartigem Koerper ...") | behoben, kommt mit dem nächsten Update |
+| PORT-059 | Pokedex Seite 5/8 (Werte): "HP, Atk, Def, SpA, SpD, Spe" englisch (Nebulak) | behoben, kommt mit dem nächsten Update |
+| PORT-069 | Pokémon-Werte, Seite Fleißpunkte/IS: Die Etiketten zeigen Textreste („kte:“ in der IS-Zeile, „reme Supernase“ als KP-Etikett, ein Dialogtext als SVe-Etikett). Kein Absturz | behoben, kommt mit dem nächsten Update |
+| PORT-070 | Trainerklassen-Namen englisch, z. B. in Kampfansagen: „Light of Ruin Leader“, „Light of Ruin Admin“, „Light of Ruin“, „Terror Granbull“, „Black Ferrothorn“, „Science Society“ | behoben, kommt mit dem nächsten Update |
+| PORT-071 | Item-Meldung: „im Zygarde-Würfel“, gemeint ist der Würfel, also der Beutel (EN „in the Cube“) | behoben, kommt mit dem nächsten Update |
+| PORT-072 | Ruhmeshalle/Trainer-News: „In …, took on …’s … with … and won …!“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-073 | Zählung beim Item-Einsatz: „1, 2, and … Poof!“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-074 | Kampf: „[Pokémon]’s [Item] hurt [Pokémon]!“ englisch (B5) | behoben, kommt mit dem nächsten Update |
+| PORT-075 | Gesang „Shard de Battle! … Yah, yah!“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-076 | Luftballon platzt: „[Pokémon]’s [Item] popped!“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-077 | Aufwecken im Menü: „[Pokémon] woke up.“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-078 | Attacke gelernt: „[Pokémon] learned [Attacke].“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-079 | Mitnahme: „[Pokémon] picked up one [Item]!“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-080 | TM auf ein Pokémon, das die Attacke schon kann: „already knows“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-081 | Statusnamen in Kampfmeldungen (Heilung durch Beere/Fähigkeit): „sleep“, „burn“, „love“, „mental“, „Taunt“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-082 | Wesensliste mit Werten: „Lonely: +Attack -Defense“ und „Relaxed: +Defense -Speed“ englisch, die anderen 23 deutsch | behoben, kommt mit dem nächsten Update |
+| PORT-083 | Restliste englischer Texte, Teil 1: 41 Texte noch englisch, u. a. Abspann-Rollen, Stein-Auswahl, „Bag“, „Exit“, „Cube“, „50/500 COINS“, „Moves“, „Can’t get frostbite.“, Deoxys-Dex | behoben, kommt mit dem nächsten Update |
+| PORT-085 | Typ Unlicht: Tabelle A Platz 17 noch „Dark“, Tabelle B gekürzt „Unlich“ | behoben, kommt mit dem nächsten Update |
+| PORT-086 | 24 Attackennamen #743–766 (Legends Arceus, z. B. „Dire Claw“, „Wave Crash“) englisch | behoben, kommt mit dem nächsten Update |
+| PORT-087 | Neue Schlüsselitems aus 2.1.1.1: „Time Turner“, „Notebook“, „Porta-PC“ englisch | behoben, kommt mit dem nächsten Update |
+| PORT-088 | Beutel-Menü „Wegwerf.“ (EN „Toss“, gekürzt); Vorschlag „Müll“ wie in älteren Spielen | behoben, kommt mit dem nächsten Update |
+| PORT-089 | TM048 heißt „Fähig.tausch“; Vorschlag „Wertewechsel“ (offizieller Name) | behoben, kommt mit dem nächsten Update |
+| PORT-090 | Bandennamen uneinheitlich („Schwarz-[Name]-Bande“, „Schwarze Flambirex“, „Schwarzeber“), Satz „wie es alle der …-Bande besitzen“ holprig | behoben, kommt mit dem nächsten Update |
+| PORT-091 | „Schattenvogt“ (ein Wort) neben „Schatten Rüpel“ im selben Kampf | behoben, kommt mit dem nächsten Update |
+| PORT-093 | Kampfansage: kein neuer Absatz nötig, „Los, [Pokémon]“ in eine Zeile | behoben, kommt mit dem nächsten Update |
+| PORT-094 | Bindestrich als Gedankenstrich, z. B. „Trotzdem danke, [Name] - er war viel stärker …“ | behoben, kommt mit dem nächsten Update |
+| PORT-095 | Pension: „… verbunden. -Pokémon-Pension“ mit Bindestrich vor „Pokémon“ | behoben, kommt mit dem nächsten Update |
+| PORT-096 | Item-Funde einheitlich wie „hat 10x Supertrank gefunden“ | behoben, kommt mit dem nächsten Update |
