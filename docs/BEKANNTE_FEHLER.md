@@ -14,6 +14,7 @@ Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#stable-bugs` (Stabl
 | 146 | MENUEFENSTER_ZU_SCHMAL in 1.0.1 | behoben, kommt mit dem nächsten Release |
 | 148 | Ankauf abgelehnt EN: „Item]? Oh, no. I can't buy that.“ (Laden, Verkaufen … | offen (P2) |
 | 145 | Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes | offen (P3) |
+| 149 | Würfel-Menü: Reststrich neben „Missionslog“ (Grafik- oder Fensterrest; der … | offen (P3) |
 | 60 | Stockwerke EN (B2F, 1F …) → „2. UG, 1. UG, EG, 1. OG, 2. OG …“ global … | folgt im Port (Unbound 2.x) |
 | 137 | EN-Rest „Autumn“ + uneinheitliche Ortsnamen (Fund aus Marias … | folgt im Port (Unbound 2.x) |
 | 17 | Datum DE-Format, Doppelfragen Speichern/Attacke lernen | folgt im Port (Unbound 2.x) |
@@ -39,6 +40,7 @@ Aus der Fehlerliste des Ports, automatisch erzeugt. Diese Punkte betreffen die P
 | PORT-084 | Restliste englischer Texte, Teil 2: 40 Texte noch englisch, u. a. „Pearl“, „Honey“, „See…?“, „Glimmer Isle“, „Marlon“, 2× „Battleground“; dazu 13 EasyChat-Wörter | offen (P1) |
 | PORT-097 | Musik bleibt leise, nachdem man die Box über Porygon geöffnet hat | offen (P2) |
 | PORT-098 | Statistik-Scanner, TM/VM-Liste: VM-Nummern heißen noch HM001–HM008 | offen (P1) |
+| PORT-099 | DexNav: Die Leiste unten zeigt „B Back“ (Grafik im Kachelbild, kein Text) | offen (P3) |
 
 ### Behoben, kommt mit dem nächsten Update
 
