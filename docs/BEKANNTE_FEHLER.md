@@ -37,9 +37,7 @@ Aus der Fehlerliste des Ports, automatisch erzeugt. Diese Punkte betreffen die P
 | PORT-045 | Nach Rückgabe des Pakets an Prof. Lärch: NPC erklärt Karte, das X zeigt immer das nächste Ziel (neu in 2.1.1.1, nicht in 1.0.1) | offen (P3) |
 | PORT-052 | Option "Speicherfrage: Ein" fragt vor Kaempfen und Story-Ereignissen nach dem Speichern | offen (P2) |
 | PORT-065 | Attackenbeschreibung: Punkte von Ä/Ö/Ü in der ersten Zeile ragen über den oberen Rand („Überträgt per Suggestion…“) | offen (P3) |
-| PORT-084 | Restliste englischer Texte, Teil 2: 40 Texte noch englisch, u. a. „Pearl“, „Honey“, „See…?“, „Glimmer Isle“, „Marlon“, 2× „Battleground“; dazu 13 EasyChat-Wörter | offen (P1) |
 | PORT-097 | Musik bleibt leise, nachdem man die Box über Porygon geöffnet hat | offen (P2) |
-| PORT-098 | Statistik-Scanner, TM/VM-Liste: VM-Nummern heißen noch HM001–HM008 | offen (P1) |
 | PORT-099 | DexNav: Die Leiste unten zeigt „B Back“ (Grafik im Kachelbild, kein Text) | offen (P3) |
 
 ### Behoben, kommt mit dem nächsten Update
@@ -67,6 +65,7 @@ In der aktuellen Beta noch vorhanden, im nächsten Update behoben und geprüft. 
 | PORT-081 | Statusnamen in Kampfmeldungen (Heilung durch Beere/Fähigkeit): „sleep“, „burn“, „love“, „mental“, „Taunt“ englisch | behoben, kommt mit dem nächsten Update |
 | PORT-082 | Wesensliste mit Werten: „Lonely: +Attack -Defense“ und „Relaxed: +Defense -Speed“ englisch, die anderen 23 deutsch | behoben, kommt mit dem nächsten Update |
 | PORT-083 | Restliste englischer Texte, Teil 1: 41 Texte noch englisch, u. a. Abspann-Rollen, Stein-Auswahl, „Bag“, „Exit“, „Cube“, „50/500 COINS“, „Moves“, „Can’t get frostbite.“, Deoxys-Dex | behoben, kommt mit dem nächsten Update |
+| PORT-084 | Restliste englischer Texte, Teil 2: 40 Texte noch englisch, u. a. „Pearl“, „Honey“, „See…?“, „Glimmer Isle“, „Marlon“, 2× „Battleground“; dazu 13 EasyChat-Wörter | behoben, kommt mit dem nächsten Update |
 | PORT-085 | Typ Unlicht: Tabelle A Platz 17 noch „Dark“, Tabelle B gekürzt „Unlich“ | behoben, kommt mit dem nächsten Update |
 | PORT-086 | 24 Attackennamen #743–766 (Legends Arceus, z. B. „Dire Claw“, „Wave Crash“) englisch | behoben, kommt mit dem nächsten Update |
 | PORT-087 | Neue Schlüsselitems aus 2.1.1.1: „Time Turner“, „Notebook“, „Porta-PC“ englisch | behoben, kommt mit dem nächsten Update |
@@ -78,3 +77,4 @@ In der aktuellen Beta noch vorhanden, im nächsten Update behoben und geprüft. 
 | PORT-094 | Bindestrich als Gedankenstrich, z. B. „Trotzdem danke, [Name] - er war viel stärker …“ | behoben, kommt mit dem nächsten Update |
 | PORT-095 | Pension: „… verbunden. -Pokémon-Pension“ mit Bindestrich vor „Pokémon“ | behoben, kommt mit dem nächsten Update |
 | PORT-096 | Item-Funde einheitlich wie „hat 10x Supertrank gefunden“ | behoben, kommt mit dem nächsten Update |
+| PORT-098 | Statistik-Scanner, TM/VM-Liste: VM-Nummern heißen noch HM001–HM008 | behoben, kommt mit dem nächsten Update |
