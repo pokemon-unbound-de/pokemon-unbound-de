@@ -23,7 +23,7 @@ body:
       label: Spielversion
       options:
         - Unbound 1.0.1 (aktueller Patch)
-        - Unbound 2.1.1.1 (Port-Vorschau)
+        - Unbound 2.1.1.1 (offene Port-Beta)
         - Weiß ich nicht
     validations:
       required: true
