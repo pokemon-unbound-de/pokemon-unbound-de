@@ -381,7 +381,8 @@ async function start() {
         fehlerZeigen(fehler, '');
         return;
       }
-      const basis = romGrund === 'firered' || romGrund === 'unbound101' || romGrund === 'port' ? romGrund : null;
+      // Review #64: Bei abgeschaltetem Port heisst eine 2.1.1.1-ROM „port_gesperrt“; sie braucht trotzdem den Port-Speicherfix
+      const basis = ['firered', 'unbound101', 'port', 'port_gesperrt'].includes(romGrund) ? romGrund : null;
       const zielModus = (basis && modusFuer(basis)) || (ziel === 'ensave' ? 'savefix_101' : ziel === 'port' ? 'port_firered' : 'firered');
       if (warteAufLinie && zielModus === modus) {   // passender Patch ist schon geladen und geprüft: nur freigeben
         warteAufLinie = false;
