@@ -116,7 +116,7 @@ Am besten mit: Ort im Spiel + Screenshot + (gern) deinem Textvorschlag.
   <img src="docs/screenshots/double-battle-menu-de.png" alt="Pokémon Unbound Deutsch – Doppelkampf-Menü (German double battle menu)" width="320">
 </p>
 <p align="center">
-  <img src="docs/screenshots/07_dialog_individuelle_staerken.png" alt="Pokémon Unbound Deutsch – NPC erklärt Individuelle Stärken (German NPC dialogue)" width="320">
+  <img src="docs/screenshots/mother-father-proud-de.png" alt="Pokémon Unbound Deutsch – Gespräch mit der Mutter (German NPC dialogue)" width="320">
   <img src="docs/screenshots/14_trainerpass.png" alt="Pokémon Unbound Deutsch – Trainerpass (German trainer card)" width="320">
 </p>
 <p align="center">
