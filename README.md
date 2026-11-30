@@ -67,7 +67,7 @@ Offene Fehler, die wir schon kennen:
 - Datum DE-Format, Doppelfragen Speichern/Attacke lernen
 - Stockwerke EN (B2F, 1F …) → „2. UG, 1. UG, EG, 1. OG, 2. OG …“ global …
 - Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) *(eigener Track)*
-- Feature Port: Link-Kampf reparieren (FR-Routine beschädigt, laut Leitplanke …
+- Feature Port: Link-Kampf reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - „Poké Mart“ in Texten + Schild-Tileset („MARKT“)
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes

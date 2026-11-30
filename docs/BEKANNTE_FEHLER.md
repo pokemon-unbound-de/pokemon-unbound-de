@@ -1,6 +1,6 @@
 # Bekannte Fehler – Pokémon Unbound auf Deutsch
 
-Automatisch erzeugt aus der internen Fehlerliste (Stand 30.11.2026). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus unserer Fehlerliste (Stand 30.11.2026). Nicht von Hand bearbeiten.
 Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#stable-bugs` (Stable 1.0.1) oder `#port-bugs` (Port 2.1.1.1).
 
 | Nr. | Problem | Status |
@@ -9,7 +9,7 @@ Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#stable-bugs` (Stabl
 | 17 | Datum DE-Format, Doppelfragen Speichern/Attacke lernen | offen (P2) |
 | 24 | Kampf-Intro „Arenaleiter“ bei Frauen (+ Thronfolgerin, Ass-Trainerin) | offen (P2) |
 | 117 | Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) | eigener Track |
-| 132 | Feature Port: Link-Kampf reparieren (FR-Routine beschädigt, laut Leitplanke … | offen (P2) |
+| 132 | Feature Port: Link-Kampf reparieren (FR-Routine beschädigt) | offen (P2) |
 | 142 | Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt | eigener Track |
 | 69 | „Poké Mart“ in Texten + Schild-Tileset („MARKT“) | offen (P3) |
 | 145 | Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes | offen (P3) |
@@ -27,11 +27,10 @@ Aus der Fehlerliste des Ports, automatisch erzeugt. Diese Punkte betreffen den P
 | PORT-013 | Pokédex A-Z-Liste nicht nach deutschen Namen sortiert, nur 809 von 905 Einträgen numerisch sichtbar: Pokédex, A-Z-Ansicht | offen (P2) |
 | PORT-021 | Namenseingabe: Tasten englisch (Grafik): Namenseingabe, Tastatur | offen (P2) |
 | PORT-055 | MARKT-Schild: Buchstaben haben verschiedene Farben | offen (P2) |
-| PORT-062 | MARKT-Schild auf der Karte uneinheitlich: an manchen Orten zu eng, an anderen richtig, aber blau; bei der blauen Variante ragt das „T“ heraus. Blau darf bleiben (Nevio), das T muss ins Schild | offen (P1) |
+| PORT-062 | MARKT-Schild auf der Karte uneinheitlich: an manchen Orten zu eng, an anderen richtig, aber blau; bei der blauen Variante ragt das „T“ heraus | offen (P1) |
 | PORT-065 | Attackenbeschreibung: Punkte von Ä/Ö/Ü in der ersten Zeile ragen über den oberen Rand („Überträgt per Suggestion…“) | offen (P3) |
 | PORT-097 | Musik bleibt leise, nachdem man die Box über Porygon geöffnet hat | offen (P2) |
 | PORT-099 | DexNav: Die Leiste unten zeigt „B Back“ (Grafik im Kachelbild, kein Text) | offen (P3) |
-| PORT-100 | Trainerklasse heißt im Port „Terror-Granbull“, in der Stable „Schreckliche Granbull“ | offen (P3) |
 | PORT-101 | Drei Textverbesserungen aus der Dialogwerkstatt: „deinem Klebekörper“, „flackern“, „unterwegs zu sein“ | offen (P3) |
 
 ### Behoben in rc.1
@@ -56,9 +55,9 @@ Mit dem Update port-v2.0.0-rc.1 behoben und geprüft. Hast du den Fehler noch, p
 | PORT-048 | PC-Box, Ansicht Team: Knopf "CANCEL" englisch (Box sonst schon mit DE-Grafiken) | behoben in rc.1 |
 | PORT-049 | PC-Box: "Merk" statt "Markieren" | behoben in rc.1 |
 | PORT-050 | PC-Box, Markieren-Menue: "CANCEL" englisch | behoben in rc.1 |
-| PORT-051 | Optionen/Allgemein: Erklaerung zu "Speicherfrage" ("Fragt oft nach dem Speichern.") von Nevio angestrichen | behoben in rc.1 |
+| PORT-051 | Optionen: Erklärung zur „Speicherfrage“ („Fragt oft nach dem Speichern.“) unklar formuliert | behoben in rc.1 |
 | PORT-053 | Pokedex-Eintrag: "Nr.447Riolu" statt "Nr. 447 Riolu" (Kopfzeile aller Eintraege) | behoben in rc.1 |
-| PORT-054 | wie PORT-044 (wieder offen): Beta : Startmenue zeigt weiter "Pokemon-Liste" (QS ROT, Nevio bestaetigt) | behoben in rc.1 |
+| PORT-054 | Startmenü zeigt wieder „Pokémon-Liste“ (wie PORT-044) | behoben in rc.1 |
 | PORT-056 | Tonoptionen "Staedtemusik": Werteliste teils englisch, teils deutsch (beim Durchschalten) | behoben in rc.1 |
 | PORT-057 | Wildkampf, Faehigkeit Schnueffler (Frisk): "Knarksel and found its Trank!" | behoben in rc.1 |
 | PORT-058 | Pokedex-Eintrag Nebulak: Text links abgeschnitten ("Mit gasartigem Koerper ...") | behoben in rc.1 |
@@ -101,6 +100,5 @@ Geprüft: Diese Punkte verhalten sich wie im englischen Original, sind im Spiel 
 | PORT-014 | Frage und Warnung zur düsteren Story-Version englisch: Spielstart, Auswahl der Story-Version | kein Fehler der Übersetzung |
 | PORT-028 | Zeichen in „No$GBA“ falsch dargestellt: Intro, Emulatorfrage („No$GBA“ zeigt falsches Zeichen) | kein Fehler der Übersetzung |
 | PORT-045 | Nach Rückgabe des Pakets an Prof. Lärch: NPC erklärt Karte, das X zeigt immer das nächste Ziel (neu in 2.1.1.1, nicht in 1.0.1) | kein Fehler der Übersetzung |
-| PORT-046 | Cheat-Liste für Nevio (2.1.1.1-Port und 1.0.1, Delta/mGBA): XP, Sonderbonbon, Geld, durch Wände, Reihenfolge, sicher/Experiment, vorher speichern | kein Fehler der Übersetzung |
 | PORT-052 | Option "Speicherfrage: Ein" fragt vor Kaempfen und Story-Ereignissen nach dem Speichern | kein Fehler der Übersetzung |
 | PORT-092 | Kürzel FP/IS irritieren (bekannt als EVs/DVs) | kein Fehler der Übersetzung |
