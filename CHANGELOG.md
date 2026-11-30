@@ -1,5 +1,91 @@
 # Pokémon Unbound auf Deutsch – Änderungsprotokoll
 
+## v1.0.1 (2026-11-30)
+
+**Build:** `6f154856d2bbca423cae867f410a475f` (SHA-256 `4434d16041866cb8da52493eb6d041d02143cb7ef583a218900a12167f0e7046`) · **Patches:** `pokemon_unbound_de_v1.0.1_von_firered_usa.bps` (Hauptweg, FireRed USA Rev 0) oder `pokemon_unbound_de_v1.0.1.bps` (Unbound EN v1.0.1) · Prüfsummen: `MD5.txt`, `PRUEFSUMMEN.txt`
+
+Unbound-Basis: 1.0.1 · Dein Spielstand bleibt gültig. **Sichere ihn trotzdem vor dem Update.**
+
+### Neu in v1.0.1
+- **Speicherfehler aus dem Original:** Das Update kann zusätzliche Spielstanddaten wiederherstellen, wenn das Speichern unterbrochen wurde. In unseren Tests blieben die Pokéball-Tasche und die DexNav-Suchstufen erhalten. Speichere nach dem Update einmal vollständig. Lass jeden Speichervorgang zu Ende laufen. Besonders nach der Ruhmeshalle gibt es Fälle, in denen der Schutz noch nicht nachgewiesen ist. Den ursprünglichen Fehler konnten wir auch in der englischen Originalfassung von Pokémon Unbound nachstellen.
+
+**Weitere englische Texte übersetzt**, unter anderem:
+- „Volltreffer“ im Doppelkampf, wenn nur ein Ziel getroffen wird
+- Ankauf abgelehnt im Laden („Oh nein. Das kann ich nicht kaufen.“)
+- Ei und Eier statt Egg/Eggs, Brutort auf der Statusseite
+- Attacke erlernt, vergessen und schon bekannt („… kennt bereits …“)
+- Kampfmeldungen: Luftballon platzt, Item verletzt, „… wurde besiegt!“, Statusnamen bei der Heilung (Schlaf, Brand, Frost, Anziehung, Psyche, Verhöhner)
+- Item-Zählung „1, 2 und … Schwupps!“, Trainerpass, Ruhmeshalle („Nr.“)
+- Die FP/IS-Anzeige zeigt deutsche Kürzel (KP, Ang, Ver, Ini, SAn, SVe)
+- Klasse „Wissenschafts-Syndikat“, Ruf „Sandamer!“, Perle, Honig
+
+- Einheitlicher Stil nach euren Meldungen: der Würfel heißt überall Würfel, Mengen als „3× Trank“, „Müll“ im Beutel, „Wertewechsel“, „die Schwarzen Flambirex“, Erfahrungspunkte als „E.-Punkte“, Zeilenumbrüche wie im Original.
+
+### Bekannt
+[docs/BEKANNTE_FEHLER.md](https://github.com/pokemon-unbound-de/pokemon-unbound-de/blob/main/docs/BEKANNTE_FEHLER.md), erzeugt aus unserer Fehlerliste.
+
+### Installation
+Im Browser: https://patch.pokemonunboundde.studio/ (Auswahl „Stable“). Oder die `.bps` aus diesem Release auf deine eigene ROM anwenden und mit `MD5.txt` prüfen. **Keine ROMs hier.** Spielstände von 1.0.1 und 2.1.1.1 sind untereinander nicht kompatibel.
+
+### Fehler melden
+Discord-Forum `#stable-bugs`, ein Thread pro Fund mit Ort und Screenshot: https://discord.gg/fSkhHppgcv
+
+### Glyphwerk
+Die Übersetzung entsteht mit Glyphwerk, unserem offenen Werkzeug für GBA-Übersetzungen, bei dem jeder mitmachen kann: https://github.com/pokemon-unbound-de/glyphwerk
+
+### Credits
+
+Pokémon Unbound ist das Originalprojekt von Skeli und Team. KI-Werkzeuge unterstützten das Übersetzungs- und Prüfteam.
+
+### Team
+- **Nevio**: Hauptlokalisator und Entwickler der Edition
+- **Maria**: Prüftools und Kanonliste entwickelt
+- **Vegetarox**: Dialogwerkstatt entwickelt und Oberfläche gestaltet
+
+### Tests und Meldungen
+- **Amirez**: Rivalenton und Grafikfehler gemeldet
+- **Aritel**: Postgame-Spielstand zum Nachtesten bereitgestellt
+- **BaneJoker (Felix)**: Englische Passagen nach Kampf gemeldet
+- **koterbrechen**: Kampfansagen und Siegprämien lektoriert
+- **DMkiller**: Spielstände geliefert und Portfehler gemeldet
+- **Eneru**: Spielstände und Kampftextvorschläge geliefert
+- **erwaxfizzle**: Englische Level-up-Werte mit Bild gemeldet
+- **Exilsaarländer**: Werkstattkarten geprüft und verbessert
+- **Fletcher Mops**: Menüs, Grafiken und Dialoge getestet
+- **Katsuno221**: Kompatibilität auf K40 Max geprüft
+- **Luca**: Lesefluss und Wortwahl geprüft
+- **ScalyOH**: Gemischte Kampftexte und Ei-Texte gemeldet
+- **Zottel // xILuucky**: Speicherstandproblem auf Pizza Boy gemeldet
+- **Zwiebeleis**: Deutsche Beta auf Anbernic getestet
+
+### Grafik
+- **𝕃𝕖𝕚𝕥𝕡𝕝𝕒𝕟𝕜𝕖**: Deutsche Grafiken und Tilemaps geliefert
+- **Misa**: NSE-Grafikbearbeitung und Zusammenarbeit angeregt
+
+### Werkzeuge
+- **Antony (gba_translator)**: Sprite-Inventar und Bearbeitungsworkflow bereitgestellt
+- **Complete FireRed Upgrade (CFRU)**: FireRed-Engine und Kampfsystem bereitgestellt
+- **pret/pokefirered**: FireRed-Dekompilierung als technische Referenz
+- **Floating IPS (Flips)**: BPS-Patches erzeugt und geprüft
+- **Marc Robledo (Rom Patcher JS)**: BPS-Patcher für den Browser
+- **mGBA-Team**: Emulator für automatisierte Laufzeitprüfungen
+
+### Dank
+- **Skeli und Team**: Originalspiel Pokémon Unbound entwickelt
+- **PokéWiki**: Deutsche Pokémon-Terminologie als Referenz
+- **Bulbapedia**: Pokémon-Begriffe und Mechaniken nachgeschlagen
+- **Temu Joker**: Cheat-Liste für das Projekt vorgeschlagen
+
+Danke an alle Tester und die ganze Community.
+
+---
+
+**English summary.** German translation of Pokémon Unbound 1.0.1, update v1.0.1. Your save stays valid, but back it up first. This update translates the remaining English texts we know of (for example critical hits in double battles, the shop refusing to buy an item, Egg/Eggs, learning and forgetting moves, several battle messages) and smooths many texts. **Better protection when a save is interrupted:** the update can recover additional save data if saving was interrupted. In our tests, the Poké Ball pocket and the DexNav search levels were kept. Save once completely after updating, and always let saving finish. Especially after the Hall of Fame, there are cases where the protection has not been proven yet. We were also able to reproduce the original bug in the original English version of Pokémon Unbound.
+Patch in your browser with your own ROM: https://patch.pokemonunboundde.studio/ (choose "Stable"). No ROMs here. Checksums: `MD5.txt`, `PRUEFSUMMEN.txt`.
+Bug reports: Discord forum `#stable-bugs`, one thread per find with location and screenshot: https://discord.gg/fSkhHppgcv
+Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/pokemon-unbound-de/glyphwerk
+Pokémon Unbound is the original project by Skeli and team. AI tools supported the translation and review team.
+
 ## v1.0.0 (2026-11-25)
 
 **Build:** `155aba19258e1f7ccd00264961b643ee` (SHA-256 `6b37597a1223bd12e4224c7cdb7adfec65c1df0f2a07485be31d98822ba3e455`) · **Patches:** `pokemon_unbound_de_v1.0.0_von_firered_usa.bps` (Hauptweg, FireRed USA Rev 0) oder `pokemon_unbound_de_v1.0.0.bps` (Unbound EN v1.0.1) · Prüfsummen: `MD5.txt`
