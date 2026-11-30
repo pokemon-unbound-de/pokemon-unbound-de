@@ -63,17 +63,17 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 Offene Fehler, die wir schon kennen:
 
 <!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 30.11.2026) -->
-- REGRESSION/Rest von #56/#113 in v1.0.0: „A critical hit on Pokémon]!“ EN …
-- Credits & Ende: „Pokémon Unbound Deutsche Edition“; Nevio als Hauptlokalisator … *(behoben, kommt mit dem nächsten Release)*
+- Kampf-Intro „Arenaleiter“ bei Frauen (+ Thronfolgerin, Ass-Trainerin)
+- Datum DE-Format, Doppelfragen Speichern/Attacke lernen
+- Stockwerke EN (B2F, 1F …) → „2. UG, 1. UG, EG, 1. OG, 2. OG …“ global …
 - Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) *(eigener Track)*
-- Kanon-Abweichungen Items/Attacken (z. B. Glare „Giftblick“ ≠ „Schlangenblick“, …
+- Feature Port: Link-Kampf reparieren (FR-Routine beschädigt, laut Leitplanke …
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
-- Port: Kampf-Healthboxen zerrupft (Oberkante der Namen abgeschnitten, Level … *(behoben, kommt mit dem nächsten Release)*
-- MENUEFENSTER_ZU_SCHMAL in 1.0.1 *(behoben, kommt mit dem nächsten Release)*
-- Ankauf abgelehnt EN: „Item]? Oh, no. I can't buy that.“ (Laden, Verkaufen …
+- „Poké Mart“ in Texten + Schild-Tileset („MARKT“)
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
 - Würfel-Menü: Reststrich neben „Missionslog“ (Grafik- oder Fensterrest; der …
-- … und 9 weitere – komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
+- Spieler-Pronomen dort, wo das Original nicht verzweigt (13 neutrale Texte) *(folgt mit dem Port 2.1.1.1)*
+- … und 2 weitere – komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
 <!-- BEKANNT:ENDE -->
 
 Was sich mit jeder Version geändert hat, steht im [CHANGELOG](CHANGELOG.md). Bereits gemeldete Fehler: angehefteter Beitrag „📌 Bekannte Fehler“ in `#bekannte-fehler` auf Discord.
