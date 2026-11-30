@@ -139,15 +139,30 @@ async function start() {
       inputCrc32: parseInt(port.baseCrc32, 16),
       outputName: portName
     } : null;
-    const PATCHES = { firered: patchFireRed, unbound: patchUnbound, port_firered: patchPortFireRed, port_unbound: patchPortUnbound };
-    const ERKANNT = { firered: 'FireRed Rev 0 erkannt', unbound: 'Unbound EN 1.0.1 erkannt', port_firered: 'FireRed Rev 0 erkannt', port_unbound: 'Unbound EN 2.1.1.1 erkannt' };
-    const BASIS_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound101', port_unbound: 'port' };
+    // EN-Speicherfix (I3 28.11. 12:58 P3): Unbound EN bleibt englisch, bekommt nur den Speicherfix. Feature-Flag, Standard AUS.
+    const savefix = RomErkennung.enSavefixBereit(release) ? release.enSavefix : null;
+    const SAVEFIX_EN = { unbound101: '1.0.1', port: '2.1.1.1' };
+    const savefixPatch = w => savefix ? {
+      file: `${savefix.wege[w].patch}?sha=${savefix.wege[w].patchSha256.slice(0, 12)}`,
+      name: `Speicherfix ${savefix.tag} für Unbound EN ${SAVEFIX_EN[w]} (bleibt englisch)`,
+      inputMd5: savefix.wege[w].baseMd5,
+      inputCrc32: parseInt(savefix.wege[w].baseCrc32, 16),
+      outputName: `Pokemon_Unbound_${SAVEFIX_EN[w]}_EN_${savefix.tag}`
+    } : null;
+    const PATCHES = { firered: patchFireRed, unbound: patchUnbound, port_firered: patchPortFireRed, port_unbound: patchPortUnbound,
+      savefix_101: savefixPatch('unbound101'), savefix_port: savefixPatch('port') };
+    const ERKANNT = { firered: 'FireRed Rev 0 erkannt', unbound: 'Unbound EN 1.0.1 erkannt', port_firered: 'FireRed Rev 0 erkannt', port_unbound: 'Unbound EN 2.1.1.1 erkannt',
+      savefix_101: 'Unbound EN 1.0.1 erkannt', savefix_port: 'Unbound EN 2.1.1.1 erkannt' };
+    const BASIS_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound101', port_unbound: 'port',
+      savefix_101: 'unbound101', savefix_port: 'port' };
     const istPort = m => m === 'port_firered' || m === 'port_unbound';
-    const versionVon = m => istPort(m) ? `Port ${port.version}` : release.version;
+    const istSavefix = m => m === 'savefix_101' || m === 'savefix_port';
+    const savefixWegVon = m => m === 'savefix_port' ? 'port' : 'unbound101';
+    const versionVon = m => istSavefix(m) ? `Speicherfix ${savefix.tag}` : istPort(m) ? `Port ${port.version}` : release.version;
     // Zählname = Release-Tag (I8 25.11.): statistik.py sucht „patch-erfolg-<tag_name>“; „Port-2.0.0-beta.2“ fand es nie (Port-Erfolge = 0)
     const portTag = port && /^port-[A-Za-z0-9._-]+$/.test(port.tag || '') ? port.tag : (port ? `port-v${port.version}` : '');
-    const tagVon = m => istPort(m) ? portTag : release.version;
-    const zielTag = () => ziel === 'port' && port ? portTag : release.version;
+    const tagVon = m => istSavefix(m) ? savefix.tag : istPort(m) ? portTag : release.version;
+    const zielTag = () => ziel === 'ensave' && savefix ? savefix.tag : ziel === 'port' && port ? portTag : release.version;
     // Ein Weg für alle Fehler (Basis und Ergebnis, Review I5 25.11.): Grund allein (kompatibel) und Grund + aktiver Release-Tag.
     // Form „fehler-<grund>-<tag>“: der Grund hat kein „-“, der Rest ist genau der tag_name (statistik.py ordnet je Release zu).
     function fehlerZaehlen(grund, tag) {
@@ -172,6 +187,13 @@ async function start() {
       ui.portHinweis.hidden = false;
     }
 
+    // Auswahl: „Port“ nur bei freigegebenem Port, „Englisch bleiben: nur Speicherfix“ nur bei freigegebenem Speicherfix
+    const zielPort = document.getElementById('ziel-port'), zielEnsave = document.getElementById('ziel-ensave');
+    if (zielPort) zielPort.hidden = !port;
+    if (zielEnsave) zielEnsave.hidden = !savefix;
+    if (savefix) ui.ziel.hidden = false;
+    const mitWahl = !!(port || savefix);
+
     const directPatch = document.getElementById('bps-direct');
     directPatch.href = patchFireRed.file;
     directPatch.download = `${outputName}.bps`;
@@ -180,6 +202,8 @@ async function start() {
 
     // welcher Patch passt zu (erkannter Basis, Auswahl)? null = passt nicht
     function modusFuer(grund) {
+      // 2.1.1.1 ist auch ohne freigegebenen Port („port_gesperrt“) die Basis des Speicherfixes
+      if (ziel === 'ensave') return grund === 'unbound101' ? 'savefix_101' : (grund === 'port' || grund === 'port_gesperrt') ? 'savefix_port' : null;
       if (grund === 'port') return 'port_unbound';
       if (grund === 'firered') return ziel === 'port' ? 'port_firered' : 'firered';
       if (grund === 'unbound101') return ziel === 'port' || !patchUnbound ? null : 'unbound';
@@ -188,6 +212,11 @@ async function start() {
 
     // Linie verwechselt (I3 25.11.): der Satz nennt, was die ROM ist und welche Version dazu passt
     function falscheBasis() {
+      if (ziel === 'ensave' && romGrund === 'firered') {
+        return { grund: 'savefix_falsche_basis', satz: RomErkennung.basisSatz({ grund: 'firered' }, release),
+          titel: 'Der Speicherfix braucht eine englische Unbound-ROM', untertitel: 'FireRed Rev 0 erkannt',
+          text: 'Den Speicherfix gibt es für Unbound EN 1.0.1 und Unbound EN 2.1.1.1. Mit FireRed (USA) Rev 0 wähle oben eine deutsche Version.' };
+      }
       if (romGrund === 'unbound101' && ziel === 'port') {
         return { grund: 'port_falsche_basis', satz: RomErkennung.basisSatz({ grund: 'unbound101' }, release),
           titel: 'Falsche Linie: diese ROM passt zu Unbound 1.0.1, nicht zum Port', untertitel: 'Unbound EN 1.0.1 erkannt',
@@ -204,7 +233,8 @@ async function start() {
     // GOLD-Liste I5 Nr. 1: erwartete Quell-CRC32 aus dem BPS neben der CRC32 der gewählten Datei (nur Anzeige, nichts wird gesendet).
     // Der gerade geladene Patch wird aus dem Browser-Cache gelesen (Rom Patcher hat ihn eben geholt), seine Fußzeile ist die Quelle.
     // Die übrigen Wege kommen aus release.json; der Deploy (sync_release.py, verify_bps) bricht ab, wenn sie nicht zur BPS-Fußzeile passen.
-    const WEG_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound', port_unbound: 'port' };
+    const WEG_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound', port_unbound: 'port',
+      savefix_101: 'unbound', savefix_port: 'port' };
     const WEG_NAME = { firered: 'FireRed Rev 0', unbound: 'Unbound EN 1.0.1', port: 'Unbound EN 2.1.1.1' };
     const quellCrc = { firered: release.baseCrc32, unbound: patchUnbound ? release.unboundBaseCrc32 : null, port: port ? port.baseCrc32 : null };
     const ausBps = {};
@@ -267,12 +297,14 @@ async function start() {
       for (const radio of ui.ziel.querySelectorAll('input[name=ziel]')) radio.checked = radio.value === neu;
       // Untertitel im Dateifeld folgt der Auswahl, solange noch keine ROM gewählt ist (vorher blieb „… Unbound EN 1.0.1“ beim Port stehen)
       if (!romGeladen) {
-        ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1' : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
+        ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1'
+          : neu === 'ensave' ? 'Unbound EN 1.0.1 oder Unbound EN 2.1.1.1'   // Speicherfix nur für die englischen ROMs
+          : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
       }
     }
 
     function zielGeaendert(neu) {
-      if (!port || neu === ziel) return;
+      if (!mitWahl || neu === ziel) return;
       const vorher = ziel;
       zielSetzen(neu);
       hilfeVerbergen();
@@ -282,19 +314,22 @@ async function start() {
         fehlerZeigen(fehler, '');
         return;
       }
-      const basis = romGrund === 'firered' || romGrund === 'unbound101' || romGrund === 'port' ? romGrund : null;
+      // Review #64: Bei abgeschaltetem Port heisst eine 2.1.1.1-ROM „port_gesperrt“; sie braucht trotzdem den Port-Speicherfix
+      const basis = ['firered', 'unbound101', 'port', 'port_gesperrt'].includes(romGrund) ? romGrund : null;
       try {
-        patchWaehlen((basis && modusFuer(basis)) || (ziel === 'port' ? 'port_firered' : 'firered'));
+        patchWaehlen((basis && modusFuer(basis)) || (ziel === 'ensave' ? 'savefix_101' : ziel === 'port' ? 'port_firered' : 'firered'));
       } catch (_) {
         zielSetzen(vorher);
         setStatus('Der Patch lädt noch – bitte kurz warten und dann erneut wählen.', 'bad');
       }
     }
 
-    if (port) {
+    if (mitWahl) {
       for (const radio of ui.ziel.querySelectorAll('input[name=ziel]')) {
         radio.addEventListener('change', () => zielGeaendert(radio.value));
       }
+    }
+    if (port) {
       // Unbound 2.x erkannt: ein Klick stellt oben auf „Port-Beta“ um (eigene Entscheidung der Person, nichts automatisch)
       ui.hilfeAktion.addEventListener('click', () => zielGeaendert('port'));
     }
@@ -320,6 +355,11 @@ async function start() {
           hilfeVerbergen();
           romGrund = BASIS_VON_MODUS[modus];
           ui.fileSubtitle.textContent = ERKANNT[modus];
+          if (istSavefix(modus)) {
+            const satz = RomErkennung.basisSatz({ grund: modus === 'savefix_port' ? 'savefix_port' : 'savefix_101' }, release);
+            setStatus(`${satz} Bereit für den Speicherfix ${savefix.tag}.`, 'good');
+            return;
+          }
           const satz = RomErkennung.basisSatz({ grund: romGrund }, release);
           setStatus(`${satz} ${istPort(modus) ? `Bereit für die Port-Beta ${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
           return;
@@ -329,7 +369,7 @@ async function start() {
         const dateiname = romFile.fileName || ui.fileInput.files[0]?.name || '';
         const info = RomErkennung.erkenne(md5, romFile.fileSize, romFile._u8array, release, kennungen, dateiname);
         romGrund = info.grund;
-        if (info.grund === 'port') zielSetzen('port');          // 2.1.1.1 passt nur zum Port: Auswahl folgt der ROM
+        if (info.grund === 'port' && ziel !== 'ensave') zielSetzen('port');   // 2.1.1.1 passt nur zum Port (außer Speicherfix)
         // automatisch den passenden Patch nehmen (Unbound EN 1.0.1 / FireRed Rev 0 / Port); höchstens ein Wechsel je ROM
         const gewuenscht = modusFuer(info.grund);
         if (!wechsel && gewuenscht && gewuenscht !== modus) {
@@ -351,7 +391,8 @@ async function start() {
       },
       onpatch(romFile) {
         const hash = romFile.hashMD5().toLowerCase();
-        const erwartet = istPort(modus) ? port.outputMd5 : release.outputMd5;
+        const erwartet = istSavefix(modus) ? savefix.wege[savefixWegVon(modus)].outputMd5
+          : istPort(modus) ? port.outputMd5 : release.outputMd5;
         if (hash !== erwartet) {
           fehlerZaehlen('ergebnis', tagVon(modus));
           const info = { grund: 'ergebnis', titel: 'Ergebnis weicht ab',

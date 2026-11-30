@@ -31,5 +31,10 @@
     "unboundPatchSha256": "6bd23ac2c80c013804c84d34ab41c9db3668e94c04ddf77530c1517e32be1e7b",
     "checksumsAssetSha256": "4d81fb6e75d52de7de5b942107743d6182871dc654d49c28f8ca0eeaac8bef34",
     "releaseUrl": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0-beta.3"
+  },
+  "enSavefix": {
+    "enabled": false,
+    "tag": "en-savefix-v1.0",
+    "wege": {}
   }
 }
