@@ -9,7 +9,7 @@
 ## 1. Hauptweg: Patch-Seite (Browser – PC, Handy, Tablet)
 
 Öffne die **[Patch-Seite](https://pokemon-unbound-de.github.io/pokemon-unbound-de/)**, wähle deine eigene **Pokémon FireRed (USA), Rev 0** und tippe auf **Deutsche ROM erstellen**.
-Die Seite prüft deine ROM, wendet immer den Patch der **neuesten Version** an (Stable v1.0.1 für Unbound 1.0.1; für den Port oben „Port Unbound 2.1.1.1 DE“ wählen) und kontrolliert die fertige ROM per Prüfsumme, bevor sie heruntergeladen wird.
+Die Seite prüft deine ROM, wendet immer den Patch der **neuesten Version** an (Stable v1.0.2 für Unbound 1.0.1 oder den Port für Unbound 2.1.1.1; bei einer Unbound-ROM wählt die Seite die Version selbst, bei FireRed wählst du oben „Stable“ oder „Port“) und kontrolliert die fertige ROM per Prüfsumme, bevor sie heruntergeladen wird.
 Deine ROM wird dabei nur in deinem Browser verarbeitet und **nicht hochgeladen**.
 
 FireRed **Rev 1**, die europäische/deutsche „Feuerrote Edition“ oder eine bereits gepatchte ROM werden abgelehnt.

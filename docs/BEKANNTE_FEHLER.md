@@ -1,17 +1,14 @@
 # Bekannte Fehler – Pokémon Unbound auf Deutsch
 
-Automatisch erzeugt aus unserer Fehlerliste (Stand 30.11.2026). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus unserer Fehlerliste (Stand 01.12.2026). Nicht von Hand bearbeiten.
 Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#stable-bugs` (Stable 1.0.1) oder `#port-bugs` (Port 2.1.1.1).
 
 | Nr. | Problem | Status |
 |---|---|---|
-| 60 | Stockwerke EN (B2F, 1F …) → „2. UG, 1. UG, EG, 1. OG, 2. OG …“ global … | offen (P1) |
 | 17 | Datum DE-Format, Doppelfragen Speichern/Attacke lernen | offen (P2) |
-| 24 | Kampf-Intro „Arenaleiter“ bei Frauen (+ Thronfolgerin, Ass-Trainerin) | offen (P2) |
 | 117 | Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) | eigener Track |
 | 132 | Feature Port: Link-Kampf reparieren (FR-Routine beschädigt) | offen (P2) |
 | 142 | Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt | eigener Track |
-| 69 | „Poké Mart“ in Texten + Schild-Tileset („MARKT“) | offen (P3) |
 | 145 | Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes | offen (P3) |
 | 149 | Würfel-Menü: Reststrich neben „Missionslog“ (Grafik- oder Fensterrest; der … | offen (P3) |
 | 23 | Spieler-Pronomen dort, wo das Original nicht verzweigt (13 neutrale Texte) | folgt im Port (Unbound 2.x) |

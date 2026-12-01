@@ -17,7 +17,7 @@ Sichere vor dem ersten Start deinen Spielstand.
 
 ## Stable-Linie für Unbound 1.0.1
 
-**Stable v1.0.1 ist da.** Für **Unbound 1.0.1** ist die Übersetzung fertig, mit deutschen Credits im Abspann. Neu in v1.0.1: weitere übersetzte englische Texte, ein einheitlicher Stil nach euren Meldungen und mehr Schutz beim Speicherfehler aus dem Original ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.1)). Dein Spielstand bleibt gültig.
+**Stable v1.0.2 ist da.** Für **Unbound 1.0.1** ist die Übersetzung fertig, mit deutschen Credits im Abspann. Neu in v1.0.2: Trainerklassen im Kampf ohne Zeichenmüll, einheitliche MARKT-Schilder und Stockwerke („1. UG“), einheitliche Namen und Titel ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.2)). Dein Spielstand bleibt gültig.
 
 Spiel Pokémon Unbound auf Deutsch – mit den offiziellen deutschen Pokémon-Begriffen, **bis zum Champ durchspielbar**.
 
@@ -50,7 +50,7 @@ Klappt etwas nicht? Meist ist es die falsche Basis-ROM – die [Patch-Anleitung]
 
 Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missionsbuch, dazu der Titelbildschirm, die Typ-Symbole, der Trainerpass und weitere Grafiken. Ein Test-Bot hat Intro, Wild- und Trainerkampf, Fang, Doppelkampf, Pokédex, Tasche, PC sowie Speichern und Laden im Emulator durchgespielt – ohne Hänger.
 
-## Stand Stable v1.0.1
+## Stand Stable v1.0.2
 
 - **Bis zum Champ durchspielbar** – komplett getestet von **NevioCore** und **DMkiller**, mit deutschen Credits im Abspann für alle, die mitgeholfen haben.
 - **Fehler gefunden?** Melde sie auf dem [Discord](https://discord.gg/fSkhHppgcv). Wir beheben sie weiter in Updates. Wichtig sind uns vor allem englische Reste, Text, der aus dem Fenster läuft, Grammatik und Umlaute, Grafikfehler und Absturz- oder Speicherprobleme. Stil- und Begriffswünsche sammeln wir gern für spätere Versionen.
@@ -62,18 +62,17 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 30.11.2026) -->
-- Kampf-Intro „Arenaleiter“ bei Frauen (+ Thronfolgerin, Ass-Trainerin)
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 01.12.2026) -->
 - Datum DE-Format, Doppelfragen Speichern/Attacke lernen
-- Stockwerke EN (B2F, 1F …) → „2. UG, 1. UG, EG, 1. OG, 2. OG …“ global …
 - Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) *(eigener Track)*
 - Feature Port: Link-Kampf reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
-- „Poké Mart“ in Texten + Schild-Tileset („MARKT“)
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
 - Würfel-Menü: Reststrich neben „Missionslog“ (Grafik- oder Fensterrest; der …
 - Spieler-Pronomen dort, wo das Original nicht verzweigt (13 neutrale Texte) *(folgt mit dem Port 2.1.1.1)*
-- … und 2 weitere – komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
+- Kanon-Abweichungen Items/Attacken (z. B. Glare „Giftblick“ ≠ „Schlangenblick“, … *(folgt mit dem Port 2.1.1.1)*
+- Deutsche Tastatur (QWERTZ/Umlaute) in Namenseingabe *(folgt mit dem Port 2.1.1.1)*
+- komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
 <!-- BEKANNT:ENDE -->
 
 Was sich mit jeder Version geändert hat, steht im [CHANGELOG](CHANGELOG.md). Bereits gemeldete Fehler: angehefteter Beitrag „📌 Bekannte Fehler“ in `#bekannte-fehler` auf Discord.
@@ -99,7 +98,7 @@ Am besten mit: Ort im Spiel + Screenshot + (gern) deinem Textvorschlag.
 
 ## English
 
-**The German fan translation of Pokémon Unbound is out:** Stable v1.0.1 for Unbound 1.0.1, and release candidate v2.0.0-rc.1 for the current Unbound 2.1.1.1. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology.
+**The German fan translation of Pokémon Unbound is out:** Stable v1.0.2 for Unbound 1.0.1, and release candidate v2.0.0-rc.1 for the current Unbound 2.1.1.1. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology.
 
 **How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), select your own legal **Pokémon FireRed (USA) Rev 0** and create the German ROM right in your browser (result is checksum-verified, your ROM is not uploaded). Alternatively, download **one** `.bps` patch from the [latest release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest) – for **FireRed (USA) Rev 0** or **Pokémon Unbound (EN) v1.0.1** – and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. MD5 checksums are in `MD5.txt` and the [patch guide](docs/PATCH_ANLEITUNG.md). **No ROMs are provided.**
 
@@ -140,18 +139,18 @@ Pokémon and Pokémon Unbound are owned by their respective rights holders. This
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 30.11.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 01.12.2026) -->
 ## Fehlerliste – für Interessierte & Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 30.11.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 01.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v1.0.1 Stable | ✔ veröffentlicht |
+| v1.0.2 Stable | ✔ veröffentlicht |
 | Pokédex-Einträge offiziell (#117) | eigener Track, schrittweise |
 | Port auf Unbound 2.1.1.1 | Release Candidate v2.0.0-rc.1 (30.11.2026) · ohne schweren Fehler in 7 Tagen wird genau dieser Stand v2.0.0 |
 

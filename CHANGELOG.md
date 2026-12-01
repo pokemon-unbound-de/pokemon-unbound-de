@@ -1,5 +1,29 @@
 # Pokémon Unbound auf Deutsch – Änderungsprotokoll
 
+## v1.0.2 (2026-12-01)
+
+**Build:** `78872edc70dd8d8cab1ab4040328c45d` · Patch für FireRed USA Rev 0 (Hauptweg) oder Unbound EN v1.0.1, Prüfsummen in `MD5.txt`
+
+Dein Spielstand bleibt gültig. **Sichere ihn trotzdem vor dem Update.**
+
+### Neu in v1.0.2
+- Trainerklassen im Kampf: Zeichenmüll behoben, zum Beispiel „Schwarzeber“
+- MARKT-Schilder einheitlich, Stockwerke als „1. UG“
+- Tausch-Spitznamen, „Sieg“, „Schwarzflöte“, Trainernamen und der Titel der Arenaleiterin einheitlich
+- „Terror-Granbull“ einheitlich
+
+**Speicherfehler aus dem Original:** Das Update kann zusätzliche Spielstanddaten wiederherstellen, wenn das Speichern unterbrochen wurde. In unseren Tests blieben die Pokéball-Tasche und die DexNav-Suchstufen erhalten. Speichere nach dem Update einmal vollständig. Lass jeden Speichervorgang zu Ende laufen. Besonders nach der Ruhmeshalle gibt es Fälle, in denen der Schutz noch nicht nachgewiesen ist. Den ursprünglichen Fehler konnten wir auch in der englischen Originalfassung von Pokémon Unbound nachstellen.
+
+Patchen: https://patch.pokemonunboundde.studio/ (Auswahl „Stable“), keine ROMs hier. Fehler: `#stable-bugs` auf Discord: https://discord.gg/fSkhHppgcv
+
+---
+
+**English summary.** German translation of Pokémon Unbound 1.0.1, update v1.0.2. Your save stays valid, but back it up first. This update fixes garbled trainer classes in battle, makes the MART signs and floor names consistent, and unifies trade nicknames, item, trainer and title names. **Better protection when a save is interrupted:** the update can recover additional save data if saving was interrupted. In our tests, the Poké Ball pocket and the DexNav search levels were kept. Save once completely after updating, and always let saving finish. Especially after the Hall of Fame, there are cases where the protection has not been proven yet. We were also able to reproduce the original bug in the original English version of Pokémon Unbound.
+Patch in your browser with your own ROM: https://patch.pokemonunboundde.studio/ (choose "Stable"). No ROMs here. Checksums: `MD5.txt`, `PRUEFSUMMEN.txt`.
+Bug reports: Discord forum `#stable-bugs`, one thread per find with location and screenshot: https://discord.gg/fSkhHppgcv
+Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/pokemon-unbound-de/glyphwerk
+Pokémon Unbound is the original project by Skeli and team. AI tools supported the translation and review team.
+
 ## v1.0.1 (2026-11-30)
 
 **Build:** `6f154856d2bbca423cae867f410a475f` (SHA-256 `4434d16041866cb8da52493eb6d041d02143cb7ef583a218900a12167f0e7046`) · **Patches:** `pokemon_unbound_de_v1.0.1_von_firered_usa.bps` (Hauptweg, FireRed USA Rev 0) oder `pokemon_unbound_de_v1.0.1.bps` (Unbound EN v1.0.1) · Prüfsummen: `MD5.txt`, `PRUEFSUMMEN.txt`
