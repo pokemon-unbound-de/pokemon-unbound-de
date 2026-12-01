@@ -162,6 +162,7 @@ async function start() {
     // die ROM und wählt selbst (Unbound 1.0.1 → Stable, 2.1.1.1 → Port); bei FireRed Rev 0 wählt die Person aktiv.
     let ziel = port ? null : 'v101';
     let warteAufLinie = false;   // FireRed Rev 0 erkannt, aber noch keine Linie gewählt: Knopf bleibt aus
+    let zielAuto = false;        // Linie hat die Seite aus der ROM gewählt (nicht die Person): gilt nur für diese ROM
     let romGrund = null;     // erkannte Basis der zuletzt gewählten ROM
     let romGeladen = false;
     let zipKaputt = false;   // gewählte ZIP ließ sich nicht entpacken: Knopf bleibt aus, bis eine neue Datei gewählt ist
@@ -278,7 +279,9 @@ async function start() {
     function zielGeaendert(neu) {
       if (!port || neu === ziel) return;
       const vorher = ziel;
+      const vorherAuto = zielAuto;
       zielSetzen(neu);
+      zielAuto = false;                        // aktive Wahl der Person
       hilfeVerbergen();
       const fehler = falscheBasis();
       if (fehler) {
@@ -288,18 +291,18 @@ async function start() {
       }
       const basis = romGrund === 'firered' || romGrund === 'unbound101' || romGrund === 'port' ? romGrund : null;
       const zielModus = (basis && modusFuer(basis)) || (ziel === 'port' ? 'port_firered' : 'firered');
-      if (warteAufLinie) {
+      if (warteAufLinie && zielModus === modus) {   // passender Patch ist schon geladen und geprüft: nur freigeben
         warteAufLinie = false;
-        if (zielModus === modus) {             // passender Patch ist schon geladen und geprüft: nur freigeben
-          ui.apply.disabled = false;
-          setStatus(`${RomErkennung.basisSatz({ grund: romGrund }, release)} Bereit zum Patchen (${release.version}).`, 'good');
-          return;
-        }
+        ui.apply.disabled = false;
+        setStatus(`${RomErkennung.basisSatz({ grund: romGrund }, release)} Bereit zum Patchen (${release.version}).`, 'good');
+        return;
       }
       try {
         patchWaehlen(zielModus);
+        warteAufLinie = false;                 // erst nach gelungenem Wechsel; scheitert er, bleibt der Knopf aus
       } catch (_) {
         zielSetzen(vorher);
+        zielAuto = vorherAuto;
         setStatus('Der Patch lädt noch – bitte kurz warten und dann erneut wählen.', 'bad');
       }
     }
@@ -318,6 +321,10 @@ async function start() {
       onloadrom(romFile) {
         fehlerGezaehlt = false;
         warteAufLinie = false;
+        if (zielAuto) {                         // automatische Wahl galt nur für die vorige ROM
+          zielSetzen(null);
+          zielAuto = false;
+        }
         romGeladen = true;
         romGrund = null;
         zipKaputt = false;
@@ -342,6 +349,7 @@ async function start() {
               return;
             }
             zielSetzen(romGrund === 'port' ? 'port' : 'v101');
+            zielAuto = true;
           }
           const satz = RomErkennung.basisSatz({ grund: romGrund }, release);
           setStatus(`${satz} ${istPort(modus) ? `Bereit für die Port-Beta ${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
@@ -352,7 +360,10 @@ async function start() {
         const dateiname = romFile.fileName || ui.fileInput.files[0]?.name || '';
         const info = RomErkennung.erkenne(md5, romFile.fileSize, romFile._u8array, release, kennungen, dateiname);
         romGrund = info.grund;
-        if (info.grund === 'port') zielSetzen('port');          // 2.1.1.1 passt nur zum Port: Auswahl folgt der ROM
+        if (info.grund === 'port' && ziel !== 'port') {          // 2.1.1.1 passt nur zum Port: Auswahl folgt der ROM
+          zielSetzen('port');
+          zielAuto = true;
+        }
         // automatisch den passenden Patch nehmen (Unbound EN 1.0.1 / FireRed Rev 0 / Port); höchstens ein Wechsel je ROM
         const gewuenscht = modusFuer(info.grund);
         if (!wechsel && gewuenscht && gewuenscht !== modus) {
