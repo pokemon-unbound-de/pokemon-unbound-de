@@ -28,6 +28,10 @@ const gepatcht = Object.keys(kennungen.bereits_gepatcht);
 const zweix = Object.keys(kennungen.unbound2x)[0];
 const faelle = [
   ['FireRed USA Rev 0', release.baseMd5, MB16, kopf('BPRE', 0), 'firered'],
+  // P161 (I8 P66): veränderte FireRed, auch mit bearbeitetem Rev-Byte
+  ['FireRed 16 MiB BPRE Rev 0, anderes MD5', '5'.repeat(32), MB16, kopf('BPRE', 0), 'firered_veraendert'],
+  ['FireRed 16 MiB BPRE Rev-Byte 2, anderes MD5', '6'.repeat(32), MB16, kopf('BPRE', 2), 'firered_veraendert'],
+  ['BPS-Patch (wie v0.1.9)', '7'.repeat(32), 952848, new TextEncoder().encode('BPS1' + '\0'.repeat(60)), 'patchdatei'],
   ['Unbound EN 1.0.1', release.unboundBaseMd5, MB32, kopf('BPRE', 0), 'unbound101'],
   ['FireRed USA Rev 1', '0'.repeat(32), MB16, kopf('BPRE', 1), 'rev1'],
   ['Feuerrote Edition (DE)', '1'.repeat(32), MB16, kopf('BPRD', 0), 'de'],
