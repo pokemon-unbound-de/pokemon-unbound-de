@@ -147,7 +147,8 @@ async function start() {
     // Zählname = Release-Tag (I8 25.11.): statistik.py sucht „patch-erfolg-<tag_name>“; „Port-2.0.0-beta.2“ fand es nie (Port-Erfolge = 0)
     const portTag = port && /^port-[A-Za-z0-9._-]+$/.test(port.tag || '') ? port.tag : (port ? `port-v${port.version}` : '');
     const tagVon = m => istPort(m) ? portTag : release.version;
-    const zielTag = () => ziel === 'port' && port ? portTag : release.version;
+    // P161 (I3 30.11.): Fehler, bevor eine Linie gewählt oder erkannt ist, zählen als „ohne_linie“ (nicht mehr als Stable)
+    const zielTag = () => ziel === null ? 'ohne_linie' : (ziel === 'port' && port ? portTag : release.version);
     // Ein Weg für alle Fehler (Basis und Ergebnis, Review I5 25.11.): Grund allein (kompatibel) und Grund + aktiver Release-Tag.
     // Form „fehler-<grund>-<tag>“: der Grund hat kein „-“, der Rest ist genau der tag_name (statistik.py ordnet je Release zu).
     function fehlerZaehlen(grund, tag) {
@@ -157,7 +158,10 @@ async function start() {
     }
     let modus = 'firered';
     let wechsel = false;
-    let ziel = 'v101';       // Auswahl der Person, nur sichtbar wenn der Port freigegeben ist
+    // Auswahl der Person, nur sichtbar wenn der Port freigegeben ist. P161: keine Linie als Standard, die Seite erkennt
+    // die ROM und wählt selbst (Unbound 1.0.1 → Stable, 2.1.1.1 → Port); bei FireRed Rev 0 wählt die Person aktiv.
+    let ziel = port ? null : 'v101';
+    let warteAufLinie = false;   // FireRed Rev 0 erkannt, aber noch keine Linie gewählt: Knopf bleibt aus
     let romGrund = null;     // erkannte Basis der zuletzt gewählten ROM
     let romGeladen = false;
     let zipKaputt = false;   // gewählte ZIP ließ sich nicht entpacken: Knopf bleibt aus, bis eine neue Datei gewählt ist
@@ -283,8 +287,17 @@ async function start() {
         return;
       }
       const basis = romGrund === 'firered' || romGrund === 'unbound101' || romGrund === 'port' ? romGrund : null;
+      const zielModus = (basis && modusFuer(basis)) || (ziel === 'port' ? 'port_firered' : 'firered');
+      if (warteAufLinie) {
+        warteAufLinie = false;
+        if (zielModus === modus) {             // passender Patch ist schon geladen und geprüft: nur freigeben
+          ui.apply.disabled = false;
+          setStatus(`${RomErkennung.basisSatz({ grund: romGrund }, release)} Bereit zum Patchen (${release.version}).`, 'good');
+          return;
+        }
+      }
       try {
-        patchWaehlen((basis && modusFuer(basis)) || (ziel === 'port' ? 'port_firered' : 'firered'));
+        patchWaehlen(zielModus);
       } catch (_) {
         zielSetzen(vorher);
         setStatus('Der Patch lädt noch – bitte kurz warten und dann erneut wählen.', 'bad');
@@ -304,6 +317,7 @@ async function start() {
       allowDropFiles: false,
       onloadrom(romFile) {
         fehlerGezaehlt = false;
+        warteAufLinie = false;
         romGeladen = true;
         romGrund = null;
         zipKaputt = false;
@@ -320,6 +334,15 @@ async function start() {
           hilfeVerbergen();
           romGrund = BASIS_VON_MODUS[modus];
           ui.fileSubtitle.textContent = ERKANNT[modus];
+          if (ziel === null) {
+            if (romGrund === 'firered') {          // FireRed Rev 0 passt zu beiden Linien: die Person wählt aktiv
+              warteAufLinie = true;
+              ui.apply.disabled = true;
+              setStatus('FireRed (USA) Rev 0 erkannt. Wähle oben die Version: Stable oder Port.');
+              return;
+            }
+            zielSetzen(romGrund === 'port' ? 'port' : 'v101');
+          }
           const satz = RomErkennung.basisSatz({ grund: romGrund }, release);
           setStatus(`${satz} ${istPort(modus) ? `Bereit für die Port-Beta ${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
           return;
@@ -384,7 +407,7 @@ async function start() {
     // Review #62: Ein Wechsel Stable/Port lädt den Patch neu, die Bibliothek ruft dann enableAll() und gibt den Knopf frei,
     // obwohl die kaputte ZIP noch gewählt ist. Solange zipKaputt gilt, bleibt er aus.
     new MutationObserver(() => {
-      if (zipKaputt && !ui.apply.disabled) ui.apply.disabled = true;
+      if ((zipKaputt || warteAufLinie) && !ui.apply.disabled) ui.apply.disabled = true;
     }).observe(ui.apply, { attributes: true, attributeFilter: ['disabled'] });
     setStatus(port ? 'Bereit. Bitte FireRed (USA) Rev 0, Unbound EN 1.0.1 oder (Port) Unbound EN 2.1.1.1 wählen.'
       : 'Bereit. Bitte FireRed (USA) Rev 0 oder Unbound EN 1.0.1 wählen.');

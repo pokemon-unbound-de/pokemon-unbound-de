@@ -74,7 +74,7 @@
       case 'de': return `Das ist die deutsche Feuerrote Edition, ${keiner}.`;
       case 'leafgreen': return `Das ist BlattGrün / LeafGreen, ${keiner}.`;
       case 'firered_sprache': return `Das ist FireRed in einer anderen Sprache, ${keiner}.`;
-      case 'firered_veraendert': return `Das ist eine veränderte FireRed (USA) Rev 0, ${keiner}.`;
+      case 'firered_veraendert': return `Das ist Pokémon FireRed (englisch), aber verändert, ${keiner}.`;
       case 'unvollstaendig': return `Das ist eine unvollständige FireRed-Datei (${mb(info.size)} MB statt 16 MB), ${keiner}.`;
       case 'kopf_kaputt': return `Das ist eine Datei in ROM-Größe mit beschädigtem Kopf, ${keiner}.`;
       case 'kopf_versatz': return `Das ist eine ROM mit 512 Byte Vorspann, ${keiner}.`;
@@ -218,9 +218,11 @@
       return { grund: 'firered_sprache', titel: 'FireRed in einer anderen Sprache erkannt', untertitel: `Spielcode ${sicher}`,
         text: `Das ist FireRed in einer anderen Sprache oder Region (Spielcode ${sicher}). Der Patch braucht genau die englische FireRed (USA) Rev 0 oder Unbound EN 1.0.1.` };
     }
-    if (h.code === 'BPRE' && h.rev === 0) {
-      return { grund: 'firered_veraendert', titel: 'FireRed (USA) Rev 0, aber verändert', untertitel: 'Prüfsumme weicht ab',
-        text: 'Das ist FireRed (USA) Rev 0, aber die Datei ist verändert (andere Prüfsumme). Häufige Gründe: ein anderer Patch oder Hack ist schon drin, Cheats oder ein Speicher-Patch, oder die Datei ist gekürzt. Nimm eine unveränderte Sicherung (MD5 e26ee0d4…) oder Unbound EN 1.0.1.' };
+    // Jede übrige 16-MiB-BPRE ist eine veränderte FireRed, auch mit bearbeitetem Rev-Byte (typisch für Hacks).
+    // Rev 1, größer und kleiner als 16 MiB sind oben schon abgefangen. Der Text nennt bewusst kein „Rev 0“.
+    if (h.code === 'BPRE') {
+      return { grund: 'firered_veraendert', titel: 'Das ist ein verändertes Pokémon FireRed', untertitel: 'FireRed (englisch), aber nicht im Original',
+        text: 'In der Datei steckt schon etwas anderes, meist ein Hack, ein Randomizer, ein Cheat oder ein Speicher-Patch. Nimm eine unveränderte Sicherung von FireRed (USA) Rev 0 (MD5 beginnt mit e26ee0d4) oder Unbound EN 1.0.1. Für den Port passt auch Unbound EN 2.1.1.1.' };
     }
     if (!h.gba) {
       return { grund: 'keine_gba', titel: 'Das ist keine GBA-Spieldatei', untertitel: 'Keine GBA-Datei',
