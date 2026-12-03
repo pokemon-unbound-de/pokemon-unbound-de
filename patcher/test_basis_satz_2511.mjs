@@ -88,7 +88,9 @@ assert.ok(/fehlerZaehlen\(fehlerInfo\.grund, zielTag\(\)\)/.test(app), 'Basisfeh
 assert.ok(/fehlerZaehlen\('ergebnis', tagVon\(modus\)\)/.test(app), 'Ergebnisfehler nicht über fehlerZaehlen');
 assert.ok(!/trackEvent\('patch-fehler', 'ergebnis'\)/.test(app), 'Ergebnisfehler zählt noch am Weg vorbei');
 assert.ok(/trackEvent\('patch-erfolg', tagVon\(modus\)\)/.test(app) && !/replace\(' ', '-'\)/.test(app), 'Erfolg nicht per Release-Tag');
-assert.equal('patch-erfolg-' + live.port.tag, 'patch-erfolg-port-v2.0.0-beta.3', 'Port-Erfolg = patch-erfolg-<tag_name>');
+assert.equal('patch-erfolg-' + live.port.tag, 'patch-erfolg-port-v2.0.1', 'Port-Erfolg = patch-erfolg-<tag_name>');
+// Versionswahl (03.12.): jede weitere Port-Version zählt unter ihrem eigenen Tag
+for (const w of live.port.weitere || []) assert.match('patch-erfolg-' + w.tag, /^patch-erfolg-port-v\d+(\.\d+){2,3}$/);
 // Zerlegung „fehler-<grund>-<tag>“: kein Grund enthält „-“, sonst wäre der Tag nicht eindeutig
 const gruende = new Set([...app.matchAll(/grund: '([^']+)'/g), ...readFileSync(new URL('./rom_erkennung.js', import.meta.url), 'utf8').matchAll(/grund: '([^']+)'/g)].map(m => m[1]));
 for (const g of gruende) assert.ok(!g.includes('-'), `Grund ${g} enthält „-“`);

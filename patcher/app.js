@@ -16,6 +16,8 @@ const ui = {
   hilfeAktion: document.getElementById('hilfe-aktion'),
   hilfePruefsumme: document.getElementById('hilfe-pruefsumme'),
   ziel: document.getElementById('ziel'),
+  portVersion: document.getElementById('port-version'),
+  portVersionHinweis: document.getElementById('port-version-hinweis'),
   portHinweis: document.getElementById('port-hinweis'),
   feldHinweis: document.getElementById('field-hint'),
   basisHinweis: document.getElementById('footnote-basis'),
@@ -123,29 +125,45 @@ async function start() {
       outputName
     } : null;
     // Port-Beta (Unbound 2.1.1.1 DE): nur wenn release.port.enabled === true und der Block vollständig ist (Feature-Flag, Standard AUS)
-    const port = RomErkennung.portBereit(release) ? release.port : null;
-    const portName = port ? `Pokemon_Unbound_2.1.1.1_DE_Port-${port.version}` : '';
-    const patchPortFireRed = port ? {
-      file: `${port.fireredPatch}?sha=${port.fireredPatchSha256.slice(0, 12)}`,
-      name: `Pokémon Unbound DE Port ${port.version} (von FireRed USA Rev 0)`,
-      inputMd5: release.baseMd5,
-      inputCrc32: parseInt(release.baseCrc32, 16),
-      outputName: portName
-    } : null;
-    const patchPortUnbound = port ? {
-      file: `${port.unboundPatch}?sha=${port.unboundPatchSha256.slice(0, 12)}`,
-      name: `Pokémon Unbound DE Port ${port.version} (von Unbound EN 2.1.1.1)`,
-      inputMd5: port.baseMd5,
-      inputCrc32: parseInt(port.baseCrc32, 16),
-      outputName: portName
-    } : null;
-    const PATCHES = { firered: patchFireRed, unbound: patchUnbound, port_firered: patchPortFireRed, port_unbound: patchPortUnbound };
+    // Versionswahl (03.12.): port.* ist die empfohlene Version (Standard), port.weitere[] sind ältere Versionen aus ihrem
+    // eigenen Release (z. B. v2.0.0 für Online auf linkcable.app). Jede Version bringt eigene Patches und eigene Ziel-MD5.
+    const portHaupt = RomErkennung.portBereit(release) ? release.port : null;
+    const portVarianten = portHaupt ? [Object.assign({}, portHaupt, { label: 'empfohlen' })] : [];
+    for (const weitere of (portHaupt && Array.isArray(portHaupt.weitere) ? portHaupt.weitere : [])) {
+      const variante = Object.assign({}, portHaupt, weitere, { enabled: true });
+      if (/^port-v[0-9.]+$/.test(weitere.tag || '') && typeof weitere.label === 'string'
+          && RomErkennung.portBereit({ port: variante })) portVarianten.push(variante);
+      else console.warn(`Patch-Seite: Port-Version ${weitere.tag || '?'} unvollständig, nicht angeboten`);
+    }
+    let port = portVarianten[0] || null;
+    function portPatchesFuer(p) {
+      const portName = `Pokemon_Unbound_2.1.1.1_DE_Port-${p.version}`;
+      return {
+        port_firered: {
+          file: `${p.fireredPatch}?sha=${p.fireredPatchSha256.slice(0, 12)}`,
+          name: `Pokémon Unbound DE Port ${p.version} (von FireRed USA Rev 0)`,
+          inputMd5: release.baseMd5,
+          inputCrc32: parseInt(release.baseCrc32, 16),
+          outputName: portName
+        },
+        port_unbound: {
+          file: `${p.unboundPatch}?sha=${p.unboundPatchSha256.slice(0, 12)}`,
+          name: `Pokémon Unbound DE Port ${p.version} (von Unbound EN 2.1.1.1)`,
+          inputMd5: p.baseMd5,
+          inputCrc32: parseInt(p.baseCrc32, 16),
+          outputName: portName
+        }
+      };
+    }
+    const PATCHES = Object.assign({ firered: patchFireRed, unbound: patchUnbound, port_firered: null, port_unbound: null },
+      port ? portPatchesFuer(port) : {});
     const ERKANNT = { firered: 'FireRed Rev 0 erkannt', unbound: 'Unbound EN 1.0.1 erkannt', port_firered: 'FireRed Rev 0 erkannt', port_unbound: 'Unbound EN 2.1.1.1 erkannt' };
     const BASIS_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound101', port_unbound: 'port' };
     const istPort = m => m === 'port_firered' || m === 'port_unbound';
     const versionVon = m => istPort(m) ? `Port ${port.version}` : release.version;
     // Zählname = Release-Tag (I8 25.11.): statistik.py sucht „patch-erfolg-<tag_name>“; „Port-2.0.0-beta.2“ fand es nie (Port-Erfolge = 0)
-    const portTag = port && /^port-[A-Za-z0-9._-]+$/.test(port.tag || '') ? port.tag : (port ? `port-v${port.version}` : '');
+    const portTagVon = p => p && /^port-[A-Za-z0-9._-]+$/.test(p.tag || '') ? p.tag : (p ? `port-v${p.version}` : '');
+    let portTag = portTagVon(port);
     const tagVon = m => istPort(m) ? portTag : release.version;
     // P161 (I3 30.11.): Fehler, bevor eine Linie gewählt oder erkannt ist, zählen als „ohne_linie“ (nicht mehr als Stable)
     const zielTag = () => ziel === null ? 'ohne_linie' : (ziel === 'port' && port ? portTag : release.version);
@@ -274,6 +292,31 @@ async function start() {
       if (!romGeladen) {
         ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1' : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
       }
+      const versionWahl = neu === 'port' && portVarianten.length > 1;   // Port-Version nur zeigen, wenn der Port gewählt ist
+      ui.portVersion.hidden = !versionWahl;
+      ui.portVersionHinweis.hidden = !versionWahl;
+    }
+
+    // Port-Version umschalten: Patch (beide Wege) und Ziel-MD5 folgen der Wahl. Ist schon ein Port-Patch geladen, wird er
+    // wie beim Linienwechsel neu geladen; die Bibliothek prüft die ROM dann erneut, erst danach ist der Knopf frei.
+    function portVersionGeaendert(index) {
+      const neu = portVarianten[index];
+      if (!neu || neu === port) return;
+      const vorher = port;
+      port = neu;
+      portTag = portTagVon(port);
+      Object.assign(PATCHES, portPatchesFuer(port));
+      if (!istPort(modus)) return;
+      hilfeVerbergen();
+      try {
+        patchWaehlen(modus);
+      } catch (_) {
+        port = vorher;
+        portTag = portTagVon(port);
+        Object.assign(PATCHES, portPatchesFuer(port));
+        for (const radio of ui.portVersion.querySelectorAll('input')) radio.checked = portVarianten[+radio.value] === port;
+        setStatus('Der Patch lädt noch – bitte kurz warten und dann erneut wählen.', 'bad');
+      }
     }
 
     function zielGeaendert(neu) {
@@ -313,6 +356,23 @@ async function start() {
       }
       // Unbound 2.x erkannt: ein Klick stellt oben auf „Port-Beta“ um (eigene Entscheidung der Person, nichts automatisch)
       ui.hilfeAktion.addEventListener('click', () => zielGeaendert('port'));
+      portVarianten.forEach((variante, index) => {     // Texte aus release.json nur als Text einsetzen
+        const label = document.createElement('label');
+        const radio = document.createElement('input');
+        radio.type = 'radio';
+        radio.name = 'port-version';
+        radio.value = String(index);
+        radio.checked = index === 0;
+        radio.addEventListener('change', () => portVersionGeaendert(index));
+        const zusatz = document.createElement('small');
+        zusatz.textContent = `(${variante.label})`;
+        label.append(radio, ` Port v${variante.version} `, zusatz);
+        ui.portVersion.append(label);
+      });
+      if (portVarianten.length > 1) {
+        ui.portVersionHinweis.textContent = `Empfohlen ist v${portVarianten[0].version}. `
+          + portVarianten.slice(1).map(v => `v${v.version} nur ${v.label}`).join(', ') + '.';
+      }
     }
     RomPatcherWeb.initialize({
       language: 'de',
@@ -352,7 +412,7 @@ async function start() {
             zielAuto = true;
           }
           const satz = RomErkennung.basisSatz({ grund: romGrund }, release);
-          setStatus(`${satz} ${istPort(modus) ? `Bereit für die Port-Beta ${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
+          setStatus(`${satz} ${istPort(modus) ? `Bereit für Port v${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
           return;
         }
         const md5 = romFile.hashMD5().toLowerCase();

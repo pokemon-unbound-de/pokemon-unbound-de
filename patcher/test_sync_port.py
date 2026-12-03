@@ -118,5 +118,28 @@ pruefe("BETA WIEDER AN: gleiches Prerelease bleibt gültig", S.port_block_an(bet
 pruefe("FEHLER: Beta ohne Freigabe-Pin", wirft(lambda: S.port_block_an(beta)))
 pruefe("FEHLER: Beta mit anderem Ziel-SHA", wirft(lambda: S.port_block_an(beta, dict(pins, outputSha256="0"*64))))
 pruefe("FEHLER: Beta mit anderem BPS-SHA", wirft(lambda: S.port_block_an(beta, dict(pins, unboundPatchSha256="0"*64))))
+# 5) Versionswahl: weitere Port-Versionen (port.weitere)
+alt_tag = "port-v2.0.0"
+haupt = {"enabled": True, "tag": "port-v2.0.1"}
+pruefe("WEITERE: gültige Konfiguration", S.weitere_config(dict(haupt, weitere=[{"tag": alt_tag, "label": "für Online", "outputMd5": "f" * 32}]))
+        == [(alt_tag, "für Online", "f" * 32)])
+pruefe("WEITERE: eigene Pfade, nicht die des Hauptports",
+        S.weitere_pfade(alt_tag) == ("patches/port_v200_firered_rev0.bps", "patches/port_v200_unbound_2111.bps"))
+pruefe("FEHLER: weitere = Haupt-Tag", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": "port-v2.0.1", "label": "x", "outputMd5": "f" * 32}]))))
+pruefe("FEHLER: weitere doppelt", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": alt_tag, "label": "x", "outputMd5": "f" * 32}] * 2))))
+pruefe("FEHLER: weitere Beta-Tag", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": "port-beta3b", "label": "x", "outputMd5": "f" * 32}]))))
+pruefe("FEHLER: weitere ohne gepinnte MD5", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": alt_tag, "label": "x"}]))))
+pruefe("FEHLER: weitere Label mit Markup", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": alt_tag, "label": "<b>x</b>", "outputMd5": "f" * 32}]))))
+mit_netz(pruefsummen(), tag=alt_tag)
+alt_info = S.load_port_release(alt_tag)
+alt_block = S.weitere_block(alt_info, "für Online", "f" * 32, info)
+pruefe("WEITERE: Block mit eigener Ziel-MD5, Patches und Pfaden", alt_block["outputMd5"] == "f" * 32 and alt_block["version"] == "2.0.0"
+        and alt_block["fireredPatch"] == "patches/port_v200_firered_rev0.bps" and alt_block["unboundPatchSha256"] == sha(PATCH_UN))
+pruefe("FEHLER: Release-MD5 weicht vom Pin ab", wirft(lambda: S.weitere_block(alt_info, "x", "0" * 32, info)))
+pruefe("WEITERE: Patches in eigene Pfade",
+        [p.name for _, p in S.port_patches(alt_info, alt_block["fireredPatch"], alt_block["unboundPatch"])]
+        == ["port_v200_firered_rev0.bps", "port_v200_unbound_2111.bps"])
+pruefe("AUS: Konfiguration der Versionswahl bleibt ohne Patchpfade",
+        S.port_block_aus(dict(haupt, enabled=False, weitere=[alt_block]))["weitere"] == [{"tag": alt_tag, "label": "für Online", "outputMd5": "f" * 32}])
 print("ROT: %d" % rot if rot else "GRUEN")
 sys.exit(1 if rot else 0)

@@ -30,6 +30,13 @@
     "unboundPatch": "patches/port_unbound_2111.bps",
     "unboundPatchSha256": "6bd23ac2c80c013804c84d34ab41c9db3668e94c04ddf77530c1517e32be1e7b",
     "checksumsAssetSha256": "4d81fb6e75d52de7de5b942107743d6182871dc654d49c28f8ca0eeaac8bef34",
-    "releaseUrl": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0-beta.3"
+    "releaseUrl": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0-beta.3",
+    "weitere": [
+      {
+        "tag": "port-v2.0.0",
+        "label": "für Online auf linkcable.app",
+        "outputMd5": "9b1bde10611d3c07b1f6adb08613ffc6"
+      }
+    ]
   }
 }

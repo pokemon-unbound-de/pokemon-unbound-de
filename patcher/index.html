@@ -35,6 +35,10 @@
           <label><input type="radio" name="ziel" value="v101"> Unbound 1.0.1 DE <small>Stable</small></label>
           <label><input type="radio" name="ziel" value="port"> Port Unbound 2.1.1.1 DE <small>Beta</small></label>
         </fieldset>
+        <fieldset class="ziel port-version" id="port-version" hidden>
+          <legend>Welche Port-Version?</legend>
+        </fieldset>
+        <p class="port-version-hinweis" id="port-version-hinweis" hidden></p>
         <p class="port-hinweis" id="port-hinweis" hidden></p>
         <div class="field-head"><label for="rom-patcher-input-file-rom">Deine ROM</label><span id="field-hint">.gba · FireRed USA Rev 0 oder Unbound EN 1.0.1</span></div>
         <div class="file-wrap"><input type="file" id="rom-patcher-input-file-rom" accept=".gba" disabled><div class="file-face"><span class="file-symbol" aria-hidden="true">+</span><strong id="file-label">Datei auswählen</strong><small id="file-subtitle">FireRed (USA) Rev 0 oder Unbound EN 1.0.1</small></div></div>
