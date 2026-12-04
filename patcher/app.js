@@ -131,7 +131,8 @@ async function start() {
     const portVarianten = portHaupt ? [Object.assign({}, portHaupt, { label: 'empfohlen' })] : [];
     for (const weitere of (portHaupt && Array.isArray(portHaupt.weitere) ? portHaupt.weitere : [])) {
       const variante = Object.assign({}, portHaupt, weitere, { enabled: true });
-      if (/^port-v[0-9.]+$/.test(weitere.tag || '') && typeof weitere.label === 'string'
+      // gleiche Tag-Regel wie sync_release.py (PORT_TAG ohne port-beta), sonst fiele z. B. port-v2.0.0-hotfix hier still heraus
+      if (/^port-v\d+(?:\.\d+){2,3}(?:-[A-Za-z0-9._]+)*$/.test(weitere.tag || '') && typeof weitere.label === 'string'
           && RomErkennung.portBereit({ port: variante })) portVarianten.push(variante);
       else console.warn(`Patch-Seite: Port-Version ${weitere.tag || '?'} unvollständig, nicht angeboten`);
     }
@@ -162,11 +163,12 @@ async function start() {
     const ERKANNT = { firered: 'FireRed Rev 0 erkannt', unbound: 'Unbound EN 1.0.1 erkannt', port_firered: 'FireRed Rev 0 erkannt', port_unbound: 'Unbound EN 2.1.1.1 erkannt' };
     const BASIS_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound101', port_unbound: 'port' };
     const istPort = m => m === 'port_firered' || m === 'port_unbound';
-    const versionVon = m => istPort(m) ? `Port ${port.version}` : release.version;
+    let lauf = null;   // Port-Version beim Klick auf „Erstellen“, gilt bis zum Ende des Laufs (Review #85)
+    const versionVon = m => istPort(m) ? `Port ${lauf ? lauf.version : port.version}` : release.version;
     // Zählname = Release-Tag (I8 25.11.): statistik.py sucht „patch-erfolg-<tag_name>“; „Port-2.0.0-beta.2“ fand es nie (Port-Erfolge = 0)
     const portTagVon = p => p && /^port-[A-Za-z0-9._-]+$/.test(p.tag || '') ? p.tag : (p ? `port-v${p.version}` : '');
     let portTag = portTagVon(port);
-    const tagVon = m => istPort(m) ? portTag : release.version;
+    const tagVon = m => istPort(m) ? (lauf ? lauf.tag : portTag) : release.version;
     // P161 (I3 30.11.): Fehler, bevor eine Linie gewählt oder erkannt ist, zählen als „ohne_linie“ (nicht mehr als Stable)
     const zielTag = () => ziel === null ? 'ohne_linie' : (ziel === 'port' && port ? portTag : release.version);
     // Ein Weg für alle Fehler (Basis und Ergebnis, Review I5 25.11.): Grund allein (kompatibel) und Grund + aktiver Release-Tag.
@@ -301,9 +303,20 @@ async function start() {
 
     // Port-Version umschalten: Patch (beide Wege) und Ziel-MD5 folgen der Wahl. Ist schon ein Port-Patch geladen, wird er
     // wie beim Linienwechsel neu geladen; die Bibliothek prüft die ROM dann erneut, erst danach ist der Knopf frei.
+    // Während ein Patch läuft, gilt die Version vom Klick (Review #85): Ergebnisprüfung und Zählung nutzen diesen Stand,
+    // die Versionswahl ist so lange gesperrt. Die Bibliothek gibt den Knopf nach dem Lauf (oder Fehler) wieder frei.
+    function portWahlSperren(an) {
+      for (const radio of ui.portVersion.querySelectorAll('input')) radio.disabled = an;
+    }
+    ui.apply.addEventListener('click', () => {
+      lauf = { outputMd5: port ? port.outputMd5 : null, version: port ? port.version : null, tag: portTag };
+      portWahlSperren(true);
+      setTimeout(() => { if (lauf && !ui.apply.disabled) { lauf = null; portWahlSperren(false); } }, 0);  // Lauf nicht gestartet
+    }, true);
+
     function portVersionGeaendert(index) {
       const neu = portVarianten[index];
-      if (!neu || neu === port) return;
+      if (!neu || neu === port || lauf) return;
       const vorher = port;
       port = neu;
       portTag = portTagVon(port);
@@ -447,7 +460,7 @@ async function start() {
       },
       onpatch(romFile) {
         const hash = romFile.hashMD5().toLowerCase();
-        const erwartet = istPort(modus) ? port.outputMd5 : release.outputMd5;
+        const erwartet = istPort(modus) ? (lauf ? lauf.outputMd5 : port.outputMd5) : release.outputMd5;
         if (hash !== erwartet) {
           fehlerZaehlen('ergebnis', tagVon(modus));
           const info = { grund: 'ergebnis', titel: 'Ergebnis weicht ab',
@@ -481,6 +494,8 @@ async function start() {
     // obwohl die kaputte ZIP noch gewählt ist. Solange zipKaputt gilt, bleibt er aus.
     new MutationObserver(() => {
       if ((zipKaputt || warteAufLinie) && !ui.apply.disabled) ui.apply.disabled = true;
+      // Knopf wieder frei = Lauf beendet (enableAll nach Ergebnis oder Fehler; Beobachter laufen nach onpatch/ondownloadstart)
+      if (lauf && !ui.apply.disabled) { lauf = null; portWahlSperren(false); }
     }).observe(ui.apply, { attributes: true, attributeFilter: ['disabled'] });
     setStatus(port ? 'Bereit. Bitte FireRed (USA) Rev 0, Unbound EN 1.0.1 oder (Port) Unbound EN 2.1.1.1 wählen.'
       : 'Bereit. Bitte FireRed (USA) Rev 0 oder Unbound EN 1.0.1 wählen.');

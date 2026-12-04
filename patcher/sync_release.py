@@ -154,6 +154,7 @@ def load_port_release(tag):
         raise ValueError("unexpected port result size")
     version = "2.1.1.1-" + tag[len("port-"):] if beta_tag else tag[len("port-v"):]
     return {"tag": tag, "version": version, "url": release["html_url"], "checksums_sha": checksums_sha,
+            "prerelease": release.get("prerelease") is True,
             "base_crc32": sum_b["crc32"], "output_md5": sum_r["md5"], "output_crc32": sum_r["crc32"],
             "output_sha256": sum_r["sha256"], "patches": patches}
 
@@ -181,7 +182,7 @@ WEITERE_LABEL = re.compile(r"[^<>\"&]{1,80}")
 
 
 def weitere_pfade(tag):
-    slug = re.sub(r"[^a-z0-9]", "", tag[len("port-"):].lower())
+    slug = re.sub(r"[^a-z0-9]+", "_", tag[len("port-"):].lower())   # Trenner bleiben: v2.0.10 ≠ v2.0.1.0 (Review #85)
     return f"patches/port_{slug}_firered_rev0.bps", f"patches/port_{slug}_unbound_2111.bps"
 
 
@@ -198,13 +199,15 @@ def weitere_config(local_port):
             raise ValueError(f"port.weitere: invalid or duplicate tag {tag!r}")
         if not WEITERE_LABEL.fullmatch(label) or not re.fullmatch(r"[a-f0-9]{32}", md5):
             raise ValueError(f"port.weitere {tag}: label or outputMd5 invalid")
+        if any(weitere_pfade(tag) == weitere_pfade(alt) for alt, _, _ in config):
+            raise ValueError(f"port.weitere {tag}: patch paths collide with another version")
         gesehen.add(tag)
         config.append((tag, label, md5))
     return config
 
 
 def weitere_block(info, label, pinned_md5, main_info):
-    if info["tag"].startswith("port-beta"):
+    if info["tag"].startswith("port-beta") or info.get("prerelease") is not False:
         raise ValueError(f"port.weitere {info['tag']}: prereleases are not allowed")
     if info["output_md5"] != pinned_md5:
         raise ValueError(f"port.weitere {info['tag']}: output MD5 {info['output_md5']} differs from pinned {pinned_md5}")

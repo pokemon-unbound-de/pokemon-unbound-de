@@ -124,7 +124,10 @@ haupt = {"enabled": True, "tag": "port-v2.0.1"}
 pruefe("WEITERE: gültige Konfiguration", S.weitere_config(dict(haupt, weitere=[{"tag": alt_tag, "label": "für Online", "outputMd5": "f" * 32}]))
         == [(alt_tag, "für Online", "f" * 32)])
 pruefe("WEITERE: eigene Pfade, nicht die des Hauptports",
-        S.weitere_pfade(alt_tag) == ("patches/port_v200_firered_rev0.bps", "patches/port_v200_unbound_2111.bps"))
+        S.weitere_pfade(alt_tag) == ("patches/port_v2_0_0_firered_rev0.bps", "patches/port_v2_0_0_unbound_2111.bps"))
+pruefe("WEITERE: v2.0.10 und v2.0.1.0 bekommen verschiedene Pfade", S.weitere_pfade("port-v2.0.10") != S.weitere_pfade("port-v2.0.1.0"))
+pruefe("FEHLER: Pfad-Kollision (v2.0.0-rc.1 / v2.0.0-rc_1)", wirft(lambda: S.weitere_config(dict(haupt, weitere=[
+    {"tag": "port-v2.0.0-rc.1", "label": "x", "outputMd5": "f" * 32}, {"tag": "port-v2.0.0-rc_1", "label": "y", "outputMd5": "f" * 32}]))))
 pruefe("FEHLER: weitere = Haupt-Tag", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": "port-v2.0.1", "label": "x", "outputMd5": "f" * 32}]))))
 pruefe("FEHLER: weitere doppelt", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": alt_tag, "label": "x", "outputMd5": "f" * 32}] * 2))))
 pruefe("FEHLER: weitere Beta-Tag", wirft(lambda: S.weitere_config(dict(haupt, weitere=[{"tag": "port-beta3b", "label": "x", "outputMd5": "f" * 32}]))))
@@ -134,11 +137,15 @@ mit_netz(pruefsummen(), tag=alt_tag)
 alt_info = S.load_port_release(alt_tag)
 alt_block = S.weitere_block(alt_info, "für Online", "f" * 32, info)
 pruefe("WEITERE: Block mit eigener Ziel-MD5, Patches und Pfaden", alt_block["outputMd5"] == "f" * 32 and alt_block["version"] == "2.0.0"
-        and alt_block["fireredPatch"] == "patches/port_v200_firered_rev0.bps" and alt_block["unboundPatchSha256"] == sha(PATCH_UN))
+        and alt_block["fireredPatch"] == "patches/port_v2_0_0_firered_rev0.bps" and alt_block["unboundPatchSha256"] == sha(PATCH_UN))
 pruefe("FEHLER: Release-MD5 weicht vom Pin ab", wirft(lambda: S.weitere_block(alt_info, "x", "0" * 32, info)))
+mit_netz(pruefsummen(), tag=alt_tag, prerelease=True)
+pruefe("FEHLER: weitere Version ist als Vorabversion markiert",
+        wirft(lambda: S.weitere_block(S.load_port_release(alt_tag), "für Online", "f" * 32, info)))
+mit_netz(pruefsummen(), tag=alt_tag)
 pruefe("WEITERE: Patches in eigene Pfade",
         [p.name for _, p in S.port_patches(alt_info, alt_block["fireredPatch"], alt_block["unboundPatch"])]
-        == ["port_v200_firered_rev0.bps", "port_v200_unbound_2111.bps"])
+        == ["port_v2_0_0_firered_rev0.bps", "port_v2_0_0_unbound_2111.bps"])
 pruefe("AUS: Konfiguration der Versionswahl bleibt ohne Patchpfade",
         S.port_block_aus(dict(haupt, enabled=False, weitere=[alt_block]))["weitere"] == [{"tag": alt_tag, "label": "für Online", "outputMd5": "f" * 32}])
 print("ROT: %d" % rot if rot else "GRUEN")
