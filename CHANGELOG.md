@@ -1,5 +1,31 @@
 # Pokémon Unbound auf Deutsch – Änderungsprotokoll
 
+## v1.0.3 (2026-12-04)
+
+**Build:** `61423aed` (SHA-256 `59aeaf67be5c2eb4f48b651d0bf535a1683d07069239681f2e87e31aa129896b`) · Patch für FireRed USA Rev 0 (Hauptweg) oder Unbound EN v1.0.1, Prüfsummen in `MD5.txt` und `PRUEFSUMMEN.txt`
+
+Unbound-Basis: 1.0.1 · Dein 1.0.1-Spielstand bleibt gültig. **Sichere ihn trotzdem vor dem Update.**
+
+### Neu in Stable v1.0.3
+- **Grafiken und Statusanzeigen:** Die Status-Kürzel `GIF`, `PAR`, `SLF`, `GFR` und `BRT` erscheinen jetzt auf allen vier Kampfplätzen (Einzel- und Doppelkampf), dazu eine einheitliche `Ü`-Darstellung in allen vier Schriftbänken.
+- **Sprache, Dialoge und englische Skript-Reste:** 370 überarbeitete Texte aus der Borrius-Dialogwerkstatt und der Sprachprüfung, darunter die drei noch offenen englischen Skript-Texte (Darkrai, Mega-Ring und Schwarzeber-Gebiet) sowie „WAHL“ und „ENDE“ statt englischer Reste.
+- **Prüfstand:** 98,48 % der Katalogzeiger wurden im Spiel nativ bestätigt (16.510 von 16.765 Zeigern aus Feld- und Kampfproben).
+
+**Speicherfehler aus dem Original:** Das Update kann zusätzliche Spielstanddaten wiederherstellen, wenn das Speichern unterbrochen wurde. In unseren Tests blieben die Pokéball-Tasche und die DexNav-Suchstufen erhalten. Speichere nach dem Update einmal vollständig. Lass jeden Speichervorgang zu Ende laufen. Besonders nach der Ruhmeshalle gibt es Fälle, in denen der Schutz noch nicht nachgewiesen ist. Den ursprünglichen Fehler konnten wir auch in der englischen Originalfassung von Pokémon Unbound nachstellen.
+
+**Ausblick:** Geplant ist eine Legacy-Einstellung für alle, die Unbound schon auf Englisch kennen: Beim Spielstart könnt ihr dann die originalen Orts- und Story-Namen wählen. Trainernamen und alles andere bleiben deutsch, empfohlen bleibt die deutsche Fassung.
+
+Patchen im Browser: https://patch.pokemonunboundde.studio/ (Auswahl „Stable“). Keine ROMs hier.
+Fehler melden: Discord-Forum `#stable-bugs`, ein Thread pro Fund mit Ort und Screenshot: https://discord.gg/fSkhHppgcv
+Erstellt mit Glyphwerk, unserem offenen Werkzeug für GBA-Übersetzungen. Mitwirkende sind willkommen: https://github.com/pokemon-unbound-de/glyphwerk
+Pokémon Unbound ist das Originalprojekt von Skeli und Team. KI-Werkzeuge unterstützten das Übersetzungs- und Prüfteam.
+
+**English summary.** German translation of Pokémon Unbound 1.0.1, update v1.0.3. Your save stays valid, but back it up first. The five battle status labels are now unified across all four battle slots in German, the `Ü` glyph was fixed across all four font banks, 370 dialogues were polished from workshop edits including the last three remaining English script texts, and 98.48 % of catalog text pointers were natively verified in emulator checks. **Better protection when a save is interrupted:** the update can recover additional save data if saving was interrupted. In our tests, the Poké Ball pocket and the DexNav search levels were kept. Save once completely after updating, and always let saving finish. Especially after the Hall of Fame, there are cases where the protection has not been proven yet. We were also able to reproduce the original bug in the original English version of Pokémon Unbound.
+Patch in your browser with your own ROM: https://patch.pokemonunboundde.studio/ (choose "Stable"). No ROMs here. Checksums: `MD5.txt`, `PRUEFSUMMEN.txt`.
+Bug reports: Discord forum `#stable-bugs`: https://discord.gg/fSkhHppgcv
+Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/pokemon-unbound-de/glyphwerk
+Pokémon Unbound is the original project by Skeli and team. AI tools supported the translation and review team.
+
 ## v1.0.1 (2026-11-30)
 
 **Build:** `6f154856d2bbca423cae867f410a475f` (SHA-256 `4434d16041866cb8da52493eb6d041d02143cb7ef583a218900a12167f0e7046`) · **Patches:** `pokemon_unbound_de_v1.0.1_von_firered_usa.bps` (Hauptweg, FireRed USA Rev 0) oder `pokemon_unbound_de_v1.0.1.bps` (Unbound EN v1.0.1) · Prüfsummen: `MD5.txt`, `PRUEFSUMMEN.txt`

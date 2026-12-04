@@ -6,7 +6,7 @@ Stand: November 2026. Aktuelle Version: siehe [Releases](https://github.com/poke
 
 1. **Beta-Updates (v0.1.x)**: gemeldete Fehler wurden als ganze Fehlerklasse behoben, jede mit einer
    automatischen Prüfung. Was sich geändert hat: [CHANGELOG](CHANGELOG.md).
-2. **Stable (aktuell v1.0.1, bis zum Champ durchspielbar, mit deutschen Credits im Abspann)**: Einzelheiten im
+2. **Stable (aktuell v1.0.3, bis zum Champ durchspielbar, mit deutschen Credits im Abspann)**: Einzelheiten im
    [CHANGELOG](CHANGELOG.md).
 3. **Danach:** Fehler, die ihr meldet, beheben wir weiter in Updates der 1.0.x-Linie. Stil- und Begriffswünsche
    sammeln wir für spätere Versionen.
