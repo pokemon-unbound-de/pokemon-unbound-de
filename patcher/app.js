@@ -136,6 +136,8 @@ async function start() {
       else console.warn(`Patch-Seite: Port-Version ${weitere.tag || '?'} unvollständig, nicht angeboten`);
     }
     let port = portVarianten[0] || null;
+    // Basis-Satz nennt die gewählte Port-Version (sonst stand bei v2.0.0 „passend: … v2.0.1“)
+    const mitGewaehltemPort = () => port ? Object.assign({}, release, { port }) : release;
     function portPatchesFuer(p) {
       const portName = `Pokemon_Unbound_2.1.1.1_DE_Port-${p.version}`;
       return {
@@ -337,7 +339,7 @@ async function start() {
       if (warteAufLinie && zielModus === modus) {   // passender Patch ist schon geladen und geprüft: nur freigeben
         warteAufLinie = false;
         ui.apply.disabled = false;
-        setStatus(`${RomErkennung.basisSatz({ grund: romGrund }, release)} Bereit zum Patchen (${release.version}).`, 'good');
+        setStatus(`${RomErkennung.basisSatz({ grund: romGrund }, mitGewaehltemPort())} Bereit zum Patchen (${release.version}).`, 'good');
         return;
       }
       try {
@@ -411,7 +413,7 @@ async function start() {
             zielSetzen(romGrund === 'port' ? 'port' : 'v101');
             zielAuto = true;
           }
-          const satz = RomErkennung.basisSatz({ grund: romGrund }, release);
+          const satz = RomErkennung.basisSatz({ grund: romGrund }, mitGewaehltemPort());
           setStatus(`${satz} ${istPort(modus) ? `Bereit für Port v${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
           return;
         }
