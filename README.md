@@ -2,14 +2,14 @@
 
 [![Neueste Version](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?include_prereleases&label=Neueste%20Version&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest)
 
-> **Das Sammelupdate ist da:** **v1.0.1**, die Stable-Fassung für Unbound 1.0.1, und **v2.0.0-rc.1**, der Release Candidate für Unbound 2.1.1.1. Alle Neuigkeiten kommen auf unserem [Discord](https://discord.gg/fSkhHppgcv).
+> **Aktuell:** **Port v2.0.1** für Unbound 2.1.1.1 und **Stable v1.0.3** für Unbound 1.0.1. **Als Nächstes** kommt ein großes Update für beide Versionen statt vieler kleiner: offizielle deutsche Pokédex-Texte und, wer mag, englische Originalnamen für Orte und Story-Figuren (bei Spielstart wählbar, nicht empfohlen). Alle Neuigkeiten kommen auf unserem [Discord](https://discord.gg/fSkhHppgcv).
 
-## Neu: Release Candidate für Pokémon Unbound 2.1.1.1 (v2.0.0-rc.1)
+## Port v2.0.1 für Pokémon Unbound 2.1.1.1
 
-**Die deutsche Version für die aktuelle Unbound-Version 2.1.1.1 ist fast fertig.** Neu sind unter anderem deutsche Trainerklassen, „Würfel“ statt „Cube“, rund 80 weitere übersetzte englische Texte, „VM“ statt „HM“ im Scanner und mehr Schutz beim Speicherfehler aus dem Original ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0-rc.1)). Kommt in den nächsten 7 Tagen kein schwerer Fehler, wird genau dieser Stand die fertige Version 2.0.0. Bitte meldet noch einmal alles, was euch auffällt.
+**Die deutsche Version für die aktuelle Unbound-Version 2.1.1.1 ist fertig** ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.1)). Wer online auf linkcable.app spielen will, nimmt **Port v2.0.0**. Beide Versionen gibt es auf der Patch-Seite.
 
-·  🧩 **[Port im Browser patchen](https://patch.pokemonunboundde.studio/)** (Auswahl „Port Unbound 2.1.1.1 DE“; geht mit deiner eigenen **Unbound-2.1.1.1-ROM (englisch)** oder mit **Pokémon FireRed (USA) Rev 0**)
-·  📦 **[Release v2.0.0-rc.1](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0-rc.1)** (beide `.bps`-Dateien und Prüfsummen)
+·  🧩 **[Port im Browser patchen](https://patch.pokemonunboundde.studio/)** (geht mit deiner eigenen **Unbound-2.1.1.1-ROM (englisch)** oder mit **Pokémon FireRed (USA) Rev 0**)
+·  📦 **[Release port-v2.0.1](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.1)** (beide `.bps`-Dateien und Prüfsummen) · [port-v2.0.0 für linkcable.app](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0)
 ·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** (Fehler melden im Forum `#port-bugs`)
 ·  🛠️ **[Wie wir den Port gebaut haben](docs/PORT_BAU.md)**
 
@@ -17,17 +17,19 @@ Sichere vor dem ersten Start deinen Spielstand.
 
 ## Stable-Linie für Unbound 1.0.1
 
-**Stable v1.0.1 ist da.** Für **Unbound 1.0.1** ist die Übersetzung fertig, mit deutschen Credits im Abspann. Neu in v1.0.1: weitere übersetzte englische Texte, ein einheitlicher Stil nach euren Meldungen und mehr Schutz beim Speicherfehler aus dem Original ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.1)). Dein Spielstand bleibt gültig.
+**Stable v1.0.3 ist die aktuelle Fassung** für **Unbound 1.0.1**, mit deutschen Credits im Abspann ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.3)). Dein Spielstand bleibt gültig.
 
 Spiel Pokémon Unbound auf Deutsch – mit den offiziellen deutschen Pokémon-Begriffen, **bis zum Champ durchspielbar**.
 
 ·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** 
-·  👉 **[Download (neueste Stable-Linie, Unbound 1.0.1, v1.0.1)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.1)** 
+·  👉 **[Download (Stable-Linie, Unbound 1.0.1, v1.0.3)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.3)** 
 ·  📖 **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)** 
 ·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** 
 ·  🇩🇪 **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)**
 
-*English in short:* a German fan translation of Pokémon Unbound, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. The text is AI-assisted and machine-checked, human review is ongoing. Full English section further below.
+**Transparenz:** Wir nutzen KI-Werkzeuge, zum Beispiel für Übersetzungsentwürfe und automatische Prüfungen von Zeilenbreite, Steuerzeichen und Namen. Geprüft und freigegeben wird von Menschen: Kein Release geht ohne menschliche Prüfung raus.
+
+*English in short:* a German fan translation of Pokémon Unbound, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. We use AI tools for drafts and automated checks; every release is reviewed and approved by humans. Full English section further below.
 
 <p align="center">
   <img src="docs/screenshots/01_title_unbound_de.png" alt="Pokémon Unbound auf Deutsch – Titelbildschirm (German title screen)" width="320">
@@ -50,15 +52,15 @@ Klappt etwas nicht? Meist ist es die falsche Basis-ROM – die [Patch-Anleitung]
 
 Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missionsbuch, dazu der Titelbildschirm, die Typ-Symbole, der Trainerpass und weitere Grafiken. Ein Test-Bot hat Intro, Wild- und Trainerkampf, Fang, Doppelkampf, Pokédex, Tasche, PC sowie Speichern und Laden im Emulator durchgespielt – ohne Hänger.
 
-## Stand Stable v1.0.1
+## Stand Stable v1.0.3
 
 - **Bis zum Champ durchspielbar** – komplett getestet von **NevioCore** und **DMkiller**, mit deutschen Credits im Abspann für alle, die mitgeholfen haben.
 - **Fehler gefunden?** Melde sie auf dem [Discord](https://discord.gg/fSkhHppgcv). Wir beheben sie weiter in Updates. Wichtig sind uns vor allem englische Reste, Text, der aus dem Fenster läuft, Grammatik und Umlaute, Grafikfehler und Absturz- oder Speicherprobleme. Stil- und Begriffswünsche sammeln wir gern für spätere Versionen.
 
-- Die Übersetzung ist **KI-gestützt** und automatisch geprüft, aber vieles hat noch kein Mensch gegengelesen.
+- Die Übersetzung ist **KI-gestützt** und automatisch geprüft. Releases prüfen und geben Menschen frei; Meldungen aus der Community prüfen wir von Hand.
 - Manche Namen sind wegen fester Zeichenlimits gekürzt (z. B. einzelne Item-Namen) – Liste: `ABKUERZUNGEN.md` auf der Release-Seite.
 - Basis ist Unbound **v1.0.1**, nicht die aktuelle Version 2.x. Spielstände von 2.x passen nicht.
-- **Port auf Unbound 2.1.1.1:** Seit dem 18.11.2026 gibt es den Port, jetzt als Release Candidate **v2.0.0-rc.1** (siehe oben), siehe auch [Roadmap](ROADMAP.md). Die Basis dieser Stable-Linie bleibt Unbound 1.0.1.
+- **Port auf Unbound 2.1.1.1:** Seit dem 03.12.2026 ist der Port als **v2.0.1** fertig (siehe oben), siehe auch [Roadmap](ROADMAP.md). Die Basis dieser Stable-Linie bleibt Unbound 1.0.1.
 
 Offene Fehler, die wir schon kennen:
 
@@ -98,11 +100,11 @@ Am besten mit: Ort im Spiel + Screenshot + (gern) deinem Textvorschlag.
 
 ## English
 
-**The German fan translation of Pokémon Unbound is out:** Stable v1.0.1 for Unbound 1.0.1, and release candidate v2.0.0-rc.1 for the current Unbound 2.1.1.1. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology.
+**The German fan translation of Pokémon Unbound is out:** Port v2.0.1 for the current Unbound 2.1.1.1 (v2.0.0 for online play on linkcable.app), and Stable v1.0.3 for Unbound 1.0.1. Next up is one big update for both versions: official German Pokédex entries and an optional start-of-game setting for the original English names of places and story characters (not recommended). Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology.
 
 **How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), select your own legal **Pokémon FireRed (USA) Rev 0** and create the German ROM right in your browser (result is checksum-verified, your ROM is not uploaded). Alternatively, download **one** `.bps` patch from the [latest release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest) – for **FireRed (USA) Rev 0** or **Pokémon Unbound (EN) v1.0.1** – and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. MD5 checksums are in `MD5.txt` and the [patch guide](docs/PATCH_ANLEITUNG.md). **No ROMs are provided.**
 
-**Good to know:** the translation is AI-assisted and machine-checked (text width, names, control codes, plus an emulator test bot), but much of it hasn't been proofread by humans yet. Some names are shortened due to fixed character limits. The Pokédex shows height in meters since v0.1.6 (weight has been in kg since v0.1.4). Known open bugs are pinned in `#bekannte-fehler` on Discord. This stable line is based on Unbound **v1.0.1**. **Stable v1.0.1 is out for Unbound 1.0.1, and the port for Unbound 2.1.1.1 is now at release candidate v2.0.0-rc.1.** If no serious bug turns up within 7 days, this exact build becomes the final 2.0.0. Patch it in the [browser](https://patch.pokemonunboundde.studio/) (choose "Port Unbound 2.1.1.1 DE") with your own legal Unbound 2.1.1.1 (EN) or FireRed (USA) Rev 0 ROM, or take a `.bps` from the [release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0-rc.1). Back up your save first. How it was built: [docs/PORT_BAU.md](docs/PORT_BAU.md). See the [CHANGELOG](CHANGELOG.md) for what changed.
+**Good to know:** we use AI tools for translation drafts and automated checks (text width, names, control codes, plus an emulator test bot); every release is reviewed and approved by humans, and reported issues are checked by hand. Some names are shortened due to fixed character limits. The Pokédex shows height in meters since v0.1.6 (weight has been in kg since v0.1.4). Known open bugs are pinned in `#bekannte-fehler` on Discord. This stable line is based on Unbound **v1.0.1**. **Stable v1.0.3 is out for Unbound 1.0.1, and the port for Unbound 2.1.1.1 is final as v2.0.1.** Patch it in the [browser](https://patch.pokemonunboundde.studio/) with your own legal Unbound 2.1.1.1 (EN) or FireRed (USA) Rev 0 ROM, or take a `.bps` from the [release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.1). Back up your save first. How it was built: [docs/PORT_BAU.md](docs/PORT_BAU.md). See the [CHANGELOG](CHANGELOG.md) for what changed.
 
 **Help us:** report anything odd in [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` or `#port-bugs`, English is fine), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or via [GitHub Issues](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new?template=01-uebersetzungsfehler.yml). German speakers who proofread are especially welcome.
 
