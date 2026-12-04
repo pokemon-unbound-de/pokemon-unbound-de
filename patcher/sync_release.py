@@ -89,6 +89,9 @@ def port_block_aus(local_port):
              "baseSha256": PORT_UNBOUND_SHA256, "baseSize": PORT_UNBOUND_SIZE}
     if tag.startswith("port-beta"):
         block.update({field: local_port[field] for field in PORT_PIN_FIELDS if field in local_port})
+    if local_port.get("weitere"):                     # Konfiguration der Versionswahl bleibt erhalten, ohne Patchpfade
+        block["weitere"] = [{"tag": tag, "label": label, "outputMd5": md5}
+                            for tag, label, md5 in weitere_config(local_port)]
     return block
 
 
@@ -151,6 +154,7 @@ def load_port_release(tag):
         raise ValueError("unexpected port result size")
     version = "2.1.1.1-" + tag[len("port-"):] if beta_tag else tag[len("port-v"):]
     return {"tag": tag, "version": version, "url": release["html_url"], "checksums_sha": checksums_sha,
+            "prerelease": release.get("prerelease") is True,
             "base_crc32": sum_b["crc32"], "output_md5": sum_r["md5"], "output_crc32": sum_r["crc32"],
             "output_sha256": sum_r["sha256"], "patches": patches}
 
@@ -170,22 +174,71 @@ def port_block_an(info, configured=None):
     return block
 
 
-def port_cached(info):
+# --- Weitere Port-Versionen (Versionswahl auf der Seite, 03.12.) ------------------------------------------------------
+# release.json -> port.weitere: [{"tag": "port-v2.0.0", "label": "…", "outputMd5": "<32 hex>"}]. Der Hauptblock (port.*)
+# bleibt die empfohlene Version, damit alles, was ihn schon liest, unverändert funktioniert. Jede weitere Version kommt
+# aus ihrem eigenen regulären Release, ihre Ergebnis-MD5 ist im Repo gepinnt und muss zu PRUEFSUMMEN.txt passen.
+WEITERE_LABEL = re.compile(r"[^<>\"&]{1,80}")
+
+
+def weitere_pfade(tag):
+    slug = re.sub(r"[^a-z0-9]+", "_", tag[len("port-"):].lower())   # Trenner bleiben: v2.0.10 ≠ v2.0.1.0 (Review #85)
+    return f"patches/port_{slug}_firered_rev0.bps", f"patches/port_{slug}_unbound_2111.bps"
+
+
+def weitere_config(local_port):
+    """Prüft die eingecheckte Liste port.weitere -> [(tag, label, outputMd5)]. Ungültiges bricht ab."""
+    eintraege = local_port.get("weitere") or []
+    if not isinstance(eintraege, list):
+        raise ValueError("port.weitere must be a list")
+    gesehen = {str(local_port.get("tag", ""))}
+    config = []
+    for eintrag in eintraege:
+        tag, label, md5 = (str(eintrag.get(k, "")) for k in ("tag", "label", "outputMd5"))
+        if not PORT_TAG.fullmatch(tag) or tag.startswith("port-beta") or tag in gesehen:
+            raise ValueError(f"port.weitere: invalid or duplicate tag {tag!r}")
+        if not WEITERE_LABEL.fullmatch(label) or not re.fullmatch(r"[a-f0-9]{32}", md5):
+            raise ValueError(f"port.weitere {tag}: label or outputMd5 invalid")
+        if any(weitere_pfade(tag) == weitere_pfade(alt) for alt, _, _ in config):
+            raise ValueError(f"port.weitere {tag}: patch paths collide with another version")
+        gesehen.add(tag)
+        config.append((tag, label, md5))
+    return config
+
+
+def weitere_block(info, label, pinned_md5, main_info):
+    if info["tag"].startswith("port-beta") or info.get("prerelease") is not False:
+        raise ValueError(f"port.weitere {info['tag']}: prereleases are not allowed")
+    if info["output_md5"] != pinned_md5:
+        raise ValueError(f"port.weitere {info['tag']}: output MD5 {info['output_md5']} differs from pinned {pinned_md5}")
+    if info["base_crc32"] != main_info["base_crc32"]:
+        raise ValueError(f"port.weitere {info['tag']}: Unbound base CRC differs from main port")
+    firered_path, unbound_path = weitere_pfade(info["tag"])
+    return {"tag": info["tag"], "version": info["version"], "label": label,
+            "outputMd5": info["output_md5"], "outputCrc32": info["output_crc32"],
+            "fireredPatch": firered_path, "fireredPatchSha256": info["patches"]["firered"]["sha256"],
+            "unboundPatch": unbound_path, "unboundPatchSha256": info["patches"]["unbound"]["sha256"],
+            "checksumsAssetSha256": info["checksums_sha"], "releaseUrl": info["url"]}
+
+
+def port_wege(info, firered_path=PORT_FIRERED_PATH, unbound_path=PORT_UNBOUND_PATH):
+    return (("firered", SITE / firered_path, BASE_CRC32),
+            ("unbound", SITE / unbound_path, int(info["base_crc32"], 16)))
+
+
+def port_cached(info, firered_path=PORT_FIRERED_PATH, unbound_path=PORT_UNBOUND_PATH):
     """True, wenn beide Port-Patches lokal schon vorliegen und zu Release und Zielprüfsumme passen."""
     try:
-        return (cached_patch_matches((SITE / PORT_FIRERED_PATH).read_bytes(), info["patches"]["firered"]["sha256"],
-                                     info["output_crc32"], BASE_CRC32)
-                and cached_patch_matches((SITE / PORT_UNBOUND_PATH).read_bytes(), info["patches"]["unbound"]["sha256"],
-                                         info["output_crc32"], int(info["base_crc32"], 16)))
+        return all(cached_patch_matches(path.read_bytes(), info["patches"][key]["sha256"], info["output_crc32"], source_crc)
+                   for key, path, source_crc in port_wege(info, firered_path, unbound_path))
     except OSError:
         return False
 
 
-def port_patches(info):
+def port_patches(info, firered_path=PORT_FIRERED_PATH, unbound_path=PORT_UNBOUND_PATH):
     """Lädt beide Port-Patches, prüft SHA256 und BPS-CRCs (beide Wege -> dieselbe Ergebnis-CRC). -> [(Daten, Pfad)]"""
     files = []
-    for key, path, source_crc in (("firered", SITE / PORT_FIRERED_PATH, BASE_CRC32),
-                                  ("unbound", SITE / PORT_UNBOUND_PATH, int(info["base_crc32"], 16))):
+    for key, path, source_crc in port_wege(info, firered_path, unbound_path):
         data = fetch(info["patches"][key]["url"])
         if hashlib.sha256(data).hexdigest() != info["patches"][key]["sha256"]:
             raise ValueError(f"port patch {key}: asset digest mismatch")
@@ -222,10 +275,18 @@ def main():
     local_port = local.get("port") if isinstance(local.get("port"), dict) else {}
     port_info = load_port_release(str(local_port.get("tag", ""))) if local_port.get("enabled") is True else None
     port_wanted = port_block_an(port_info, local_port) if port_info else port_block_aus(local_port)
+    weitere = []                                                   # [(info, block)] je weiterer Port-Version
+    if port_info:
+        for tag, label, pinned_md5 in weitere_config(local_port):
+            info = load_port_release(tag)
+            weitere.append((info, weitere_block(info, label, pinned_md5, port_info)))
+        if weitere:
+            port_wanted["weitere"] = [block for _, block in weitere]
     if manifest_path.exists() and patch_path.exists() and unbound_path.exists():
         local_patch = patch_path.read_bytes()
         same = (local.get("version") == version and local.get("port") == port_wanted
                 and (port_info is None or port_cached(port_info))
+                and all(port_cached(info, block["fireredPatch"], block["unboundPatch"]) for info, block in weitere)
                 and local.get("unboundVersion") == unbound_version
                 and local.get("patchSha256") == patch_sha and local.get("checksumsAssetSha256") == checksums_sha
                 and local.get("baseMd5") == BASE_MD5 and local.get("baseCrc32") == f"{BASE_CRC32:08x}"
@@ -281,6 +342,8 @@ def main():
         "port": port_wanted,
     }
     port_files = port_patches(port_info) if port_info else []     # nur bei port.enabled; vor dem ersten Schreiben geprüft
+    for info, block in weitere:
+        port_files += port_patches(info, block["fireredPatch"], block["unboundPatch"])
     for data, path in ((patch, patch_path), (unbound_patch, unbound_path), *port_files):
         with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as staged:
             staged.write(data)
@@ -292,6 +355,8 @@ def main():
         staged_manifest = staged.name
     os.replace(staged_manifest, manifest_path)
     port_text = f"Port {port_info['version']} AN" if port_info else "Port AUS"
+    if weitere:
+        port_text += " (+ " + ", ".join(block["version"] for _, block in weitere) + ")"
     print(f"SYNCED {version}: BPS CRC {target_crc:08x}, SHA256 {patch_sha}; {port_text}")
 
 
