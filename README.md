@@ -62,18 +62,17 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 30.11.2026) -->
-- Kampf-Intro „Arenaleiter“ bei Frauen (+ Thronfolgerin, Ass-Trainerin)
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 04.12.2026) -->
 - Datum DE-Format, Doppelfragen Speichern/Attacke lernen
-- Stockwerke EN (B2F, 1F …) → „2. UG, 1. UG, EG, 1. OG, 2. OG …“ global …
 - Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) *(eigener Track)*
 - Feature Port: Link-Kampf reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
-- „Poké Mart“ in Texten + Schild-Tileset („MARKT“)
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
 - Würfel-Menü: Reststrich neben „Missionslog“ (Grafik- oder Fensterrest; der …
 - Spieler-Pronomen dort, wo das Original nicht verzweigt (13 neutrale Texte) *(folgt mit dem Port 2.1.1.1)*
-- … und 2 weitere – komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
+- Kanon-Abweichungen Items/Attacken (z. B. Glare „Giftblick“ ≠ „Schlangenblick“, … *(folgt mit dem Port 2.1.1.1)*
+- Deutsche Tastatur (QWERTZ/Umlaute) in Namenseingabe *(folgt mit dem Port 2.1.1.1)*
+- komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
 <!-- BEKANNT:ENDE -->
 
 Was sich mit jeder Version geändert hat, steht im [CHANGELOG](CHANGELOG.md). Bereits gemeldete Fehler: angehefteter Beitrag „📌 Bekannte Fehler“ in `#bekannte-fehler` auf Discord.
@@ -140,20 +139,20 @@ Pokémon and Pokémon Unbound are owned by their respective rights holders. This
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 30.11.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 04.12.2026) -->
 ## Fehlerliste – für Interessierte & Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 30.11.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 04.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v1.0.1 Stable | ✔ veröffentlicht |
+| v1.0.3 Stable | ✔ veröffentlicht |
 | Pokédex-Einträge offiziell (#117) | eigener Track, schrittweise |
-| Port auf Unbound 2.1.1.1 | Release Candidate v2.0.0-rc.1 (30.11.2026) · ohne schweren Fehler in 7 Tagen wird genau dieser Stand v2.0.0 |
+| Port auf Unbound 2.1.1.1 | ✔ Port v2.0.1 veröffentlicht (03.12.2026) · v2.0.0 bleibt für Online auf linkcable.app wählbar |
 
 ## Mitmachen
 
