@@ -64,7 +64,7 @@ if (!mailOk) rot++;
 // Port-Freigabe: Meldungstext, Feature-Flag und Block-Prüfung
 const zusaetze = [];
 const gesperrt = E.erkenne(zweix, MB32, kopf('BPRE', 0), release, kennungen);
-zusaetze.push(['Meldung „Port-Beta noch nicht freigegeben“', gesperrt.titel === 'Port-Beta noch nicht freigegeben' && gesperrt.untertitel.includes('2.1.1.1')]);
+zusaetze.push(['Meldung „Port noch nicht freigegeben“', gesperrt.titel === 'Port noch nicht freigegeben' && gesperrt.untertitel.includes('2.1.1.1')]);
 const portAktiv = echt.port?.enabled === true;
 zusaetze.push(['release.json: Port-Basis-MD5 = 9cad8e77…', !echt.port || echt.port.baseMd5 === PORT_MD5]);
 zusaetze.push(['release.json: Port-Bereitschaft entspricht dem Flag', E.portBereit(echt) === portAktiv]);
