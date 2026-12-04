@@ -7,8 +7,9 @@ const require = createRequire(import.meta.url);
 const E = require('./rom_erkennung.js');
 const echt = JSON.parse(readFileSync(new URL('./release.json', import.meta.url), 'utf8'));
 const kennungen = JSON.parse(readFileSync(new URL('./rom_kennungen.json', import.meta.url), 'utf8'));
-// wie live (26.11.): Stable v1.0.0, Port 2.0.0-beta.3 freigegeben
-const live = { ...echt, version: 'v1.0.0', outputMd5: '155aba19258e1f7ccd00264961b643ee' };
+// Die eingecheckten Metadaten werden erst beim Deploy synchronisiert.
+const live = { ...echt, version: 'v1.0.0', outputMd5: '155aba19258e1f7ccd00264961b643ee',
+  port: { ...echt.port, version: '2.0.1' } };
 const aus = { ...live, port: { ...live.port, enabled: false } };
 const MB16 = 16777216, MB32 = 33554432, fake = '1'.repeat(32);
 
@@ -33,20 +34,23 @@ function fall(name, info, grund, satzMuster, rel = live) {
 
 // 1) Basis per Hash, ein Satz mit passender Version
 fall('FireRed Rev 0', E.erkenne(live.baseMd5, MB16, datei(64, [], 'BPRE'), live, kennungen), 'firered',
-  /^Das ist FireRed \(USA\) Rev 0 englisch, passend: v1\.0\.0 \(Unbound 1\.0\.1\) und die Port-Beta v2\.0\.0-beta\.3 \(Unbound 2\.1\.1\.1\)\.$/);
+  /^Das ist FireRed \(USA\) Rev 0 englisch, passend: v1\.0\.0 \(Unbound 1\.0\.1\) und der Port v2\.0\.1 \(Unbound 2\.1\.1\.1\)\.$/);
 fall('FireRed Rev 0, Port aus', E.erkenne(live.baseMd5, MB16, datei(64, [], 'BPRE'), aus, kennungen), 'firered',
   /^Das ist FireRed \(USA\) Rev 0 englisch, passend: v1\.0\.0\.$/);
 fall('Unbound EN 1.0.1', E.erkenne(live.unboundBaseMd5, MB32, datei(64, [], 'BPRE'), live, kennungen), 'unbound101',
   /^Das ist Unbound 1\.0\.1 englisch, passend: v1\.0\.0\.$/);
 fall('Unbound EN 2.1.1.1 (Beispiel aus dem Auftrag)', E.erkenne(live.port.baseMd5, MB32, datei(64, [], 'BPRE'), live, kennungen), 'port',
-  /^Das ist Unbound 2\.1\.1\.1 englisch, passend: Port-Beta v2\.0\.0-beta\.3\.$/);
+  /^Das ist Unbound 2\.1\.1\.1 englisch, passend: Port v2\.0\.1\.$/);
+const online = { ...live, port: { ...live.port, version: '2.0.0' } };
+fall('Unbound EN 2.1.1.1, Online-Port', E.erkenne(online.port.baseMd5, MB32, datei(64, [], 'BPRE'), online, kennungen), 'port',
+  /^Das ist Unbound 2\.1\.1\.1 englisch, passend: Port v2\.0\.0\.$/);
 fall('Unbound EN 2.1.1.1, Port aus', E.erkenne(live.port.baseMd5, MB32, datei(64, [], 'BPRE'), aus, kennungen), 'port_gesperrt', /noch nicht freigegeben/);
 
 // 2) schon gepatcht: aktuell (beide Linien) und ältere Version
 fall('schon v1.0.0', E.erkenne(live.outputMd5, MB32, datei(64, [], 'BPRE'), live, kennungen), 'bereits_gepatcht',
   /^Das ist schon Pokémon Unbound DE v1\.0\.0, die neueste Version\.$/);
-fall('schon Port-Beta 2.0.0-beta.3', E.erkenne(live.port.outputMd5, MB32, datei(64, [], 'BPRE'), live, kennungen), 'bereits_gepatcht',
-  /^Das ist schon die deutsche Port-Beta 2\.0\.0-beta\.3, die neueste Version\.$/);
+fall('schon Port 2.0.1', E.erkenne(live.port.outputMd5, MB32, datei(64, [], 'BPRE'), live, kennungen), 'bereits_gepatcht',
+  /^Das ist schon der deutsche Port 2\.0\.1, die neueste Version\.$/);
 const alt = Object.keys(kennungen.bereits_gepatcht).find(k => kennungen.bereits_gepatcht[k] === 'Pokémon Unbound DE v0.1');
 fall('schon ältere DE-Version', E.erkenne(alt, MB32, datei(64, [], 'BPRE'), live, kennungen), 'bereits_gepatcht',
   /^Das ist schon Pokémon Unbound DE v0\.1, passend: keine unserer Versionen\.$/);
@@ -100,6 +104,8 @@ assert.equal(mib20.grund, 'unbound2x');
 assert.ok(/mit 20 MB/.test(mib20.satz) && !/32/.test(mib20.satz), `20 MiB: ${mib20.satz}`);
 assert.match(E.erkenne(fake, MB32, datei(64, [], 'BPRE'), live, kennungen).satz, /mit 32 MB/);
 const html = readFileSync(new URL('./index.html', import.meta.url), 'utf8');
+assert.match(html, /value="port"> Port Unbound 2\.1\.1\.1 DE <small>Stable<\/small>/);
+assert.doesNotMatch(html + app + readFileSync(new URL('./rom_erkennung.js', import.meta.url), 'utf8'), /Port-Beta|Beta-Patch/);
 assert.ok(/Datenschutz:/.test(html) && /IP-Adressen werden nicht gespeichert/.test(html) && !/Prüfsummen-Anfang/.test(html), 'Datenschutzsatz');
 // Hinweis I5: die Hilfe-Mail enthält MD5/CRC32, also nicht „verlassen deinen Browser nicht“
 assert.ok(/Keine Prüfsummen an die Seitenstatistik/.test(html) && !/verlassen deinen Browser nicht/.test(html), 'Datenschutzsatz vs. Hilfe-Mail');

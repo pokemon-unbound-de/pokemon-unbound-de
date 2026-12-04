@@ -124,7 +124,7 @@ async function start() {
       inputCrc32: parseInt(release.unboundBaseCrc32, 16),
       outputName
     } : null;
-    // Port-Beta (Unbound 2.1.1.1 DE): nur wenn release.port.enabled === true und der Block vollständig ist (Feature-Flag, Standard AUS)
+    // Port (Unbound 2.1.1.1 DE): nur wenn release.port.enabled === true und der Block vollständig ist
     // Versionswahl (03.12.): port.* ist die empfohlene Version (Standard), port.weitere[] sind ältere Versionen aus ihrem
     // eigenen Release (z. B. v2.0.0 für Online auf linkcable.app). Jede Version bringt eigene Patches und eigene Ziel-MD5.
     const portHaupt = RomErkennung.portBereit(release) ? release.port : null;
@@ -193,7 +193,7 @@ async function start() {
       ui.ziel.hidden = false;
       ui.portHinweis.hidden = true;
       ui.feldHinweis.textContent = '.gba · FireRed USA Rev 0, Unbound EN 1.0.1 oder 2.1.1.1';
-      ui.basisHinweis.textContent = 'Du benötigst eine eigene legale Sicherung: FireRed (USA) Rev 0 oder Pokémon Unbound (EN) 1.0.1 – für die Port-Beta Pokémon Unbound (EN) 2.1.1.1 (genau diese Version). Nicht passend: FireRed Rev 1, die deutsche Feuerrote Edition, BlattGrün, andere Unbound-2.x-Versionen oder eine schon gepatchte deutsche ROM.';
+      ui.basisHinweis.textContent = 'Du benötigst eine eigene legale Sicherung: FireRed (USA) Rev 0 oder Pokémon Unbound (EN) 1.0.1. Für den Port passt auch Pokémon Unbound (EN) 2.1.1.1 (genau diese Version). Nicht passend: FireRed Rev 1, die deutsche Feuerrote Edition, BlattGrün, andere Unbound-2.x-Versionen oder eine schon gepatchte deutsche ROM.';
     } else {
       ui.portHinweis.textContent = 'Der Patch für Unbound EN 2.1.1.1 ist hier noch nicht verfügbar. Die passende Basis wird bereits erkannt. Infos zum Start gibt es auf Discord.';
       ui.portHinweis.hidden = false;
@@ -223,7 +223,7 @@ async function start() {
       if (romGrund === 'port' && ziel === 'v101') {
         return { grund: 'v101_falsche_basis', satz: RomErkennung.basisSatz({ grund: 'port' }, release),
           titel: 'Falsche Linie: diese ROM passt nur zum Port', untertitel: 'Unbound EN 2.1.1.1 erkannt',
-          text: 'Wähle oben „Port-Beta“, dann passt deine ROM. Für „Unbound 1.0.1“ brauchst du FireRed (USA) Rev 0 oder Unbound EN 1.0.1.' };
+          text: 'Wähle oben „Port Unbound 2.1.1.1 DE“, dann passt deine ROM. Für „Unbound 1.0.1“ brauchst du FireRed (USA) Rev 0 oder Unbound EN 1.0.1.' };
       }
       return null;
     }
@@ -285,7 +285,7 @@ async function start() {
     // I8 27.11. (Spieler-Prüfung): Der Direkt-Download nennt, für welche Basis der BPS ist (vorher immer nur „BPS-Patch“,
     // Unbound-1.0.1-Nutzer luden den FireRed-Patch und er schlug im Emulator fehl).
     function bpsBeschriften() {
-      directPatch.textContent = `Nur BPS-Patch direkt herunterladen (für ${WEG_NAME[WEG_VON_MODUS[modus]]}${istPort(modus) ? ', Port-Beta' : ''})`;
+      directPatch.textContent = `Nur BPS-Patch direkt herunterladen (für ${WEG_NAME[WEG_VON_MODUS[modus]]}${istPort(modus) ? ', Port' : ''})`;
     }
     bpsBeschriften();
 
@@ -369,7 +369,7 @@ async function start() {
       for (const radio of ui.ziel.querySelectorAll('input[name=ziel]')) {
         radio.addEventListener('change', () => zielGeaendert(radio.value));
       }
-      // Unbound 2.x erkannt: ein Klick stellt oben auf „Port-Beta“ um (eigene Entscheidung der Person, nichts automatisch)
+      // Unbound 2.x erkannt: ein Klick wählt oben den Port
       ui.hilfeAktion.addEventListener('click', () => zielGeaendert('port'));
       portVarianten.forEach((variante, index) => {     // Texte aus release.json nur als Text einsetzen
         const label = document.createElement('label');

@@ -12,7 +12,7 @@
     return { code, rev: u8[0xBC], gba: u8[0xB2] === 0x96 };   // 0xB2 = 0x96 steht in jedem echten GBA-Header
   }
 
-  /* Port-Beta (Unbound 2.1.1.1 DE): nur "bereit", wenn release.port.enabled === true UND der Block vollständig und
+  /* Port (Unbound 2.1.1.1 DE): nur "bereit", wenn release.port.enabled === true UND der Block vollständig und
      wohlgeformt ist (Feature-Flag, Standard AUS). Alles andere gilt als „noch nicht freigegeben“. */
   const HEX32 = /^[a-f0-9]{32}$/, HEX64 = /^[a-f0-9]{64}$/, HEX8 = /^[a-f0-9]{8}$/;
   function portBereit(release) {
@@ -60,13 +60,13 @@
     const port = portBereit(release) ? release.port : null;
     const v = release.version || '';
     const pv = port ? `v${String(port.version).replace(/^v/, '')}` : '';
-    const beide = port ? `${v} (Unbound 1.0.1) und die Port-Beta ${pv} (Unbound 2.1.1.1)` : v;
+    const beide = port ? `${v} (Unbound 1.0.1) und der Port ${pv} (Unbound 2.1.1.1)` : v;
     const keiner = 'passend: keine unserer Versionen';   // was stattdessen nötig ist, steht im Hilfetext darunter
     switch (info.grund) {
       case 'firered': return `Das ist FireRed (USA) Rev 0 englisch, passend: ${beide}.`;
       case 'unbound101': return `Das ist Unbound 1.0.1 englisch, passend: ${v}.`;
-      case 'port': return `Das ist Unbound 2.1.1.1 englisch, passend: ${pv ? 'Port-Beta ' + pv : 'die Port-Beta (noch nicht freigegeben)'}.`;
-      case 'port_gesperrt': return 'Das ist Unbound 2.1.1.1 englisch, passend: die Port-Beta, die hier noch nicht freigegeben ist.';
+      case 'port': return `Das ist Unbound 2.1.1.1 englisch, passend: ${pv ? 'Port ' + pv : 'der Port (noch nicht freigegeben)'}.`;
+      case 'port_gesperrt': return 'Das ist Unbound 2.1.1.1 englisch, passend: der Port, der hier noch nicht freigegeben ist.';
       case 'bereits_gepatcht': return `Das ist schon ${info.version_de || 'eine deutsche Version'}, ${info.aktuell ? 'die neueste Version' : keiner}.`;
       // Größe aus der Datei, nicht aus der Gruppe (Review I5 25.11. P1: 20 MiB hieß sonst „32-MB-Datei“)
       case 'unbound2x': return `Das ist ${info.name_2x || `eine unbekannte FireRed-Datei${info.size ? ` mit ${mb(info.size).replace(/,0$/, '')} MB` : ''} (meist eine andere Unbound-Version oder eine ältere deutsche ROM)`}, ${keiner}.`;
@@ -104,14 +104,14 @@
 
   function basisText(release) {
     return portBereit(release)
-      ? 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1, für die Port-Beta genau Unbound EN 2.1.1.1'
+      ? 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1, für den Port genau Unbound EN 2.1.1.1'
       : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
   }
 
   /* -> { grund, titel, text, aktion? }
      grund: firered | unbound101 | port | port_gesperrt | bereits_gepatcht | unbound2x | patchdatei | archiv | spielstand |
             rev1 | de | leafgreen | firered_sprache | firered_veraendert | anderes_spiel | keine_gba | unbekannt
-     aktion (optional): 'zur_port_beta' = die Seite bietet einen Knopf „Zur Port-Beta wechseln“ an */
+     aktion (optional): 'zur_port_beta' = die Seite bietet einen Knopf „Zum Port wechseln“ an */
   function erkenne(md5, size, u8, release, kennungen, dateiname) {
     const info = erkenneGrund(md5, size, u8, release, kennungen, dateiname);
     info.satz = basisSatz(Object.assign({ size }, info), release);
@@ -129,8 +129,8 @@
     const portBasis = (port.baseMd5 || '').toLowerCase();
     if (portBasis && md5 === portBasis) {                         // Unbound EN 2.1.1.1 = Basis des Ports
       if (portBereit(release)) return { grund: 'port' };
-      return { grund: 'port_gesperrt', titel: 'Port-Beta noch nicht freigegeben', untertitel: 'Unbound EN 2.1.1.1 erkannt',
-        text: 'Das ist Unbound EN 2.1.1.1, die Basis für den Port. Der Beta-Patch ist hier noch nicht verfügbar. Infos zum Start gibt es auf Discord. Für die bisherige Version brauchst du Unbound EN 1.0.1 oder FireRed (USA) Rev 0.' };
+      return { grund: 'port_gesperrt', titel: 'Port noch nicht freigegeben', untertitel: 'Unbound EN 2.1.1.1 erkannt',
+        text: 'Das ist Unbound EN 2.1.1.1, die Basis für den Port. Der Port-Patch ist hier noch nicht verfügbar. Infos zum Start gibt es auf Discord. Für die bisherige Version brauchst du Unbound EN 1.0.1 oder FireRed (USA) Rev 0.' };
     }
 
     // Schon deutsch: die aktuellen Ergebnisse stehen in release.json (nie veraltet), ältere in rom_kennungen.json
@@ -140,8 +140,8 @@
         text: 'Du musst nichts patchen: spiel einfach weiter.' };
     }
     if (port.outputMd5 && md5 === port.outputMd5.toLowerCase()) {
-      return { grund: 'bereits_gepatcht', version_de: `die deutsche Port-Beta ${port.version || ''}`.trim(), aktuell: true,
-        titel: 'Das ist schon die aktuelle Port-Beta', untertitel: 'Port-Beta DE erkannt',
+      return { grund: 'bereits_gepatcht', version_de: `der deutsche Port ${port.version || ''}`.trim(), aktuell: true,
+        titel: 'Das ist schon der aktuelle Port', untertitel: 'Port DE erkannt',
         text: 'Du musst nichts patchen: spiel einfach weiter.' };
     }
     const gepatcht = (kennungen.bereits_gepatcht || {})[md5];
@@ -156,7 +156,7 @@
       return { grund: 'unbound2x', name_2x: zweix, titel: `${zweix} erkannt`, aktion: portBereit(release) ? 'zur_port_beta' : undefined,
         text: portBereit(release)
           ? 'Für den Port passen FireRed (USA) Rev 0 oder genau Unbound EN 2.1.1.1 mit der jeweiligen passenden Prüfsumme. Der 1.0.1-Patch passt zu Unbound EN 1.0.1 oder FireRed (USA) Rev 0.'
-          : 'Für den Port passen genau Unbound EN 2.1.1.1 oder FireRed (USA) Rev 0. Der Beta-Patch ist hier noch nicht verfügbar. Für die bisherige Version kannst du Unbound EN 1.0.1 oder FireRed (USA) Rev 0 verwenden.' };
+          : 'Für den Port passen genau Unbound EN 2.1.1.1 oder FireRed (USA) Rev 0. Der Port-Patch ist hier noch nicht verfügbar. Für die bisherige Version kannst du Unbound EN 1.0.1 oder FireRed (USA) Rev 0 verwenden.' };
     }
 
     // Keine Spieldatei: Patch, Archiv, Spielstand (häufigster Teil von „unbekannt“, Wochenstatistik 23.11.)
@@ -199,7 +199,7 @@
       return { grund: 'unbound2x', titel: 'Nicht unterstützte Datei', aktion: portBereit(release) ? 'zur_port_beta' : undefined,
         text: 'Größe und Spielcode deuten auf eine veränderte FireRed-Datei hin; die Version lässt sich nicht sicher erkennen. Oft ist das eine andere Unbound-Version oder eine ältere deutsche Version von uns. Bitte FireRed (USA) Rev 0 oder Unbound EN 1.0.1 verwenden. ' + (portBereit(release)
           ? 'Für den Port passen FireRed (USA) Rev 0 oder genau Unbound EN 2.1.1.1 mit der jeweiligen passenden Prüfsumme.'
-          : 'Für den Port passen genau Unbound EN 2.1.1.1 oder FireRed (USA) Rev 0. Der Beta-Patch ist hier noch nicht verfügbar. Infos zum Start gibt es auf Discord.') };
+          : 'Für den Port passen genau Unbound EN 2.1.1.1 oder FireRed (USA) Rev 0. Der Port-Patch ist hier noch nicht verfügbar. Infos zum Start gibt es auf Discord.') };
     }
     if (h.code === 'BPRE' && h.rev === 1) {
       return { grund: 'rev1', titel: 'FireRed (USA) Rev 1 erkannt', untertitel: 'FireRed Rev 1 erkannt',
