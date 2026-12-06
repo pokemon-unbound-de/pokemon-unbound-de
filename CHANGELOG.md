@@ -89,7 +89,6 @@ Pokémon Unbound ist das Originalprojekt von Skeli und Team. KI-Werkzeuge unters
 - **Misa**: NSE-Grafikbearbeitung und Zusammenarbeit angeregt
 
 ### Werkzeuge
-- **Antony (gba_translator)**: Sprite-Inventar und Bearbeitungsworkflow bereitgestellt
 - **Complete FireRed Upgrade (CFRU)**: FireRed-Engine und Kampfsystem bereitgestellt
 - **pret/pokefirered**: FireRed-Dekompilierung als technische Referenz
 - **Floating IPS (Flips)**: BPS-Patches erzeugt und geprüft
@@ -165,7 +164,6 @@ Pokémon Unbound ist das Originalprojekt von Skeli und Team. KI-Werkzeuge unters
 - **Misa** – NSE-Grafikbearbeitung und Zusammenarbeit angeregt
 
 ### Werkzeuge
-- **Antony (gba_translator)** – Sprite-Inventar und Bearbeitungsworkflow bereitgestellt
 - **Complete FireRed Upgrade (CFRU)** – FireRed-Engine und Kampfsystem bereitgestellt
 - **pret/pokefirered** – FireRed-Dekompilierung als technische Referenz
 - **Floating IPS (Flips)** – BPS-Patches erzeugt und geprüft
