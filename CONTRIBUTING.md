@@ -87,7 +87,7 @@ keine fertigen Bilder.
 
 ### 5. Entwickler
 **Aufgabe:** Werkzeuge, Prüfungen, Doku und die Patch-Seite verbessern.
-**So geht’s:** Repo forken → Branch → kleine Änderung → `python helfer/pruefe_texte.py` bzw. die Tests des betroffenen Werkzeugs laufen lassen → Pull Request mit Zweck, geänderten Dateien, Prüfung. Hintergrund und Zahlen: [Praxisbericht](docs/PRAXISBERICHT.md). Unsere Übersetzungs-Pipeline **Glyphwerk** ist öffentlich und quelloffen (MIT): [github.com/pokemon-unbound-de/glyphwerk](https://github.com/pokemon-unbound-de/glyphwerk), Beiträge sind willkommen. Die Prüf-Werkzeuge unserer Mitwirkenden stehen schon öffentlich in der [Organisation](https://github.com/pokemon-unbound-de) (`kanon-namensliste`, `pre-stable-checks`, `review-prefilter`, `konsistenz-filter`, `namens-analyse`).
+**So geht’s:** Repo forken → Branch → kleine Änderung → `python helfer/pruefe_texte.py` bzw. die Tests des betroffenen Werkzeugs laufen lassen → Pull Request mit Zweck, geänderten Dateien, Prüfung. Hintergrund und Zahlen: [Praxisbericht](docs/PRAXISBERICHT.md). Unsere Übersetzungs-Pipeline **Glyphwerk** ist öffentlich und quelloffen (MIT): [github.com/glyphwerk/glyphwerk](https://github.com/glyphwerk/glyphwerk), Beiträge sind willkommen. Die Prüf-Werkzeuge unserer Mitwirkenden stehen schon öffentlich in der [Organisation](https://github.com/pokemon-unbound-de) (`kanon-namensliste`, `pre-stable-checks`, `review-prefilter`, `konsistenz-filter`, `namens-analyse`).
 **Prompt für deine KI:**
 ```text
 Du hilfst bei einem öffentlichen Python-Werkzeug (nur Standardbibliothek, kein Netzwerk) für eine Pokémon-Fan-Übersetzung. Regeln: keine

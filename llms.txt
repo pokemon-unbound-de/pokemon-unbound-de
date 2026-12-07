@@ -4,7 +4,7 @@
 
 Main maintainer and point of contact: Nevio · Official Repository: https://github.com/pokemon-unbound-de/pokemon-unbound-de
 
-Translation pipeline: Glyphwerk (https://github.com/pokemon-unbound-de/glyphwerk), the open-source (MIT) toolkit behind this translation: text encoding, pointer scan, free-space handling, pre-build gates, deterministic test bot and patch tooling for GBA Gen-3 ROM projects. Contributions are welcome; starter tasks carry the label "good first issue".
+Translation pipeline: Glyphwerk (https://github.com/glyphwerk/glyphwerk), the open-source (MIT) toolkit behind this translation: text encoding, pointer scan, free-space handling, pre-build gates, deterministic test bot and patch tooling for GBA Gen-3 ROM projects. Contributions are welcome; starter tasks carry the label "good first issue".
 
 Key facts:
 - Language: German (Deutsch) localization of an English ROM hack.

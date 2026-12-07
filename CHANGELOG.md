@@ -17,13 +17,13 @@ Unbound-Basis: 1.0.1 · Dein 1.0.1-Spielstand bleibt gültig. **Sichere ihn trot
 
 Patchen im Browser: https://patch.pokemonunboundde.studio/ (Auswahl „Stable“). Keine ROMs hier.
 Fehler melden: Discord-Forum `#stable-bugs`, ein Thread pro Fund mit Ort und Screenshot: https://discord.gg/fSkhHppgcv
-Erstellt mit Glyphwerk, unserem offenen Werkzeug für GBA-Übersetzungen. Mitwirkende sind willkommen: https://github.com/pokemon-unbound-de/glyphwerk
+Erstellt mit Glyphwerk, unserem offenen Werkzeug für GBA-Übersetzungen. Mitwirkende sind willkommen: https://github.com/glyphwerk/glyphwerk
 Pokémon Unbound ist das Originalprojekt von Skeli und Team. KI-Werkzeuge unterstützten das Übersetzungs- und Prüfteam.
 
 **English summary.** German translation of Pokémon Unbound 1.0.1, update v1.0.3. Your save stays valid, but back it up first. The five battle status labels are now unified across all four battle slots in German, the `Ü` glyph was fixed across all four font banks, 370 dialogues were polished from workshop edits including the last three remaining English script texts, and 98.48 % of catalog text pointers were natively verified in emulator checks. **Better protection when a save is interrupted:** the update can recover additional save data if saving was interrupted. In our tests, the Poké Ball pocket and the DexNav search levels were kept. Save once completely after updating, and always let saving finish. Especially after the Hall of Fame, there are cases where the protection has not been proven yet. We were also able to reproduce the original bug in the original English version of Pokémon Unbound.
 Patch in your browser with your own ROM: https://patch.pokemonunboundde.studio/ (choose "Stable"). No ROMs here. Checksums: `MD5.txt`, `PRUEFSUMMEN.txt`.
 Bug reports: Discord forum `#stable-bugs`: https://discord.gg/fSkhHppgcv
-Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/pokemon-unbound-de/glyphwerk
+Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/glyphwerk/glyphwerk
 Pokémon Unbound is the original project by Skeli and team. AI tools supported the translation and review team.
 
 ## v1.0.1 (2026-11-30)
@@ -57,7 +57,7 @@ Im Browser: https://patch.pokemonunboundde.studio/ (Auswahl „Stable“). Oder 
 Discord-Forum `#stable-bugs`, ein Thread pro Fund mit Ort und Screenshot: https://discord.gg/fSkhHppgcv
 
 ### Glyphwerk
-Die Übersetzung entsteht mit Glyphwerk, unserem offenen Werkzeug für GBA-Übersetzungen, bei dem jeder mitmachen kann: https://github.com/pokemon-unbound-de/glyphwerk
+Die Übersetzung entsteht mit Glyphwerk, unserem offenen Werkzeug für GBA-Übersetzungen, bei dem jeder mitmachen kann: https://github.com/glyphwerk/glyphwerk
 
 ### Credits
 
@@ -108,7 +108,7 @@ Danke an alle Tester und die ganze Community.
 **English summary.** German translation of Pokémon Unbound 1.0.1, update v1.0.1. Your save stays valid, but back it up first. This update translates the remaining English texts we know of (for example critical hits in double battles, the shop refusing to buy an item, Egg/Eggs, learning and forgetting moves, several battle messages) and smooths many texts. **Better protection when a save is interrupted:** the update can recover additional save data if saving was interrupted. In our tests, the Poké Ball pocket and the DexNav search levels were kept. Save once completely after updating, and always let saving finish. Especially after the Hall of Fame, there are cases where the protection has not been proven yet. We were also able to reproduce the original bug in the original English version of Pokémon Unbound.
 Patch in your browser with your own ROM: https://patch.pokemonunboundde.studio/ (choose "Stable"). No ROMs here. Checksums: `MD5.txt`, `PRUEFSUMMEN.txt`.
 Bug reports: Discord forum `#stable-bugs`, one thread per find with location and screenshot: https://discord.gg/fSkhHppgcv
-Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/pokemon-unbound-de/glyphwerk
+Built with Glyphwerk, our open source toolkit for GBA translations. Contributions are welcome: https://github.com/glyphwerk/glyphwerk
 Pokémon Unbound is the original project by Skeli and team. AI tools supported the translation and review team.
 
 ## v1.0.0 (2026-11-25)
