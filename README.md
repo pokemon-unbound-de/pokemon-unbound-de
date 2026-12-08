@@ -2,159 +2,139 @@
 
 [![Neueste Version](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?include_prereleases&label=Neueste%20Version&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest)
 
-> **Aktuell:** **Port v2.0.1** für Unbound 2.1.1.1 und **Stable v1.0.3** für Unbound 1.0.1. **Als Nächstes** kommt ein großes Update für beide Versionen statt vieler kleiner: offizielle deutsche Pokédex-Texte und, wer mag, englische Originalnamen für Orte und Story-Figuren (bei Spielstart wählbar, nicht empfohlen). Alle Neuigkeiten kommen auf unserem [Discord](https://discord.gg/fSkhHppgcv).
+> **Fertig:** **Stable v1.1.0** für Unbound 1.0.1 und **Port v2.1.0** für Unbound 2.1.1.1. Damit schließen wir unsere planmäßigen Updates ab. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
 
-## Port v2.0.1 für Pokémon Unbound 2.1.1.1
+| | Stable | Port |
+|---|---|---|
+| Für Unbound | **1.0.1** | **2.1.1.1** (aktuelle Version) |
+| Unsere Version | **v1.1.0** ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)) | **v2.1.0** ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)) |
+| Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 |
+| Fehler melden | Forum `#stable-bugs` | Forum `#port-bugs` |
 
-**Die deutsche Version für die aktuelle Unbound-Version 2.1.1.1 ist fertig** ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.1)). Wer online auf linkcable.app spielen will, nimmt **Port v2.0.0**. Beide Versionen gibt es auf der Patch-Seite.
+·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** (beide Linien, deine ROM wird nicht hochgeladen)
+·  📖 **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)**
+·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** · 🇩🇪 **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)** · 📚 **[Wiki](https://unboundwiki.de)**
+·  🛠️ **[Wie wir übersetzt haben](#wie-wir-übersetzt-haben)** und **[Glyphwerk](https://github.com/glyphwerk/glyphwerk)**
 
-·  🧩 **[Port im Browser patchen](https://patch.pokemonunboundde.studio/)** (geht mit deiner eigenen **Unbound-2.1.1.1-ROM (englisch)** oder mit **Pokémon FireRed (USA) Rev 0**)
-·  📦 **[Release port-v2.0.1](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.1)** (beide `.bps`-Dateien und Prüfsummen) · [port-v2.0.0 für linkcable.app](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.0)
-·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** (Fehler melden im Forum `#port-bugs`)
-·  🛠️ **[Wie wir den Port gebaut haben](docs/PORT_BAU.md)**
-
-Sichere vor dem ersten Start deinen Spielstand.
-
-## Stable-Linie für Unbound 1.0.1
-
-**Stable v1.0.3 ist die aktuelle Fassung** für **Unbound 1.0.1**, mit deutschen Credits im Abspann ([Release-Text](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.3)). Dein Spielstand bleibt gültig.
-
-Spiel Pokémon Unbound auf Deutsch – mit den offiziellen deutschen Pokémon-Begriffen, **bis zum Champ durchspielbar**.
-
-·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** 
-·  👉 **[Download (Stable-Linie, Unbound 1.0.1, v1.0.3)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.3)** 
-·  📖 **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)** 
-·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** 
-·  🇩🇪 **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)**
+Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app bleibt Port v2.0.0 auf der Patch-Seite wählbar.
 
 **Transparenz:** Wir nutzen KI-Werkzeuge, zum Beispiel für Übersetzungsentwürfe und automatische Prüfungen von Zeilenbreite, Steuerzeichen und Namen. Geprüft und freigegeben wird von Menschen: Kein Release geht ohne menschliche Prüfung raus.
 
-*English in short:* a German fan translation of Pokémon Unbound, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. We use AI tools for drafts and automated checks; every release is reviewed and approved by humans. Full English section further below.
+*English in short:* a German fan translation of Pokémon Unbound, finished for both Unbound 1.0.1 and 2.1.1.1, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. Full English section below.
 
 <p align="center">
-  <img src="docs/screenshots/01_title_unbound_de.png" alt="Pokémon Unbound auf Deutsch – Titelbildschirm (German title screen)" width="320">
-  <img src="docs/screenshots/04_glumanda_nutzt_kratzer.png" alt="Pokémon Unbound Deutsch – Glumanda nutzt Kratzer (German battle text)" width="320">
+  <img src="docs/screenshots/01_title_unbound_de.png" alt="Pokémon Unbound auf Deutsch: Titelbildschirm (German title screen)" width="320">
+  <img src="docs/screenshots/04_glumanda_nutzt_kratzer.png" alt="Pokémon Unbound Deutsch: Glumanda nutzt Kratzer (German battle text)" width="320">
 </p>
 
 ## In 3 Schritten spielen
 
-1. **[Patch-Seite](https://patch.pokemonunboundde.studio/) öffnen** (geht auch am Handy) und deine eigene **Pokémon FireRed (USA), Rev 0** auswählen.
-2. **Deutsche ROM erstellen** – die Seite prüft deine ROM, patcht im Browser auf die neueste Version und kontrolliert das Ergebnis. Deine ROM wird nicht hochgeladen.
+1. **[Patch-Seite](https://patch.pokemonunboundde.studio/) öffnen** (geht auch am Handy), Linie wählen und deine eigene ROM auswählen: **Pokémon FireRed (USA) Rev 0** oder die englische Unbound-ROM der Linie.
+2. **Deutsche ROM erstellen:** Die Seite prüft deine ROM, patcht im Browser und kontrolliert das Ergebnis per Prüfsumme.
 3. **Spielen** in deinem Emulator (z. B. mGBA, Delta, RetroArch).
 
-Andere Wege: Auf der [Release-Seite](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest) gibt es beide `.bps`-Dateien – für **FireRed (USA) Rev 0** (`…_von_firered_usa.bps`) und für **Pokémon Unbound (englisch) v1.0.1** (`pokemon_unbound_de_vX.Y.Z.bps`). Die kannst du z. B. mit [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) oder Flips anwenden.
-
-Klappt etwas nicht? Meist ist es die falsche Basis-ROM – die [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) zeigt, wie du sie per MD5 prüfst.
+Andere Wege: Auf den Release-Seiten liegen je Linie zwei `.bps`-Dateien (für FireRed oder für die englische Unbound-ROM) samt `MD5.txt`. Anwenden z. B. mit [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) oder Flips. Klappt etwas nicht, ist es meist die falsche Basis-ROM: Die [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) zeigt, wie du sie prüfst.
 
 > **Keine ROMs hier.** Wir verteilen nur den Patch. Du brauchst deine eigene, legal erworbene Basis-ROM.
 
+## Neu im letzten Update
+
+- **Offizielle Pokédex-Texte:** In der Stable stammen 661 von 901, im Port 676 von 994 Einträgen aus den deutschen Pokémon-Spielen (Quelle: PokeAPI), passgenau umbrochen.
+- **Natürlichere Dialoge:** Überarbeitete Story-Abschnitte nach dem Vorbild von 348 Bearbeitungen aus unserer Dialogwerkstatt, jede Zeile durch feste Prüfungen abgesichert.
+- **Originalnamen (Legacy):** Wer Unbound auf Englisch kennt, kann Orte und Story-Figuren mit ihren englischen Namen spielen. Wählbar beim Spielstart und jederzeit in den Optionen. Empfohlen bleibt die deutsche Fassung.
+- **Umlaute in der Namenseingabe** für Spieler und Rivale, Anrede passend zu deinem Geschlecht und ausgeschriebene Typnamen.
+- Alle Änderungen: [CHANGELOG](CHANGELOG.md).
+
 ## Was ist auf Deutsch?
 
-Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missionsbuch, dazu der Titelbildschirm, die Typ-Symbole, der Trainerpass und weitere Grafiken. Ein Test-Bot hat Intro, Wild- und Trainerkampf, Fang, Doppelkampf, Pokédex, Tasche, PC sowie Speichern und Laden im Emulator durchgespielt – ohne Hänger.
-
-## Stand Stable v1.0.3
-
-- **Bis zum Champ durchspielbar** – komplett getestet von **NevioCore** und **DMkiller**, mit deutschen Credits im Abspann für alle, die mitgeholfen haben.
-- **Fehler gefunden?** Melde sie auf dem [Discord](https://discord.gg/fSkhHppgcv). Wir beheben sie weiter in Updates. Wichtig sind uns vor allem englische Reste, Text, der aus dem Fenster läuft, Grammatik und Umlaute, Grafikfehler und Absturz- oder Speicherprobleme. Stil- und Begriffswünsche sammeln wir gern für spätere Versionen.
-
-- Die Übersetzung ist **KI-gestützt** und automatisch geprüft. Releases prüfen und geben Menschen frei; Meldungen aus der Community prüfen wir von Hand.
-- Manche Namen sind wegen fester Zeichenlimits gekürzt (z. B. einzelne Item-Namen) – Liste: `ABKUERZUNGEN.md` auf der Release-Seite.
-- Basis ist Unbound **v1.0.1**, nicht die aktuelle Version 2.x. Spielstände von 2.x passen nicht.
-- **Port auf Unbound 2.1.1.1:** Seit dem 03.12.2026 ist der Port als **v2.0.1** fertig (siehe oben), siehe auch [Roadmap](ROADMAP.md). Die Basis dieser Stable-Linie bleibt Unbound 1.0.1.
+Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missionsbuch, dazu Titelbildschirm, Typ-Symbole, Trainerpass, Pokédex und weitere Grafiken, mit den offiziellen deutschen Pokémon-Begriffen. Die Stable-Linie ist **bis zum Champ durchgespielt**, unter anderem von **NevioCore** und **DMkiller**.
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 04.12.2026) -->
-- Datum DE-Format, Doppelfragen Speichern/Attacke lernen
-- Pokédex-Einträge nicht kanonisch („Dieses Meeres-Pokémon …“ bei Dragoran) *(eigener Track)*
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 08.12.2026) -->
 - Feature Port: Link-Kampf reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
-- Würfel-Menü: Reststrich neben „Missionslog“ (Grafik- oder Fensterrest; der …
-- Spieler-Pronomen dort, wo das Original nicht verzweigt (13 neutrale Texte) *(folgt mit dem Port 2.1.1.1)*
-- Kanon-Abweichungen Items/Attacken (z. B. Glare „Giftblick“ ≠ „Schlangenblick“, … *(folgt mit dem Port 2.1.1.1)*
-- Deutsche Tastatur (QWERTZ/Umlaute) in Namenseingabe *(folgt mit dem Port 2.1.1.1)*
 - komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
 <!-- BEKANNT:ENDE -->
 
-Was sich mit jeder Version geändert hat, steht im [CHANGELOG](CHANGELOG.md). Bereits gemeldete Fehler: angehefteter Beitrag „📌 Bekannte Fehler“ in `#bekannte-fehler` auf Discord.
+## Wie wir übersetzt haben
 
-## Community & Wiki
+**Warum reines Texttauschen nicht reicht:** Deutsche Sätze sind im Schnitt rund 12 % länger als englische, und eine 32-MB-ROM hat kaum echten Freiraum. Nicht jeder scheinbar leere Bereich ist frei: Im Port lagen 56 Strukturreferenzen in einem Block, der leer aussah. 922 Zeiger springen mitten in Texte. Und über den Zeilenumbruch entscheidet die Pixelbreite (208 px im Dialog), nicht die Zeichenzahl.
 
-- **Wiki:** [unboundwiki.de](https://unboundwiki.de) – das deutsche Pokémon-Unbound-Wiki. Es wird von **Fletcher Mops**
-  und **Fabian (Vegetarox)** gepflegt – danke!
-- **Namensverzeichnis** (Figuren, Orte, Trainerklassen, Begriffe – DE ↔ EN): [docs/NAMENSVERZEICHNIS.md](docs/NAMENSVERZEICHNIS.md)
-- **Discord:** [beitreten](https://discord.gg/fSkhHppgcv) · **Reddit:** [r/PokemonUnboundDE](https://www.reddit.com/r/PokemonUnboundDE/)
+**Unser Weg:**
+- **Am Platz zuerst:** Texte bleiben an ihrer Originalstelle, solange sie passen. Im Port-Testbau stieg diese Zahl von 6.311 auf 8.978 Texte, es bleiben 46.023 Byte frei und eine feste Reserve von 25 KB.
+- **Schutz lebender Zeigerziele:** Ein eigenes Gate schützt 87 Ziele im Port und 656 auf der Hauptlinie. Auch Titelbild und `MARKT`-Schilder wurden am Platz ersetzt und per Rücklesen geprüft.
+- **Feste Prüfungen vor jedem Bau:** Pixelbreite, Zeilenzahl, Steuercodes, Kanon-Sperrliste und Bytebudget. Der statische Zähler für sichtbares Englisch sank von 1.654 auf 9.
+- **Zwei Linien, ein Kanon:** Beide Linien entstehen reproduzierbar aus sauberen Basis-ROMs, geprüft per Prüfsumme und mit echten Speicherproben im Emulator.
+- **Dialogwerkstatt und Sprach-Schliff:** 348 von Nevio bearbeitete Zeilen aus der Dialogwerkstatt sind das Stil-Vorbild für natürlichere Story-Dialoge. Eine unabhängige Blind-Stichprobe von 60 Texten trennt echte Fehler von Geschmacksfragen.
+- **Spieltest-Bot:** Ein Emulator-Bot spielt Abschnitte selbst durch und meldet englische Reste, Überläufe und Hänger.
+- **KI hilft, Menschen entscheiden:** KI-Werkzeuge übernahmen Scans, Skripte und Entwürfe. Kanon, Qualität und jede Freigabe lagen bei Menschen.
 
-## Hilf mit – Fehler melden
+- **Praxisbericht** mit allen Zahlen für andere ROM-Hacker (ohne ROM-Daten und Spieltext): [docs/PRAXISBERICHT.md](docs/PRAXISBERICHT.md) · **Port-Bau:** [docs/PORT_BAU.md](docs/PORT_BAU.md)
+- **Glyphwerk v1.0.0**, unser offenes Werkzeug für GBA-Übersetzungen (MIT-Lizenz): **[github.com/glyphwerk/glyphwerk](https://github.com/glyphwerk/glyphwerk)**. Austauschformate für Übersetzungsplattformen, offizielle Begriffe, KI-Entwürfe mit eigenem API-Schlüssel oder lokalem Modell, Prüfwerkstatt mit Vier-Augen-Freigabe.
+- **Mitwirkende gesucht:** neue Spielprofile, Sprachen, Prüfungen und Doku. Einstiegsaufgaben tragen das Label „good first issue“.
 
-Du brauchst kein Vorwissen. Spiel einfach und sag uns, was dir auffällt: englischer Text, abgeschnittene Wörter, Text, der aus dem Kasten läuft, oder komische Formulierungen.
+## Community und Fehler melden
 
-- **Discord:** Forum `#stable-bugs` (Stable 1.0.1) oder `#port-bugs` (Port-Beta 2.1.1.1), ein Thread pro Fund – [jetzt beitreten](https://discord.gg/fSkhHppgcv)
-- **Reddit:** [r/PokemonUnboundDE](https://www.reddit.com/r/PokemonUnboundDE/) – Fragen, Funde, Screenshots
-- **GitHub:** [Übersetzungsfehler melden](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new?template=01-uebersetzungsfehler.yml)
-
-Am besten mit: Ort im Spiel + Screenshot + (gern) deinem Textvorschlag.
+- **Wiki:** [unboundwiki.de](https://unboundwiki.de)
+- **Namensverzeichnis** (Figuren, Orte, Trainerklassen, Begriffe DE ↔ EN): [docs/NAMENSVERZEICHNIS.md](docs/NAMENSVERZEICHNIS.md)
+- **Fehler melden:** im Discord-Forum `#stable-bugs` oder `#port-bugs`, ein Thread pro Fund, oder als [Issue auf GitHub](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose) (Formulare für Fehler und Übersetzungsfehler). Am besten mit Ort im Spiel, Screenshot und gern einem Textvorschlag.
 
 ---
 
 ## English
 
-**The German fan translation of Pokémon Unbound is out:** Port v2.0.1 for the current Unbound 2.1.1.1 (v2.0.0 for online play on linkcable.app), and Stable v1.0.3 for Unbound 1.0.1. Next up is one big update for both versions: official German Pokédex entries and an optional start-of-game setting for the original English names of places and story characters (not recommended). Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology.
+**The German fan translation of Pokémon Unbound is finished:** Stable v1.1.0 for Unbound 1.0.1 and Port v2.1.0 for the current Unbound 2.1.1.1. This was our last planned update; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
 
-**How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), select your own legal **Pokémon FireRed (USA) Rev 0** and create the German ROM right in your browser (result is checksum-verified, your ROM is not uploaded). Alternatively, download **one** `.bps` patch from the [latest release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest) – for **FireRed (USA) Rev 0** or **Pokémon Unbound (EN) v1.0.1** – and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. MD5 checksums are in `MD5.txt` and the [patch guide](docs/PATCH_ANLEITUNG.md). **No ROMs are provided.**
+**How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), pick the line and select your own legal **Pokémon FireRed (USA) Rev 0** or the English Unbound ROM of that line. The German ROM is created in your browser and checksum-verified; your ROM is not uploaded. Alternatively, take a `.bps` from the [releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases) and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. **No ROMs are provided.** Back up your save first. Port v2.0.0 stays selectable on the patch page for online play on linkcable.app.
 
-**Good to know:** we use AI tools for translation drafts and automated checks (text width, names, control codes, plus an emulator test bot); every release is reviewed and approved by humans, and reported issues are checked by hand. Some names are shortened due to fixed character limits. The Pokédex shows height in meters since v0.1.6 (weight has been in kg since v0.1.4). Known open bugs are pinned in `#bekannte-fehler` on Discord. This stable line is based on Unbound **v1.0.1**. **Stable v1.0.3 is out for Unbound 1.0.1, and the port for Unbound 2.1.1.1 is final as v2.0.1.** Patch it in the [browser](https://patch.pokemonunboundde.studio/) with your own legal Unbound 2.1.1.1 (EN) or FireRed (USA) Rev 0 ROM, or take a `.bps` from the [release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.0.1). Back up your save first. How it was built: [docs/PORT_BAU.md](docs/PORT_BAU.md). See the [CHANGELOG](CHANGELOG.md) for what changed.
+**How we translated it:** German text runs about 12% longer than English, a 32 MB ROM has almost no truly free space, 922 pointers jump into the middle of strings, and line breaks depend on pixel width, not character count. So we built a pipeline that keeps strings in place whenever they fit, protects live pointer targets, checks every change before the build (pixel width, line count, control codes, canon, byte budget), builds both lines reproducibly from clean base ROMs and lets an emulator bot play through sections of the game. AI tools drafted, scanned and scripted; humans decided canon, quality and every release. All numbers are in our [practice report](docs/PRAXISBERICHT.md). The toolkit is open source: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)** (MIT), contributions welcome.
 
-**Help us:** report anything odd in [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` or `#port-bugs`, English is fine), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or via [GitHub Issues](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new?template=01-uebersetzungsfehler.yml). German speakers who proofread are especially welcome.
+**Help us:** report anything odd on [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` or `#port-bugs`, English is fine), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or as a [GitHub issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose).
 
 ---
 
 ## Mehr Bilder
 
 <p align="center">
-  <img src="docs/screenshots/starter-selection-de.png" alt="Pokémon Unbound Deutsch – Starter-Auswahl (German starter selection)" width="320">
-  <img src="docs/screenshots/double-battle-menu-de.png" alt="Pokémon Unbound Deutsch – Doppelkampf-Menü (German double battle menu)" width="320">
+  <img src="docs/screenshots/starter-selection-de.png" alt="Pokémon Unbound Deutsch: Starter-Auswahl (German starter selection)" width="320">
+  <img src="docs/screenshots/double-battle-menu-de.png" alt="Pokémon Unbound Deutsch: Doppelkampf-Menü (German double battle menu)" width="320">
 </p>
 <p align="center">
-  <img src="docs/screenshots/mother-father-proud-de.png" alt="Pokémon Unbound Deutsch – Gespräch mit der Mutter (German NPC dialogue)" width="320">
-  <img src="docs/screenshots/14_trainerpass.png" alt="Pokémon Unbound Deutsch – Trainerpass (German trainer card)" width="320">
+  <img src="docs/screenshots/mother-father-proud-de.png" alt="Pokémon Unbound Deutsch: Gespräch mit der Mutter (German NPC dialogue)" width="320">
+  <img src="docs/screenshots/story_s5_lothar_polizei.png" alt="Pokémon Unbound Deutsch: Story-Dialog mit Lothar (German story dialogue)" width="320">
 </p>
 <p align="center">
-  <img src="docs/screenshots/beta-boot-fallhafen.png" alt="Pokémon Unbound Deutsch – Bootsfahrt nach Fallhafen (German dialogue choice)" width="320">
-  <img src="docs/screenshots/beta-fund-pikachium-z.png" alt="Pokémon Unbound Deutsch – Item-Fund mit Beschreibung (German item found popup)" width="320">
+  <img src="docs/screenshots/beta-boot-fallhafen.png" alt="Pokémon Unbound Deutsch: Bootsfahrt nach Fallhafen (German dialogue choice)" width="320">
+  <img src="docs/screenshots/beta-fund-pikachium-z.png" alt="Pokémon Unbound Deutsch: Item-Fund mit Beschreibung (German item found popup)" width="320">
 </p>
 
-Alle Screenshots stammen aus der deutschen Übersetzung. Hintergrund zur Arbeitsweise: [Release Notes v0.1](docs/RELEASE_NOTES_v0.1.md).
-
-## Technik: Praxisbericht und Pipeline „Glyphwerk“
-
-Beim Übersetzen eines großen GBA-ROM-Hacks stößt man auf immer dieselben Hürden: zu wenig Freispeicher, Zeiger mitten in Texten, Pixelbreiten, Puffer-Codes. Was bei uns funktioniert hat, mit Zahlen: **[docs/PRAXISBERICHT.md](docs/PRAXISBERICHT.md)** (*GBA ROM translation – lessons learned*) (für andere ROM-Hacker, ohne ROM-Daten und ohne Spieltext).
-
-Die dazugehörige Übersetzungs-Pipeline heißt **Glyphwerk** (GBA ROM Translation Pipeline: Textkodierung, Zeigerscan, Freispeicher, Prüfungen vor dem Build, Test-Bot, Patch-Werkzeug). Sie ist **öffentlich** und quelloffen (MIT-Lizenz): **[github.com/glyphwerk/glyphwerk](https://github.com/glyphwerk/glyphwerk)**. Beiträge sind willkommen, Einstiegsaufgaben tragen das Label „good first issue“. *Glyphwerk, our GBA ROM translation pipeline, is open source (MIT): https://github.com/glyphwerk/glyphwerk*
+Alle Screenshots stammen aus der deutschen Übersetzung.
 
 ## Rechtliches / Legal
 
 Pokémon Unbound © Skeli. Deutsche Fan-Übersetzung: NevioCore & Community.
-Dank an **DMkiller** und **Leitplanke** für technische Hinweise (u. a. Liga-Grafikfehler, Pokédex-Code) sowie an alle Tester*innen.
+**Danke** an **Maria** für Tests, Sprachprofile, Textextraktion und das Glossar, an **DMkiller** für die Forschung zu RAM-Aufbau und Spielständen, an **Leitplanke** für Rat zu Grafiken und Dekompilierungs-Symbolen und an **Fabian** für die erste Review-Werkstatt, die Projekt-Website und das Wiki.
 Pokémon and Pokémon Unbound are owned by their respective rights holders. This is an unofficial, non-commercial fan translation, not affiliated with or endorsed by them. No ROMs, BIOS files, save states or commercial assets are distributed. Details: [docs/LICENSING.md](docs/LICENSING.md) · [docs/LEGAL_NOTICE.md](docs/LEGAL_NOTICE.md)
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 04.12.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 08.12.2026) -->
 ## Fehlerliste – für Interessierte & Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 04.12.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 08.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v1.0.3 Stable | ✔ veröffentlicht |
-| Pokédex-Einträge offiziell (#117) | eigener Track, schrittweise |
-| Port auf Unbound 2.1.1.1 | ✔ Port v2.0.1 veröffentlicht (03.12.2026) · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.0 Stable | ✔ veröffentlicht |
+| Pokédex-Einträge offiziell (#117) | ✔ Stable 661 von 901, Port 676 von 994 aus den offiziellen Spielen |
+| Legacy-Einstellung (Originalnamen) | ✔ in Stable v1.1.0 und Port v2.1.0 |
+| Port auf Unbound 2.1.1.1 | ✔ Port v2.1.0 veröffentlicht (08.12.2026) · v2.0.0 bleibt für Online auf linkcable.app wählbar |
 
 ## Mitmachen
 
