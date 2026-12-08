@@ -52,7 +52,7 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 Offene Fehler, die wir schon kennen:
 
 <!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 08.12.2026) -->
-- Feature Port: Link-Kampf reparieren (FR-Routine beschädigt)
+- Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
 - komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
@@ -131,10 +131,10 @@ Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKA
 
 | Schritt | Stand |
 |---|---|
-| v1.1.0 Stable | ✔ veröffentlicht |
-| Pokédex-Einträge offiziell (#117) | ✔ Stable 661 von 901, Port 676 von 994 aus den offiziellen Spielen |
-| Legacy-Einstellung (Originalnamen) | ✔ in Stable v1.1.0 und Port v2.1.0 |
-| Port auf Unbound 2.1.1.1 | ✔ Port v2.1.0 veröffentlicht (08.12.2026) · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v2.1.0 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (08.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.0 für Unbound 1.0.1 | ✔ veröffentlicht, final |
+| Pokédex-Einträge offiziell (#117) | ✔ für Unbound 2.1.1.1: 676 von 994, für Unbound 1.0.1: 661 von 901 aus den offiziellen Spielen |
+| Legacy-Einstellung (Originalnamen) | ✔ in v2.1.0 und v1.1.0 |
 
 ## Mitmachen
 

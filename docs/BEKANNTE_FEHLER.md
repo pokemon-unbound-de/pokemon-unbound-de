@@ -1,11 +1,11 @@
 # Bekannte Fehler – Pokémon Unbound auf Deutsch
 
 Automatisch erzeugt aus unserer Fehlerliste (Stand 08.12.2026). Nicht von Hand bearbeiten.
-Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#stable-bugs` (Stable 1.0.1) oder `#port-bugs` (Port 2.1.1.1).
+Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#port-bugs` (Version für Unbound 2.1.1.1) oder `#stable-bugs` (Version für Unbound 1.0.1).
 
 | Nr. | Problem | Status |
 |---|---|---|
-| 132 | Feature Port: Link-Kampf reparieren (FR-Routine beschädigt) | offen (P2) |
+| 132 | Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt) | offen (P2) |
 | 142 | Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt | eigener Track |
 | 145 | Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes | offen (P3) |
 
