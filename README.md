@@ -1,22 +1,22 @@
 # Pokémon Unbound auf Deutsch – German Patch (Fan-Übersetzung)
 
-[![Neueste Version](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?include_prereleases&label=Neueste%20Version&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest)
+[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)
+[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)
 
-> **Fertig:** **Stable v1.1.0** für Unbound 1.0.1 und **Port v2.1.0** für Unbound 2.1.1.1. Damit schließen wir unsere planmäßigen Updates ab. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
+> **Fertig:** **v2.1.0 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.0 für Unbound 1.0.1**. Beide sind finale Versionen. Damit schließen wir unsere planmäßigen Updates ab. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
 
-| | Stable | Port |
+| | Für Unbound 2.1.1.1 (aktuell) | Für Unbound 1.0.1 |
 |---|---|---|
-| Für Unbound | **1.0.1** | **2.1.1.1** (aktuelle Version) |
-| Unsere Version | **v1.1.0** ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)) | **v2.1.0** ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)) |
-| Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 |
-| Fehler melden | Forum `#stable-bugs` | Forum `#port-bugs` |
+| Unsere Version | **v2.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)) | **v1.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)) |
+| Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 |
+| Fehler melden | Forum `#port-bugs` | Forum `#stable-bugs` |
 
-·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** (beide Linien, deine ROM wird nicht hochgeladen)
+·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** (beide Versionen, deine ROM wird nicht hochgeladen)
 ·  📖 **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)**
-·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** · 🇩🇪 **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)** · 📚 **[Wiki](https://unboundwiki.de)**
+·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** · 🌍 **[Glyphwerk International](https://discord.gg/f57UWx5xPc)** (weitere Hacks, alle Sprachen) · 🇩🇪 **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)** · 📚 **[Wiki](https://unboundwiki.de)**
 ·  🛠️ **[Wie wir übersetzt haben](#wie-wir-übersetzt-haben)** und **[Glyphwerk](https://github.com/glyphwerk/glyphwerk)**
 
-Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app bleibt Port v2.0.0 auf der Patch-Seite wählbar.
+Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app bleibt v2.0.0 für Unbound 2.1.1.1 auf der Patch-Seite wählbar.
 
 **Transparenz:** Wir nutzen KI-Werkzeuge, zum Beispiel für Übersetzungsentwürfe und automatische Prüfungen von Zeilenbreite, Steuerzeichen und Namen. Geprüft und freigegeben wird von Menschen: Kein Release geht ohne menschliche Prüfung raus.
 
@@ -29,25 +29,25 @@ Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app 
 
 ## In 3 Schritten spielen
 
-1. **[Patch-Seite](https://patch.pokemonunboundde.studio/) öffnen** (geht auch am Handy), Linie wählen und deine eigene ROM auswählen: **Pokémon FireRed (USA) Rev 0** oder die englische Unbound-ROM der Linie.
+1. **[Patch-Seite](https://patch.pokemonunboundde.studio/) öffnen** (geht auch am Handy), Unbound-Version wählen und deine eigene ROM auswählen: **Pokémon FireRed (USA) Rev 0** oder die englische Unbound-ROM dieser Version.
 2. **Deutsche ROM erstellen:** Die Seite prüft deine ROM, patcht im Browser und kontrolliert das Ergebnis per Prüfsumme.
 3. **Spielen** in deinem Emulator (z. B. mGBA, Delta, RetroArch).
 
-Andere Wege: Auf den Release-Seiten liegen je Linie zwei `.bps`-Dateien (für FireRed oder für die englische Unbound-ROM) samt `MD5.txt`. Anwenden z. B. mit [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) oder Flips. Klappt etwas nicht, ist es meist die falsche Basis-ROM: Die [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) zeigt, wie du sie prüfst.
+Andere Wege: Auf den Release-Seiten liegen je Version zwei `.bps`-Dateien (für FireRed oder für die englische Unbound-ROM) samt `MD5.txt`. Anwenden z. B. mit [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) oder Flips. Klappt etwas nicht, ist es meist die falsche Basis-ROM: Die [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) zeigt, wie du sie prüfst.
 
 > **Keine ROMs hier.** Wir verteilen nur den Patch. Du brauchst deine eigene, legal erworbene Basis-ROM.
 
 ## Neu im letzten Update
 
-- **Offizielle Pokédex-Texte:** In der Stable stammen 661 von 901, im Port 676 von 994 Einträgen aus den deutschen Pokémon-Spielen (Quelle: PokeAPI), passgenau umbrochen.
-- **Natürlichere Dialoge:** Überarbeitete Story-Abschnitte nach dem Vorbild von 348 Bearbeitungen aus unserer Dialogwerkstatt, jede Zeile durch feste Prüfungen abgesichert.
+- **Offizielle Pokédex-Texte:** Für Unbound 2.1.1.1 stammen 676 von 994, für Unbound 1.0.1 661 von 901 Einträgen aus den deutschen Pokémon-Spielen (Quelle: PokeAPI), passgenau umbrochen.
+- **Natürlichere Dialoge:** 348 Bearbeitungen aus unserer Dialogwerkstatt sind das Vorbild; 166 davon sind direkt in v2.1.0 und 217 in v1.1.0 übernommen, dazu überarbeitete Story-Abschnitte. Jede Zeile ist durch feste Prüfungen abgesichert.
 - **Originalnamen (Legacy):** Wer Unbound auf Englisch kennt, kann Orte und Story-Figuren mit ihren englischen Namen spielen. Wählbar beim Spielstart und jederzeit in den Optionen. Empfohlen bleibt die deutsche Fassung.
 - **Umlaute in der Namenseingabe** für Spieler und Rivale, Anrede passend zu deinem Geschlecht und ausgeschriebene Typnamen.
 - Alle Änderungen: [CHANGELOG](CHANGELOG.md).
 
 ## Was ist auf Deutsch?
 
-Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missionsbuch, dazu Titelbildschirm, Typ-Symbole, Trainerpass, Pokédex und weitere Grafiken, mit den offiziellen deutschen Pokémon-Begriffen. Die Stable-Linie ist **bis zum Champ durchgespielt**, unter anderem von **NevioCore** und **DMkiller**.
+Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missionsbuch, dazu Titelbildschirm, Typ-Symbole, Trainerpass, Pokédex und weitere Grafiken, mit den offiziellen deutschen Pokémon-Begriffen. Die Version für Unbound 1.0.1 ist **bis zum Champ durchgespielt**, unter anderem von **NevioCore** und **DMkiller**.
 
 Offene Fehler, die wir schon kennen:
 
@@ -60,14 +60,14 @@ Offene Fehler, die wir schon kennen:
 
 ## Wie wir übersetzt haben
 
-**Warum reines Texttauschen nicht reicht:** Deutsche Sätze sind im Schnitt rund 12 % länger als englische, und eine 32-MB-ROM hat kaum echten Freiraum. Nicht jeder scheinbar leere Bereich ist frei: Im Port lagen 56 Strukturreferenzen in einem Block, der leer aussah. 922 Zeiger springen mitten in Texte. Und über den Zeilenumbruch entscheidet die Pixelbreite (208 px im Dialog), nicht die Zeichenzahl.
+**Warum reines Texttauschen nicht reicht:** Deutsche Sätze sind im Schnitt rund 12 % länger als englische, und eine 32-MB-ROM hat kaum echten Freiraum. Nicht jeder scheinbar leere Bereich ist frei: In der Version für Unbound 2.1.1.1 lagen 56 Strukturreferenzen in einem Block, der leer aussah. 922 Zeiger springen mitten in Texte. Und über den Zeilenumbruch entscheidet die Pixelbreite (208 px im Dialog), nicht die Zeichenzahl.
 
 **Unser Weg:**
-- **Am Platz zuerst:** Texte bleiben an ihrer Originalstelle, solange sie passen. Im Port-Testbau stieg diese Zahl von 6.311 auf 8.978 Texte, es bleiben 46.023 Byte frei und eine feste Reserve von 25 KB.
-- **Schutz lebender Zeigerziele:** Ein eigenes Gate schützt 87 Ziele im Port und 656 auf der Hauptlinie. Auch Titelbild und `MARKT`-Schilder wurden am Platz ersetzt und per Rücklesen geprüft.
+- **Am Platz zuerst:** Texte bleiben an ihrer Originalstelle, solange sie passen. Im Testbau für Unbound 2.1.1.1 stieg diese Zahl von 6.311 auf 8.978 Texte, es bleiben 46.023 Byte frei und eine feste Reserve von 25 KB.
+- **Schutz lebender Zeigerziele:** Ein eigenes Gate schützt 87 Ziele in der Version für Unbound 2.1.1.1 und 656 in der für Unbound 1.0.1. Auch Titelbild und `MARKT`-Schilder wurden am Platz ersetzt und per Rücklesen geprüft.
 - **Feste Prüfungen vor jedem Bau:** Pixelbreite, Zeilenzahl, Steuercodes, Kanon-Sperrliste und Bytebudget. Der statische Zähler für sichtbares Englisch sank von 1.654 auf 9.
-- **Zwei Linien, ein Kanon:** Beide Linien entstehen reproduzierbar aus sauberen Basis-ROMs, geprüft per Prüfsumme und mit echten Speicherproben im Emulator.
-- **Dialogwerkstatt und Sprach-Schliff:** 348 von Nevio bearbeitete Zeilen aus der Dialogwerkstatt sind das Stil-Vorbild für natürlichere Story-Dialoge. Eine unabhängige Blind-Stichprobe von 60 Texten trennt echte Fehler von Geschmacksfragen.
+- **Zwei Versionen, ein Kanon:** Beide Versionen entstehen reproduzierbar aus sauberen Basis-ROMs, geprüft per Prüfsumme und mit echten Speicherproben im Emulator.
+- **Dialogwerkstatt und Sprach-Schliff:** 348 von Nevio bearbeitete Zeilen aus der Dialogwerkstatt (Export vom 05.12.) sind das Stil-Vorbild für natürlichere Story-Dialoge; 166 davon stecken direkt in v2.1.0, 217 in v1.1.0. Eine unabhängige Blind-Stichprobe von 60 Texten trennt echte Fehler von Geschmacksfragen.
 - **Spieltest-Bot:** Ein Emulator-Bot spielt Abschnitte selbst durch und meldet englische Reste, Überläufe und Hänger.
 - **KI hilft, Menschen entscheiden:** KI-Werkzeuge übernahmen Scans, Skripte und Entwürfe. Kanon, Qualität und jede Freigabe lagen bei Menschen.
 
@@ -85,13 +85,13 @@ Offene Fehler, die wir schon kennen:
 
 ## English
 
-**The German fan translation of Pokémon Unbound is finished:** Stable v1.1.0 for Unbound 1.0.1 and Port v2.1.0 for the current Unbound 2.1.1.1. This was our last planned update; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
+**The German fan translation of Pokémon Unbound is finished:** v2.1.0 for the current Unbound 2.1.1.1 and v1.1.0 for Unbound 1.0.1. Both are final releases. This was our last planned update; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
 
-**How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), pick the line and select your own legal **Pokémon FireRed (USA) Rev 0** or the English Unbound ROM of that line. The German ROM is created in your browser and checksum-verified; your ROM is not uploaded. Alternatively, take a `.bps` from the [releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases) and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. **No ROMs are provided.** Back up your save first. Port v2.0.0 stays selectable on the patch page for online play on linkcable.app.
+**How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), pick your Unbound version and select your own legal **Pokémon FireRed (USA) Rev 0** or the English Unbound ROM of that version. The German ROM is created in your browser and checksum-verified; your ROM is not uploaded. Alternatively, take a `.bps` from the [releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases) and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. **No ROMs are provided.** Back up your save first. v2.0.0 for Unbound 2.1.1.1 stays selectable on the patch page for online play on linkcable.app.
 
-**How we translated it:** German text runs about 12% longer than English, a 32 MB ROM has almost no truly free space, 922 pointers jump into the middle of strings, and line breaks depend on pixel width, not character count. So we built a pipeline that keeps strings in place whenever they fit, protects live pointer targets, checks every change before the build (pixel width, line count, control codes, canon, byte budget), builds both lines reproducibly from clean base ROMs and lets an emulator bot play through sections of the game. AI tools drafted, scanned and scripted; humans decided canon, quality and every release. All numbers are in our [practice report](docs/PRAXISBERICHT.md). The toolkit is open source: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)** (MIT), contributions welcome.
+**How we translated it:** German text runs about 12% longer than English, a 32 MB ROM has almost no truly free space, 922 pointers jump into the middle of strings, and line breaks depend on pixel width, not character count. So we built a pipeline that keeps strings in place whenever they fit, protects live pointer targets, checks every change before the build (pixel width, line count, control codes, canon, byte budget), builds both versions reproducibly from clean base ROMs and lets an emulator bot play through sections of the game. AI tools drafted, scanned and scripted; humans decided canon, quality and every release. All numbers are in our [practice report](docs/PRAXISBERICHT.md). The toolkit is open source: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)** (MIT), contributions welcome.
 
-**Help us:** report anything odd on [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` or `#port-bugs`, English is fine), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or as a [GitHub issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose).
+**Help us:** report anything odd on [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` or `#port-bugs`, English is fine), on our international server [Glyphwerk International](https://discord.gg/f57UWx5xPc) (more hacks, all languages), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or as a [GitHub issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose).
 
 ---
 
