@@ -17,7 +17,7 @@
   "releaseUrl": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.0.0",
   "port": {
     "enabled": true,
-    "tag": "port-v2.0.1",
+    "tag": "port-v2.1.0",
     "version": "2.0.0-beta.3",
     "baseMd5": "9cad8e771940e7f7094d13911552cef0",
     "baseSha256": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
