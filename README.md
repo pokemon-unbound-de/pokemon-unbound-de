@@ -131,10 +131,10 @@ Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKA
 
 | Schritt | Stand |
 |---|---|
-| v1.1.0 Stable | ✔ veröffentlicht |
-| Pokédex-Einträge offiziell (#117) | ✔ Stable 661 von 901, Port 676 von 994 aus den offiziellen Spielen |
-| Legacy-Einstellung (Originalnamen) | ✔ in Stable v1.1.0 und Port v2.1.0 |
-| Port auf Unbound 2.1.1.1 | ✔ Port v2.1.0 veröffentlicht (08.12.2026) · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v2.1.0 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (08.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.0 für Unbound 1.0.1 | ✔ veröffentlicht, final |
+| Pokédex-Einträge offiziell (#117) | ✔ für Unbound 2.1.1.1: 676 von 994, für Unbound 1.0.1: 661 von 901 aus den offiziellen Spielen |
+| Legacy-Einstellung (Originalnamen) | ✔ in v2.1.0 und v1.1.0 |
 
 ## Mitmachen
 
