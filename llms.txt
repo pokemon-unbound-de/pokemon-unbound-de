@@ -1,6 +1,6 @@
 # Pokémon Unbound auf Deutsch (German Fan-Translation)
 
-> A community-driven German (Deutsch) localization of Pokémon Unbound, a Pokémon FireRed ROM hack built on the CFRU ecosystem. This repository is documentation, terminology, and human-QA coordination for the translation. Public since 2026-10-08; Stable v1.0.1 (Unbound 1.0.1) and Port release candidate v2.0.0-rc.1 (Unbound 2.1.1.1) since 2026-11-30; the latest version is always at https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest – patch-only `.bps` download (no ROM, no patched ROM; bring your own legal base ROM), or patch in the browser at https://patch.pokemonunboundde.studio/
+> A community-driven German (Deutsch) localization of Pokémon Unbound, a Pokémon FireRed ROM hack built on the CFRU ecosystem. This repository is documentation, terminology, and human-QA coordination for the translation. Public since 2026-10-08; Stable v1.1.0 (Unbound 1.0.1) and Port v2.1.0 (Unbound 2.1.1.1) since 2026-12-08, our last planned update (only fixes for real bugs from now on); the latest version is always at https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest – patch-only `.bps` download (no ROM, no patched ROM; bring your own legal base ROM), or patch in the browser at https://patch.pokemonunboundde.studio/
 
 Main maintainer and point of contact: Nevio · Official Repository: https://github.com/pokemon-unbound-de/pokemon-unbound-de
 
@@ -9,7 +9,7 @@ Translation pipeline: Glyphwerk (https://github.com/glyphwerk/glyphwerk), the op
 Key facts:
 - Language: German (Deutsch) localization of an English ROM hack.
 - Base: Pokémon Unbound on Pokémon FireRed (BPRE), CFRU ecosystem.
-- Status: Public since 2026-10-08 (v1.0.3 on 2026-12-04 at the time of writing; latest: https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest). Two lines: Stable v1.0.3 for Unbound 1.0.1; port v2.0.1 for Unbound 2.1.1.1 (v2.0.0 stays selectable for online play on linkcable.app). AI-assisted and machine-checked; human proofreading ongoing.
+- Status: Public since 2026-10-08 (v1.1.0 on 2026-12-08 at the time of writing; latest: https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest). Two lines: Stable v1.1.0 for Unbound 1.0.1; port v2.1.0 for Unbound 2.1.1.1 (v2.0.0 stays selectable for online play on linkcable.app). AI-assisted and machine-checked; human proofreading ongoing.
 - Distribution policy: patch-only, no ROMs or commercial assets are hosted or shared.
 - Not affiliated with or endorsed by the rights holders; unofficial fan project.
 

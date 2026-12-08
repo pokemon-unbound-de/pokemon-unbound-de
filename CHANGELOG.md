@@ -1,5 +1,85 @@
 # Pokémon Unbound auf Deutsch – Änderungsprotokoll
 
+## v1.1.0 (2026-12-08)
+
+**Build:** `c388871d` (SHA-256 `58ababe1fb8a4d295135717d9fc95d6fcd080239c8700750dfb6bdb6b28119ac`) · Patch für FireRed USA Rev 0 (Hauptweg) oder Unbound EN v1.0.1, Prüfsummen in `MD5.txt` und `PRUEFSUMMEN.txt`
+
+Unbound-Basis: 1.0.1 · Dein 1.0.1-Spielstand bleibt gültig. **Sichere ihn trotzdem vor dem Update.**
+
+Mit diesem Release schließen wir unsere planmäßigen Updates für **Pokémon Unbound DE** ab und veröffentlichen gleichzeitig **Glyphwerk v1.0.0** als offenes Werkzeugpaket. Künftig gibt es für Unbound nur noch gezielte Fixes, falls echte Fehler gemeldet werden.
+
+### Neu in Stable v1.1.0 (gilt ebenso für Port v2.1.0)
+
+### Originalnamen (Legacy-Einstellung)
+- Am Spielanfang kannst du wählen, ob Orte und Story-Figuren ihre englischen Originalnamen tragen sollen (z. B. Marlon statt Lothar). Standard und Empfehlung bleibt „Nein“.
+- Die Einstellung lässt sich jederzeit im Optionen-Menü unter „Originalnamen“ (Aus/An) umschalten.
+- Aktiviert zeigt sie Originalnamen in Dialogen, Namensboxen, Missionslog, Flugkarte und Ortsschildern. Trainerklassen bleiben deutsch, nur der Name wechselt (z. B. von Wega zu Véga).
+
+### Offizielle Pokédex-Texte
+- 661 von 901 Pokédex-Texten stammen jetzt aus den offiziellen deutschen Pokémon-Spielen (Quelle: PokeAPI) und sind passgenau auf das Pokédex-Fenster umbrochen. Gewählt wird die deutsche Fassung aus demselben Spiel wie der englische Text. Unbound-eigene Formen und Texte, die nicht ins Fenster passen, behalten unsere Übersetzung.
+- Alte Formatfehler der Quelle (fehlende Leerzeichen, Trennstriche, durchgehende Großschreibung) sind bereinigt.
+
+### Menschlichere Dialoge (Mensch plus KI)
+- Vorbild sind Nevios 348 Bearbeitungen aus der Dialogwerkstatt. 217 davon sind in die Stable übernommen, dazu überarbeitete Story-Abschnitte.
+- Jeder angepasste Text muss feste Prüfungen bestehen (Pixelbreite, Zeilenanzahl, Steuercodes, Kanon-Sperrliste, Bytebudget), sonst bleibt die bisherige Fassung. Eine Blind-Stichprobe von 60 Texten wurde unabhängig bewertet: Echte Fehler sind korrigiert, bei reinen Geschmacksfragen bleibt Nevios Fassung.
+
+### Sprache, Abkürzungen und sichtbare Verbesserungen
+- **Namenseingabe mit Umlauten:** Die ABC-Tastatur hat jetzt `Ä Ö Ü ä ö ü ß`, damit Namen wie „Björn“ gehen. Sie gelten für Spieler- und Rivalennamen.
+- **Anrede nach Geschlecht:** Wo das englische Original zwischen Junge und Mädchen unterscheidet, sprechen dich die Figuren jetzt passend zu deinem Geschlecht an.
+- **Abkürzungen abgebaut:** Typnamen sind ausgeschrieben, wo das Spiel sie als Text zeigt (z. B. „Gestein“, „Pflanze“, „Elektro“, „Unlicht“).
+- **Attacken im Kampfmenü:** Sie behalten die geprüften Kurzformen. Das Feld ist 64 Pixel breit, und die betroffenen offiziellen Namen passen dort nicht vollständig hinein. Ein breiteres Menü würde in den Kampfcode eingreifen, das schauen wir uns nach dem Release an.
+- **Pokémon-Rufe:** Englische Pokémon-Rufe sind ins Deutsche übertragen.
+- **Grafiken und Anzeigen:** Blaues `MARKT`-Schild bei Tag und Nacht. Wertescanner mit `FP` und `IS` statt `EV` und `DV`.
+- **Datums- und Textkorrekturen:** Geburtsdatum-Eingabe im Format `TT.MM.JJJJ`, deutsches Datum im Trainerpass, einheitlicher Kanon „Terror-Granbull“, saubere Seitenumbrüche (`\p` nur nach Satzende).
+
+### Behobene Fehler
+- **#12:** „Schattenbau“ heißt jetzt „Schattenbasis“, auf Karte, Schild und in Dialogen.
+- **#17:** Trainerpass und Speicherbild zeigen das Datum deutsch, die doppelten Rückfragen beim Speichern und beim Erlernen einer Attacke sind weg.
+- **#103:** Kampfmeldungen nach „von“ und „gegen“ sind grammatisch richtig (statt „von Gegnerisches …“).
+- **#106:** Die Erfahrungsmeldung lautet „erhält zusätzlich … E.-Punkte“, und der Satz zum Mega-Armreif ist umformuliert.
+- **#117:** Die Pokédex-Texte stammen aus den offiziellen Spielen (siehe oben).
+- **#149:** Im Startmenü überdeckt „Ende“ die Pfeile nicht mehr.
+- **#150:** Das `MARKT`-Schild bleibt nachts blau statt gelb.
+- **#151:** Der Wertescanner zeigt `IS` statt `DV`.
+- **#152:** Die Geburtstags-Umfrage in Bellinburg nutzt `TT.MM.JJJJ`.
+- Die Trainerklasse heißt in beiden Fassungen „Terror-Granbull“.
+
+**Speicherfehler aus dem Original:** Der Schutz aus v1.0.3 bleibt erhalten. Das Update kann zusätzliche Spielstanddaten wiederherstellen, wenn das Speichern unterbrochen wurde. Lass jeden Speichervorgang zu Ende laufen. Besonders nach der Ruhmeshalle gibt es Fälle, in denen der Schutz noch nicht nachgewiesen ist. Den ursprünglichen Fehler konnten wir auch in der englischen Originalfassung von Pokémon Unbound nachstellen.
+
+### Bekannte Reste
+- **Sechs Pokémon-Namen sind gekürzt:** Igastarnis, Flausching, Aggrostela, Komandutan, Schlinking und Schlarafel. Artnamen haben im Spiel höchstens 10 Zeichen.
+- Die vollständige Liste: [Bekannte Fehler](https://github.com/pokemon-unbound-de/pokemon-unbound-de/blob/main/docs/BEKANNTE_FEHLER.md).
+
+Patchen im Browser: https://patch.pokemonunboundde.studio/ (Auswahl „Stable“). Keine ROMs hier.
+Fehler melden: Discord-Forum `#stable-bugs`, ein Thread pro Fund mit Ort und Screenshot: https://discord.gg/fSkhHppgcv, oder als Issue auf GitHub, mit Formularen für Fehler und Übersetzungsfehler: https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose
+Erstellt mit Glyphwerk v1.0.0, unserem offenen Werkzeug für GBA-Übersetzungen (MIT-Lizenz). Mitwirkende sind willkommen: https://github.com/glyphwerk/glyphwerk
+**Danke** an alle Testerinnen, Tester und Mitwirkenden aus der Community und der Dialogwerkstatt, besonders an **Maria**, **DMkiller**, **Leitplanke** und **Fabian** sowie an **Skeli und Team** für Pokémon Unbound.
+KI-Werkzeuge unterstützten das Übersetzungs- und Prüfteam.
+
+---
+
+**English.** German translation of Pokémon Unbound 1.0.1, update v1.1.0. This release wraps up our planned updates for Pokémon Unbound DE and launches **Glyphwerk v1.0.0** as an open localization toolkit. Future Unbound updates will only address real bugs if reported. Your 1.0.1 save stays valid, but back it up first.
+
+**Original English names (Legacy setting)**
+- At the start of a new game, you can choose whether places and story characters keep their original English names (for example Marlon instead of Lothar). The default and recommended choice remains "No".
+- The setting can be toggled any time in the Options menu under "Originalnamen" (Aus/An).
+- When enabled, original names appear across dialogue, name boxes, the mission log, the town map and area signs. Trainer classes remain German, only the name changes (for example Wega becomes Véga).
+
+**Official Pokédex entries:** 661 of 901 Pokédex texts now use the official German game text (sourced from PokeAPI), taken from the same game as the English entry and wrapped cleanly for the Pokédex window. Unbound-specific entries and texts that do not fit the window keep our translation. Formatting issues in the source text were cleaned up.
+
+**More natural dialogue (human plus AI):** Modeled on Nevio's 348 hand edits in the dialogue workshop, 217 of which are in Stable, plus revised story sections. Every adjusted line must pass strict automated checks (pixel width, line count, control codes, canon blocklist, byte budget) or the previous text stays. A blind sample of 60 lines was rated independently: real errors were fixed, and where only taste differed, Nevio's version stays.
+
+**Language and visible fixes:** the ABC name keyboard now has `Ä Ö Ü ä ö ü ß` for player and rival names; where the English original tells boy and girl apart, characters now address you to match your player; type names are spelled out wherever the game shows them as text (for example "Gestein", "Pflanze", "Elektro", "Unlicht"); moves in the battle menu keep their checked short forms, because the field is 64 pixels wide and the affected official names do not fit in full (a wider menu would mean changing battle code, which we will look at after the release); English Pokémon cries are localized; blue `MARKT` signs by day and night; the stat scanner reads `FP` and `IS`; `DD.MM.YYYY` birth date input and German Trainer Card date; consistent "Terror-Granbull"; clean page breaks.
+
+**Fixed:** #12 "Schattenbau" is now "Schattenbasis"; #17 German date on the Trainer Card and save screen, no more double prompts when saving or learning a move; #103 battle messages after "von" and "gegen" are grammatical; #106 reworded experience and Mega Bracelet messages; #117 official Pokédex texts; #149 "Ende" no longer covers the arrows in the start menu; #150 `MARKT` sign stays blue at night; #151 stat scanner shows `IS`; #152 birthday survey uses `DD.MM.YYYY`; trainer class "Terror-Granbull" in both versions.
+
+**Known issues:** six Pokémon names are shortened (Igastarnis, Flausching, Aggrostela, Komandutan, Schlinking, Schlarafel), because species names allow at most 10 characters. Full list: https://github.com/pokemon-unbound-de/pokemon-unbound-de/blob/main/docs/BEKANNTE_FEHLER.md
+**Save bug from the original game:** the save protection from v1.0.3 stays in place; always let saving finish. We were able to reproduce the original bug in the original English version of Pokémon Unbound.
+Patch in your browser with your own ROM: https://patch.pokemonunboundde.studio/ (choose "Stable"). No ROMs here. Checksums: `MD5.txt`, `PRUEFSUMMEN.txt`.
+Bug reports: Discord forum `#stable-bugs`: https://discord.gg/fSkhHppgcv, or open an issue on GitHub: https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose
+Built with Glyphwerk v1.0.0, our MIT-licensed toolkit for GBA translations. Contributions are welcome: https://github.com/glyphwerk/glyphwerk
+Thanks to everyone in the community and the dialogue workshop, especially Maria, DMkiller, Leitplanke and Fabian, and to Skeli and team for Pokémon Unbound. AI tools supported the translation and review team.
+
 ## v1.0.3 (2026-12-04)
 
 **Build:** `61423aed` (SHA-256 `59aeaf67be5c2eb4f48b651d0bf535a1683d07069239681f2e87e31aa129896b`) · Patch für FireRed USA Rev 0 (Hauptweg) oder Unbound EN v1.0.1, Prüfsummen in `MD5.txt` und `PRUEFSUMMEN.txt`
