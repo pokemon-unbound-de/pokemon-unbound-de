@@ -23,8 +23,9 @@ Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app 
 *English in short:* a German fan translation of Pokémon Unbound, finished for both Unbound 1.0.1 and 2.1.1.1, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. Full English section below.
 
 <p align="center">
-  <img src="docs/screenshots/01_title_unbound_de.png" alt="Pokémon Unbound auf Deutsch: Titelbildschirm (German title screen)" width="320">
-  <img src="docs/screenshots/04_glumanda_nutzt_kratzer.png" alt="Pokémon Unbound Deutsch: Glumanda nutzt Kratzer (German battle text)" width="320">
+  <img src="docs/screenshots/final_0812/01_titel_port.png" alt="Pokémon Unbound auf Deutsch: Titelbildschirm (German title screen)" width="260">
+  <img src="docs/screenshots/final_0812/09_story_zeph_lothar_stable.png" alt="Pokémon Unbound Deutsch: Story-Szene mit Lothar und Zeph (German story scene)" width="260">
+  <img src="docs/screenshots/final_0812/37_kampf_effekt_rueckenwind_port.png" alt="Pokémon Unbound Deutsch: Kampftext Rückenwind (German battle text)" width="260">
 </p>
 
 ## In 3 Schritten spielen
@@ -98,16 +99,20 @@ Offene Fehler, die wir schon kennen:
 ## Mehr Bilder
 
 <p align="center">
-  <img src="docs/screenshots/starter-selection-de.png" alt="Pokémon Unbound Deutsch: Starter-Auswahl (German starter selection)" width="320">
-  <img src="docs/screenshots/double-battle-menu-de.png" alt="Pokémon Unbound Deutsch: Doppelkampf-Menü (German double battle menu)" width="320">
+  <img src="docs/screenshots/final_0812/03_startmenue_port.png" alt="Pokémon Unbound Deutsch: Startmenü mit deutscher Uhrzeit (German start menu)" width="320">
+  <img src="docs/screenshots/final_0812/14_ort_hafenstadt_nacht_port.png" alt="Pokémon Unbound Deutsch: Hafenstadt bei Nacht (German town at night)" width="320">
 </p>
 <p align="center">
-  <img src="docs/screenshots/mother-father-proud-de.png" alt="Pokémon Unbound Deutsch: Gespräch mit der Mutter (German NPC dialogue)" width="320">
-  <img src="docs/screenshots/story_s5_lothar_polizei.png" alt="Pokémon Unbound Deutsch: Story-Dialog mit Lothar (German story dialogue)" width="320">
+  <img src="docs/screenshots/final_0812/22_npc_antisia_markt_stable.png" alt="Pokémon Unbound Deutsch: Ortsschild und MARKT in Antisia (German sign text)" width="320">
+  <img src="docs/screenshots/final_0812/26_missionslog_uebersicht_port.png" alt="Pokémon Unbound Deutsch: Missionslog (German mission log)" width="320">
 </p>
 <p align="center">
-  <img src="docs/screenshots/beta-boot-fallhafen.png" alt="Pokémon Unbound Deutsch: Bootsfahrt nach Fallhafen (German dialogue choice)" width="320">
-  <img src="docs/screenshots/beta-fund-pikachium-z.png" alt="Pokémon Unbound Deutsch: Item-Fund mit Beschreibung (German item found popup)" width="320">
+  <img src="docs/screenshots/final_0812/29_pokedex_gelatroppo_de_port.png" alt="Pokémon Unbound Deutsch: offizieller Pokédex-Eintrag Gelatroppo (official German Pokédex entry)" width="320">
+  <img src="docs/screenshots/final_0812/34_vergleich_hafenstadt_aus_port.png" alt="Pokémon Unbound Deutsch: Ortsschild Hafenstadt (German place name)" width="320">
+</p>
+<p align="center">
+  <img src="docs/screenshots/final_0812/36_namenseingabe_umlaute_port.png" alt="Pokémon Unbound Deutsch: Namenseingabe mit Umlauten (German name entry)" width="320">
+  <img src="docs/screenshots/final_0812/38_kampf_doppelkampf_attacken_port.png" alt="Pokémon Unbound Deutsch: Doppelkampf mit deutschen Attacken (German double battle)" width="320">
 </p>
 
 Alle Screenshots stammen aus der deutschen Übersetzung.
