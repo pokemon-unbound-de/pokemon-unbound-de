@@ -52,7 +52,7 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 Offene Fehler, die wir schon kennen:
 
 <!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 08.12.2026) -->
-- Feature Port: Link-Kampf reparieren (FR-Routine beschädigt)
+- Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
 - komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).

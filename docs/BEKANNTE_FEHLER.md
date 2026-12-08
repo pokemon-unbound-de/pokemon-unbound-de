@@ -5,7 +5,7 @@ Neue Fehler bitte mit Ort + Screenshot auf Discord melden: `#port-bugs` (Version
 
 | Nr. | Problem | Status |
 |---|---|---|
-| 132 | Feature Port: Link-Kampf reparieren (FR-Routine beschädigt) | offen (P2) |
+| 132 | Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt) | offen (P2) |
 | 142 | Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt | eigener Track |
 | 145 | Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes | offen (P3) |
 
