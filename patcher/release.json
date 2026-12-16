@@ -38,5 +38,10 @@
         "outputMd5": "9b1bde10611d3c07b1f6adb08613ffc6"
       }
     ]
+  },
+  "enSavefix": {
+    "enabled": false,
+    "tag": "en-savefix-v1.0",
+    "wege": {}
   }
 }
