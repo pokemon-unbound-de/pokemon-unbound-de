@@ -1,13 +1,13 @@
 # Pokémon Unbound auf Deutsch – German Patch (Fan-Übersetzung)
 
-[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)
-[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)
+[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.1)
+[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1)
 
-> **Fertig:** **v2.1.0 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.0 für Unbound 1.0.1**. Beide sind finale Versionen. Damit schließen wir unsere planmäßigen Updates ab. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
+> **Aktuell:** **v2.1.1 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.1 für Unbound 1.0.1**, ein Sammel-Update mit den Korrekturen aus euren Meldungen. Beide sind finale Versionen. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
 
 | | Für Unbound 2.1.1.1 (aktuell) | Für Unbound 1.0.1 |
 |---|---|---|
-| Unsere Version | **v2.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)) | **v1.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)) |
+| Unsere Version | **v2.1.1**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.1)) | **v1.1.1**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1)) |
 | Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 |
 | Fehler melden | Forum `#stable-bugs` | Forum `#stable-bugs` |
 
@@ -52,7 +52,7 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 08.12.2026) -->
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 16.12.2026) -->
 - Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
@@ -86,7 +86,7 @@ Offene Fehler, die wir schon kennen:
 
 ## English
 
-**The German fan translation of Pokémon Unbound is finished:** v2.1.0 for the current Unbound 2.1.1.1 and v1.1.0 for Unbound 1.0.1. Both are final releases. This was our last planned update; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
+**The German fan translation of Pokémon Unbound is finished:** v2.1.1 for the current Unbound 2.1.1.1 and v1.1.1 for Unbound 1.0.1, a collected fix update based on your reports. Both are final releases; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
 
 **How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), pick your Unbound version and select your own legal **Pokémon FireRed (USA) Rev 0** or the English Unbound ROM of that version. The German ROM is created in your browser and checksum-verified; your ROM is not uploaded. Alternatively, take a `.bps` from the [releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases) and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. **No ROMs are provided.** Back up your save first. v2.0.0 for Unbound 2.1.1.1 stays selectable on the patch page for online play on linkcable.app.
 
@@ -125,19 +125,19 @@ Pokémon and Pokémon Unbound are owned by their respective rights holders. This
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 08.12.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 16.12.2026) -->
 ## Fehlerliste – für Interessierte & Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 08.12.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 16.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v2.1.0 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (08.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
-| v1.1.0 für Unbound 1.0.1 | ✔ veröffentlicht, final |
+| v2.1.1 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (16.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.1 für Unbound 1.0.1 | ✔ veröffentlicht, final |
 | Pokédex-Einträge offiziell (#117) | ✔ für Unbound 2.1.1.1: 676 von 994, für Unbound 1.0.1: 661 von 901 aus den offiziellen Spielen |
 | Legacy-Einstellung (Originalnamen) | ✔ in v2.1.0 und v1.1.0 |
 

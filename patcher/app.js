@@ -248,13 +248,13 @@ async function start() {
       }
       if (romGrund === 'unbound101' && ziel === 'port') {
         return { grund: 'port_falsche_basis', satz: RomErkennung.basisSatz({ grund: 'unbound101' }, release),
-          titel: 'Falsche Linie: diese ROM passt zu Unbound 1.0.1, nicht zum Port', untertitel: 'Unbound EN 1.0.1 erkannt',
-          text: 'Der Port läuft auf Unbound EN 2.1.1.1 oder auf FireRed (USA) Rev 0. Wähle oben „Unbound 1.0.1“, dann passt deine ROM.' };
+          titel: 'Falsche Linie: diese ROM passt zu Linie 1.x (Unbound 1.0.1), nicht zu Linie 2.x', untertitel: 'Unbound EN 1.0.1 erkannt',
+          text: 'Linie 2.x läuft auf Unbound EN 2.1.1.1 oder auf FireRed (USA) Rev 0. Wähle oben „Linie 1.x (Unbound 1.0.1)“, dann passt deine ROM.' };
       }
       if (romGrund === 'port' && ziel === 'v101') {
         return { grund: 'v101_falsche_basis', satz: RomErkennung.basisSatz({ grund: 'port' }, release),
-          titel: 'Falsche Linie: diese ROM passt nur zum Port', untertitel: 'Unbound EN 2.1.1.1 erkannt',
-          text: 'Wähle oben „Port Unbound 2.1.1.1 DE“, dann passt deine ROM. Für „Unbound 1.0.1“ brauchst du FireRed (USA) Rev 0 oder Unbound EN 1.0.1.' };
+          titel: 'Falsche Linie: diese ROM passt nur zu Linie 2.x (Unbound 2.1.1.1)', untertitel: 'Unbound EN 2.1.1.1 erkannt',
+          text: 'Wähle oben „Linie 2.x (Unbound 2.1.1.1)“, dann passt deine ROM. Für Linie 1.x (Unbound 1.0.1) brauchst du FireRed (USA) Rev 0 oder Unbound EN 1.0.1.' };
       }
       return null;
     }
@@ -462,7 +462,7 @@ async function start() {
             if (romGrund === 'firered') {          // FireRed Rev 0 passt zu beiden Linien: die Person wählt aktiv
               warteAufLinie = true;
               ui.apply.disabled = true;
-              setStatus('FireRed (USA) Rev 0 erkannt. Wähle oben die Version: Stable oder Port.');
+              setStatus('FireRed (USA) Rev 0 erkannt. Wähle oben die Version: Linie 1.x oder Linie 2.x.');
               return;
             }
             zielSetzen(romGrund === 'port' ? 'port' : 'v101');
