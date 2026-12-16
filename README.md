@@ -1,13 +1,13 @@
-# Pokémon Unbound auf Deutsch – German Patch (Fan-Übersetzung)
+# Pokémon Unbound auf Deutsch: German Patch (Fan-Übersetzung)
 
-[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)
-[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)
+[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.1)
+[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1)
 
-> **Fertig:** **v2.1.0 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.0 für Unbound 1.0.1**. Beide sind finale Versionen. Damit schließen wir unsere planmäßigen Updates ab. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
+> **Aktuell:** **v2.1.1 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.1 für Unbound 1.0.1**, ein Sammel-Update mit den Korrekturen aus euren Meldungen. Beide sind finale Versionen. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
 
 | | Für Unbound 2.1.1.1 (aktuell) | Für Unbound 1.0.1 |
 |---|---|---|
-| Unsere Version | **v2.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)) | **v1.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)) |
+| Unsere Version | **v2.1.1**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.1)) | **v1.1.1**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1)) |
 | Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 |
 | Fehler melden | Forum `#stable-bugs` | Forum `#stable-bugs` |
 
@@ -23,10 +23,10 @@ Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app 
 *English in short:* a German fan translation of Pokémon Unbound, finished for both Unbound 1.0.1 and 2.1.1.1, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. Full English section below.
 
 <p align="center">
-  <img src="docs/screenshots/final_0812/01_titel_port.png" alt="Pokémon Unbound auf Deutsch: Titelbildschirm (German title screen)" width="260">
-  <img src="docs/screenshots/final_0812/09_story_zeph_lothar_stable.png" alt="Pokémon Unbound Deutsch: Story-Szene mit Lothar und Zeph (German story scene)" width="260">
-  <img src="docs/screenshots/final_0812/37_kampf_effekt_rueckenwind_port.png" alt="Pokémon Unbound Deutsch: Kampftext Rückenwind (German battle text)" width="260">
+  <img src="docs/screenshots/v2.1.1/01_titel_2x.png" alt="Pokémon Unbound auf Deutsch: Titelbild mit Versionsnummer DE v2.1.1 (German title screen, line 2.x)" width="380">
+  <img src="docs/screenshots/v2.1.1/02_titel_1x.png" alt="Pokémon Unbound auf Deutsch: Titelbild mit Versionsnummer DE v1.1.1 (German title screen, line 1.x)" width="380">
 </p>
+<p align="center"><sub>Welche Version du spielst, steht unten rechts im Titelbild.</sub></p>
 
 ## In 3 Schritten spielen
 
@@ -37,6 +37,39 @@ Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app 
 Andere Wege: Auf den Release-Seiten liegen je Version zwei `.bps`-Dateien (für FireRed oder für die englische Unbound-ROM) samt `MD5.txt`. Anwenden z. B. mit [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) oder Flips. Klappt etwas nicht, ist es meist die falsche Basis-ROM: Die [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) zeigt, wie du sie prüfst.
 
 > **Keine ROMs hier.** Wir verteilen nur den Patch. Du brauchst deine eigene, legal erworbene Basis-ROM.
+
+## So sieht es im Spiel aus
+
+Alle Bilder stammen aus dem echten Spiel (Linie 2.x, Version v2.1.1). Story, Items, Menüs und Kämpfe sind auf Deutsch.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/v2.1.1/15_story_rivale_2x.png" alt="Story-Szene im Lager mit deutschem Dialog" width="380"><br><sub><b>Story:</b> Szene im Lager mit deutschem Dialog</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/16_story_frosthoehen_2x.png" alt="Story-Dialog in Frosthöhen" width="380"><br><sub><b>Story:</b> „Hey! Wer hat dir erlaubt, hier durchzugehen?“</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/v2.1.1/05_item_geben_2x.png" alt="Item vergeben mit deutscher Bestätigung" width="380"><br><sub><b>Items:</b> „Riolu trägt jetzt das Item: Sanftglocke.“</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/04_team_2x.png" alt="Teamansicht auf Deutsch" width="380"><br><sub><b>Team:</b> Teamansicht mit deutscher Aufforderung</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/v2.1.1/07_namenswahl_2x.png" alt="Optionen Storynamen und Ortsnamen" width="380"><br><sub><b>Optionen:</b> Story- und Ortsnamen Deutsch oder Original, jederzeit wählbar</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/06_optionen_2x.png" alt="Tonoptionen auf Deutsch" width="380"><br><sub><b>Optionen:</b> Tonoptionen auf Deutsch</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/v2.1.1/08_pokedex_2x.png" alt="Pokédex-Eintrag mit deutschen Werten" width="380"><br><sub><b>Pokédex:</b> deutsche Werte, Kategorien und Gebietskarte</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/09_dexnav_2x.png" alt="DexNav auf Deutsch" width="380"><br><sub><b>DexNav:</b> deutsche Fähigkeiten und Bedienhinweise</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/v2.1.1/17_missionen_2x.png" alt="Missionslog auf Deutsch" width="380"><br><sub><b>Missionslog:</b> Missionen, Ort und Beschreibung auf Deutsch</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/18_kampfklassen_2x.png" alt="Kampfanlage mit deutschen Kampfklassen" width="380"><br><sub><b>Kampfanlage:</b> Kampfklassen wie Über und Klein-Cup auf Deutsch</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/v2.1.1/12_kampf_arenaleiter_2x.png" alt="Kampfbeginn gegen Arenaleiter Wega" width="380"><br><sub><b>Kampf:</b> „Arenaleiter Wega fordert dich heraus!“</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/14_kampf_effektiv_2x.png" alt="Kampftext nicht sehr effektiv" width="380"><br><sub><b>Kampf:</b> „Das ist nicht sehr effektiv…“</sub></td>
+  </tr>
+</table>
+
+Vorher-Nachher-Bilder aller Korrekturen stehen im [Änderungsprotokoll](CHANGELOG.md).
 
 ## Neu im letzten Update
 
@@ -52,7 +85,7 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 08.12.2026) -->
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 16.12.2026) -->
 - Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
@@ -86,7 +119,7 @@ Offene Fehler, die wir schon kennen:
 
 ## English
 
-**The German fan translation of Pokémon Unbound is finished:** v2.1.0 for the current Unbound 2.1.1.1 and v1.1.0 for Unbound 1.0.1. Both are final releases. This was our last planned update; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
+**The German fan translation of Pokémon Unbound is finished:** v2.1.1 for the current Unbound 2.1.1.1 and v1.1.1 for Unbound 1.0.1, a collected fix update based on your reports. Both are final releases; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
 
 **How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), pick your Unbound version and select your own legal **Pokémon FireRed (USA) Rev 0** or the English Unbound ROM of that version. The German ROM is created in your browser and checksum-verified; your ROM is not uploaded. Alternatively, take a `.bps` from the [releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases) and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. **No ROMs are provided.** Back up your save first. v2.0.0 for Unbound 2.1.1.1 stays selectable on the patch page for online play on linkcable.app.
 
@@ -96,27 +129,6 @@ Offene Fehler, die wir schon kennen:
 
 ---
 
-## Mehr Bilder
-
-<p align="center">
-  <img src="docs/screenshots/final_0812/03_startmenue_port.png" alt="Pokémon Unbound Deutsch: Startmenü mit deutscher Uhrzeit (German start menu)" width="320">
-  <img src="docs/screenshots/final_0812/14_ort_hafenstadt_nacht_port.png" alt="Pokémon Unbound Deutsch: Hafenstadt bei Nacht (German town at night)" width="320">
-</p>
-<p align="center">
-  <img src="docs/screenshots/final_0812/22_npc_antisia_markt_stable.png" alt="Pokémon Unbound Deutsch: Ortsschild und MARKT in Antisia (German sign text)" width="320">
-  <img src="docs/screenshots/final_0812/26_missionslog_uebersicht_port.png" alt="Pokémon Unbound Deutsch: Missionslog (German mission log)" width="320">
-</p>
-<p align="center">
-  <img src="docs/screenshots/final_0812/29_pokedex_gelatroppo_de_port.png" alt="Pokémon Unbound Deutsch: offizieller Pokédex-Eintrag Gelatroppo (official German Pokédex entry)" width="320">
-  <img src="docs/screenshots/final_0812/34_vergleich_hafenstadt_aus_port.png" alt="Pokémon Unbound Deutsch: Ortsschild Hafenstadt (German place name)" width="320">
-</p>
-<p align="center">
-  <img src="docs/screenshots/final_0812/36_namenseingabe_umlaute_port.png" alt="Pokémon Unbound Deutsch: Namenseingabe mit Umlauten (German name entry)" width="320">
-  <img src="docs/screenshots/final_0812/38_kampf_doppelkampf_attacken_port.png" alt="Pokémon Unbound Deutsch: Doppelkampf mit deutschen Attacken (German double battle)" width="320">
-</p>
-
-Alle Screenshots stammen aus der deutschen Übersetzung.
-
 ## Rechtliches / Legal
 
 Pokémon Unbound © Skeli. Deutsche Fan-Übersetzung: NevioCore & Community.
@@ -125,19 +137,19 @@ Pokémon and Pokémon Unbound are owned by their respective rights holders. This
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 08.12.2026) -->
-## Fehlerliste – für Interessierte & Mitentwickler
+<!-- FEHLERLISTE:START (automatisch, Stand 16.12.2026) -->
+## Fehlerliste für Interessierte und Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 08.12.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 16.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v2.1.0 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (08.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
-| v1.1.0 für Unbound 1.0.1 | ✔ veröffentlicht, final |
+| v2.1.1 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (16.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.1 für Unbound 1.0.1 | ✔ veröffentlicht, final |
 | Pokédex-Einträge offiziell (#117) | ✔ für Unbound 2.1.1.1: 676 von 994, für Unbound 1.0.1: 661 von 901 aus den offiziellen Spielen |
 | Legacy-Einstellung (Originalnamen) | ✔ in v2.1.0 und v1.1.0 |
 

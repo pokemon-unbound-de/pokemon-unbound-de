@@ -92,7 +92,8 @@ assert.ok(/fehlerZaehlen\(fehlerInfo\.grund, zielTag\(\)\)/.test(app), 'Basisfeh
 assert.ok(/fehlerZaehlen\('ergebnis', tagVon\(modus\)\)/.test(app), 'Ergebnisfehler nicht über fehlerZaehlen');
 assert.ok(!/trackEvent\('patch-fehler', 'ergebnis'\)/.test(app), 'Ergebnisfehler zählt noch am Weg vorbei');
 assert.ok(/trackEvent\('patch-erfolg', tagVon\(modus\)\)/.test(app) && !/replace\(' ', '-'\)/.test(app), 'Erfolg nicht per Release-Tag');
-assert.equal('patch-erfolg-' + live.port.tag, 'patch-erfolg-port-v2.0.1', 'Port-Erfolg = patch-erfolg-<tag_name>');
+// 16.12.: Muster statt festem Tag (stand noch auf port-v2.0.1, release.json zieht mit jedem Release mit)
+assert.match('patch-erfolg-' + live.port.tag, /^patch-erfolg-port-v\d+(\.\d+){2,3}$/, 'Port-Erfolg = patch-erfolg-<tag_name>');
 // Versionswahl (03.12.): jede weitere Port-Version zählt unter ihrem eigenen Tag
 for (const w of live.port.weitere || []) assert.match('patch-erfolg-' + w.tag, /^patch-erfolg-port-v\d+(\.\d+){2,3}$/);
 // Zerlegung „fehler-<grund>-<tag>“: kein Grund enthält „-“, sonst wäre der Tag nicht eindeutig
@@ -104,7 +105,8 @@ assert.equal(mib20.grund, 'unbound2x');
 assert.ok(/mit 20 MB/.test(mib20.satz) && !/32/.test(mib20.satz), `20 MiB: ${mib20.satz}`);
 assert.match(E.erkenne(fake, MB32, datei(64, [], 'BPRE'), live, kennungen).satz, /mit 32 MB/);
 const html = readFileSync(new URL('./index.html', import.meta.url), 'utf8');
-assert.match(html, /value="port"> Port Unbound 2\.1\.1\.1 DE <small>Stable<\/small>/);
+assert.match(html, /value="port"> Linie 2\.x <small>Unbound 2\.1\.1\.1<\/small>/);
+assert.match(html, /value="v101"> Linie 1\.x <small>Unbound 1\.0\.1<\/small>/);
 assert.doesNotMatch(html + app + readFileSync(new URL('./rom_erkennung.js', import.meta.url), 'utf8'), /Port-Beta|Beta-Patch/);
 assert.ok(/Datenschutz:/.test(html) && /IP-Adressen werden nicht gespeichert/.test(html) && !/Prüfsummen-Anfang/.test(html), 'Datenschutzsatz');
 // Hinweis I5: die Hilfe-Mail enthält MD5/CRC32, also nicht „verlassen deinen Browser nicht“
