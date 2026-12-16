@@ -9,7 +9,7 @@
 |---|---|---|
 | Unsere Version | **v2.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.0)) | **v1.1.0**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.0)) |
 | Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 |
-| Fehler melden | Forum `#port-bugs` | Forum `#stable-bugs` |
+| Fehler melden | Forum `#stable-bugs` | Forum `#stable-bugs` |
 
 ·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** (beide Versionen, deine ROM wird nicht hochgeladen)
 ·  📖 **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)**
@@ -80,7 +80,7 @@ Offene Fehler, die wir schon kennen:
 
 - **Wiki:** [unboundwiki.de](https://unboundwiki.de)
 - **Namensverzeichnis** (Figuren, Orte, Trainerklassen, Begriffe DE ↔ EN): [docs/NAMENSVERZEICHNIS.md](docs/NAMENSVERZEICHNIS.md)
-- **Fehler melden:** im Discord-Forum `#stable-bugs` oder `#port-bugs`, ein Thread pro Fund, oder als [Issue auf GitHub](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose) (Formulare für Fehler und Übersetzungsfehler). Am besten mit Ort im Spiel, Screenshot und gern einem Textvorschlag.
+- **Fehler melden:** im Discord-Forum `#stable-bugs` (für beide Linien, mit Unbound-Version), ein Thread pro Fund, oder als [Issue auf GitHub](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose) (Formulare für Fehler und Übersetzungsfehler). Am besten mit Ort im Spiel, Screenshot und gern einem Textvorschlag.
 
 ---
 
@@ -92,7 +92,7 @@ Offene Fehler, die wir schon kennen:
 
 **How we translated it:** German text runs about 12% longer than English, a 32 MB ROM has almost no truly free space, 922 pointers jump into the middle of strings, and line breaks depend on pixel width, not character count. So we built a pipeline that keeps strings in place whenever they fit, protects live pointer targets, checks every change before the build (pixel width, line count, control codes, canon, byte budget), builds both versions reproducibly from clean base ROMs and lets an emulator bot play through sections of the game. AI tools drafted, scanned and scripted; humans decided canon, quality and every release. All numbers are in our [practice report](docs/PRAXISBERICHT.md). The toolkit is open source: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)** (MIT), contributions welcome.
 
-**Help us:** report anything odd on [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` or `#port-bugs`, English is fine), on our international server [Glyphwerk International](https://discord.gg/f57UWx5xPc) (more hacks, all languages), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or as a [GitHub issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose).
+**Help us:** report anything odd on [Discord](https://discord.gg/fSkhHppgcv) (`#stable-bugs` for both versions, English is fine), on our international server [Glyphwerk International](https://discord.gg/f57UWx5xPc) (more hacks, all languages), on [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) or as a [GitHub issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose).
 
 ---
 
