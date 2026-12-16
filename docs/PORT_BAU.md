@@ -39,4 +39,4 @@ Jede Meldung gilt als **global**, bis klar ist, dass sie lokal ist. Wir suchen d
 - **Stand der Messung:** 16.11.2026, an einem Bau kurz vor der Beta. Mit jeder neuen Beta messen wir neu, die Zahlen ändern sich dann.
 
 ## Mitmachen
-Fehler melden: Discord-Forum [`#port-bugs`](https://discord.gg/fSkhHppgcv), ein Thread pro Fund (Ort, Screenshot, was da stand, was richtig wäre). Technische Fragen und Gegenlesen: siehe [CONTRIBUTING](../CONTRIBUTING.md).
+Fehler melden: Discord-Forum [`#stable-bugs`](https://discord.gg/fSkhHppgcv) (für beide Linien, mit Unbound-Version), ein Thread pro Fund (Ort, Screenshot, was da stand, was richtig wäre). Technische Fragen und Gegenlesen: siehe [CONTRIBUTING](../CONTRIBUTING.md).

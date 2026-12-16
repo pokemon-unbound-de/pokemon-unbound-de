@@ -42,6 +42,6 @@ MD5 deiner Datei: Windows `certutil -hashfile "DeineROM.gba" MD5` · macOS `md5 
 ## 4. Probleme?
 
 - **Patch schlägt fehl / Prüfsummenfehler / weißer Bildschirm:** fast immer die falsche Basis-ROM → MD5 prüfen (Tabelle oben) oder die Patch-Seite nutzen, die das automatisch tut.
-- **Übersetzungsfehler gefunden?** Erst die angehefteten „📌 Bekannten Fehler“ in `#bekannte-fehler` auf [Discord](https://discord.gg/fSkhHppgcv) ansehen, dann melden – im Forum `#stable-bugs` (Stable) bzw. `#port-bugs` (Port-Beta) oder über das Formular [Übersetzungsfehler melden](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new?template=01-uebersetzungsfehler.yml).
+- **Übersetzungsfehler gefunden?** Erst die angehefteten „📌 Bekannten Fehler“ in `#bekannte-fehler` auf [Discord](https://discord.gg/fSkhHppgcv) ansehen, dann melden – im Forum `#stable-bugs` (für beide Linien, mit Unbound-Version) oder über das Formular [Übersetzungsfehler melden](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new?template=01-uebersetzungsfehler.yml).
 
 Bitte lade **niemals** ROMs oder gepatchte ROMs hoch – weder in Issues noch im Discord. **Spielstände (`.sav`) gern im Discord-Kanal `#spielstände`** – sie helfen uns, Fehler nachzustellen (in GitHub-Issues bitte keine Dateien außer Screenshots). Screenshots sind super!
