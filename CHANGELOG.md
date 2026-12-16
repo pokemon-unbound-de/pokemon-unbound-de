@@ -65,14 +65,14 @@ Alle Bilder stammen aus dem laufenden Spiel.
 | **DexNav-Fähigkeit „Dösigkeit“ (beide):** Im DexNav-Suchfeld steht „Dösigkeit“ statt „D9sigkeit“. Alle Umlaute der schmalen DexNav-Schrift sind neu gezeichnet. | ![](docs/releases/v2.1.1/bilder/04_dexnav_doesigkeit_vorher.png) | ![](docs/releases/v2.1.1/bilder/04_dexnav_doesigkeit_nachher.png) |
 | **DexNav-Knopfhinweis „B Zurück“ (beide):** Unten rechts in der DexNav-Suchleiste steht „B Zurück“ statt „B Back“. | ![](docs/releases/v2.1.1/bilder/45_b68_dexnav_zurueck_vorher.png) | ![](docs/releases/v2.1.1/bilder/45_b68_dexnav_zurueck_nachher.png) |
 | **Kampftext „Das ist nicht sehr effektiv…“ (beide):** Die Meldung passt wie im Original in eine Zeile. | ![](docs/releases/v2.1.1/bilder/05_effektiv_vorher.png) | ![](docs/releases/v2.1.1/bilder/05_effektiv_nachher.png) |
-| **Fähigkeit Schnüffler (beide):** Die Meldung bricht sauber auf zwei Zeilen um, ohne doppeltes Satzzeichen bei Megasteinen. | ![](docs/releases/v2.1.1/bilder/06_schnueffler_vorher.png) | ![](docs/releases/v2.1.1/bilder/06_schnueffler_nachher.png) |
+| **Fähigkeit Schnüffler (beide):** Die Meldung steht ohne doppeltes Satzzeichen („.!“) auf zwei Zeilen, etwa bei Megasteinen. | ![](docs/releases/v2.1.1/bilder/06_schnueffler_vorher.png) | ![](docs/releases/v2.1.1/bilder/06_schnueffler_nachher.png) |
 | **Weiter-Pfeil (beide):** Dialogzeilen vor einem Seitenwechsel lassen rechts wieder Platz für den Pfeil. | ![](docs/releases/v2.1.1/bilder/07_pfeil_rand_vorher.png) | ![](docs/releases/v2.1.1/bilder/07_pfeil_rand_nachher.png) |
 | **Umbrüche bei Zahlen (beide):** Sätze mit Zählern, etwa bei den Trainer-Tipps, brechen nicht mehr unnötig auf drei Zeilen um. | ![](docs/releases/v2.1.1/bilder/08_trainer_tipps_vorher.png) | ![](docs/releases/v2.1.1/bilder/08_trainer_tipps_nachher.png) |
 | **Tonoptionen „T = Tag, N = Nacht“ (2.x):** Die Hilfszeile erklärt die Abkürzungen direkt. | ![](docs/releases/v2.1.1/bilder/09_tonoptionen_vorher.png) | ![](docs/releases/v2.1.1/bilder/09_tonoptionen_nachher.png) |
 | **Pokédex-Basiswerte (beide):** Die Zahlen stehen rechtsbündig untereinander, auch die Initiative bei drei gleichen Werten in Linie 1.x. | ![](docs/releases/v2.1.1/bilder/10_pokedex_werte_vorher.png) | ![](docs/releases/v2.1.1/bilder/10_pokedex_werte_nachher.png) |
 | **Pokédex-Größe & Gewicht (beide):** Kommas und Einheiten stehen sauber in einer Spalte. | ![](docs/releases/v2.1.1/bilder/11_pokedex_groesse_vorher.png) | ![](docs/releases/v2.1.1/bilder/11_pokedex_groesse_nachher.png) |
 | **Zwei neue Optionen „Storynamen“ und „Ortsnamen“ (beide):** Bisher gab es einen gemeinsamen Schalter für die englischen Originalnamen. Jetzt stellst du Story-Figuren (auch Stachel und die Schwarzen Tentantel) und Orte getrennt auf „Deutsch“ oder „Original“. In 2.x stehen beide Optionen im Reiter „Allgemein“, in 1.x im neuen Reiter „Allgemein 2“. Beim Spielstart fragt das Spiel beides einzeln ab; ändern kannst du es jederzeit. Empfohlen bleibt „Deutsch“, darauf ist die Übersetzung abgestimmt. | ![](docs/releases/v2.1.1/bilder/23_originalnamen_vorher.png) | ![](docs/releases/v2.1.1/bilder/23_originalnamen_nachher.png) |
-| **Starterwahl mit Larvitar (beide):** Behobener Originalfehler, siehe „Aus dem Original“. | ![](docs/releases/v2.1.1/bilder/12_larvitar_rivale_vorher.png) | ![](docs/releases/v2.1.1/bilder/12_larvitar_rivale_nachher.png) |
+| **Starterwahl mit Larvitar (beide):** Behobener Originalfehler, siehe „Aus dem Original“. | ![](docs/releases/v2.1.1/bilder/12_larvitar_rivale_vorher.png) | ![](docs/releases/v2.1.1/bilder/65_larvitar_nachher.png) |
 | **Box-Meldung beim Fang mit vollem Team (beide):** Die Meldung passt in die Box, der Punkt steht hinter dem Anführungszeichen (`Es kam in Box „Box1“.`). | ![](docs/releases/v2.1.1/bilder/31_box_punkt_vorher.png) | ![](docs/releases/v2.1.1/bilder/31_box_punkt_nachher.png) |
 | **Spielhalle-Münzbox (beide):** Die Preisliste nutzt „Mz.“ und schneidet die Münzbox rechts nicht mehr an. | ![](docs/releases/v2.1.1/bilder/27_muenzbox_vorher.png) | ![](docs/releases/v2.1.1/bilder/27_muenzbox_nachher.png) |
 | **PC-Teamleiste „ZURÜCK“ (1.x):** Der Knopf „CANCEL“ heißt jetzt „ZURÜCK“. | ![](docs/releases/v1.1.1/bilder/28_pc_zurueck_vorher.png) | ![](docs/releases/v1.1.1/bilder/28_pc_zurueck_nachher.png) |
@@ -113,8 +113,8 @@ Alle Bilder stammen aus dem laufenden Spiel.
 
 - **Kampfbilanz im Link-Menü (1.x):** „TOTAL RECORD“ und „WIN / LOSE / DRAW“ heißen jetzt „S: / N: / U:“ und „SIEG / VERL / REM“.
   ![](docs/releases/v1.1.1/bilder/34_kampfbilanz_vorher.png) ![](docs/releases/v1.1.1/bilder/34_kampfbilanz_nachher.png)
-- **Zeittafel und Listen (1.x):** Rekordzeiten in „m“ und „s“, „GEMISCHT“ statt „MIXED“, „50 MÜNZEN“ bzw. „500 MÜNZEN“.
-  ![](docs/releases/v1.1.1/bilder/35_zeittafel_vorher.png) ![](docs/releases/v1.1.1/bilder/35_zeittafel_nachher.png)
+- **Zeittafel und Listen (1.x):** Rekordzeiten in „m“ und „s“, „GEMISCHT“ statt „MIXED“; in der Münzkauf-Liste der Spielhalle „50 MÜNZEN“ bzw. „500 MÜNZEN“.
+  ![](docs/releases/v1.1.1/bilder/35_zeittafel_vorher.png) ![](docs/releases/v1.1.1/bilder/35_zeittafel_nachher.png) ![](docs/releases/v1.1.1/bilder/63_muenzen_1x.png)
 - **Zonenkarte (beide):** „Die Zonenkarte, die du erhalten hast“ statt „den du erhalten hast“.
   ![](docs/releases/v2.1.1/bilder/33_zonenkarte_vorher.png) ![](docs/releases/v2.1.1/bilder/33_zonenkarte_nachher.png)
 - **Freier Fall (beide):** „aus dem Freien Fall befreit!“ statt „aus Freier Fall befreit!“.
@@ -122,14 +122,14 @@ Alle Bilder stammen aus dem laufenden Spiel.
 - **Weitere Grammatik- und Wortkorrekturen (beide):** unter anderem „Das ist das Revier“, „Versteckt euch alle!“, „Heißt er etwa“, „Du gehörst zu diesen“, „Los, bringt seine Asche“, „auf einem gefrorenen Berg?“, „Ich hab vielleicht Urlaub“, „anvertraut“, „stimmt’s?“, „Pokémon-Villa“, „meines Bluzuk“ (1.x), „Werte-Booster“ statt „die Stärker“ (2.x) und „Revier der Schwarzen Flambirex“ statt „Schwarzeber-Gebiet“ (1.x).
 - **Einheitliche Schreibweise (beide):** Gleiche Wörter stehen jetzt überall gleich, etwa „Psychokraft“, „Superwürfel“, „Status-Attacken“, „Flug-Attacken“, „Magmakörper“ und „PC-Box“, statt mal mit und mal ohne Bindestrich.
 - **Original-Abspann (beide):** Der Abspann läuft wieder genau wie im Original, danach folgt ein eigener deutscher Abschnitt. Ein Name war in einer früheren Fassung versehentlich verändert.
-  ![](docs/releases/v2.1.1/bilder/44_abspann_vorher.png) ![](docs/releases/v2.1.1/bilder/44_abspann_nachher.png)
+  ![](docs/releases/v2.1.1/bilder/64_abspann_vorher.png) ![](docs/releases/v2.1.1/bilder/64_abspann_nachher.png)
 
 ### Aus dem Original
 
 Diese Punkte stammen aus dem englischen Original von Pokémon Unbound:
 
 - **Starterwahl mit Larvitar (beide), behoben:** Nach der Wahl von Larvitar läuft der Rivale schon im englischen Original in die Paketgrafik. In beiden deutschen Linien ist dieser Skriptfehler behoben (links Original englisch, rechts Deutsch).
-  ![](docs/releases/v2.1.1/bilder/30_larvitar_en_original.png) ![](docs/releases/v2.1.1/bilder/12_larvitar_rivale_nachher.png)
+  ![](docs/releases/v2.1.1/bilder/30_larvitar_en_original.png) ![](docs/releases/v2.1.1/bilder/65_larvitar_nachher.png)
 - **Arenakampf gegen Galavan, kein Fehler:** In 1.0.1 ist es ein Einzelkampf, in 2.1.1.1 ein Doppelkampf. Beide deutschen Linien verhalten sich genau wie das jeweilige Original.
   ![](docs/releases/v2.1.1/bilder/29_galavan_original_vergleich.png)
 - **Speicherfehler:** Bricht ein Speichervorgang ab, kann der Spielstand im Original beschädigt werden. Unser Schutz aus den früheren Versionen bleibt drin. Lass jeden Speichervorgang zu Ende laufen.
