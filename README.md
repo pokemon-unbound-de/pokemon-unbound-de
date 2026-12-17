@@ -23,8 +23,8 @@ Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app 
 *English in short:* a German fan translation of Pokémon Unbound, finished for both Unbound 1.0.1 and 2.1.1.1, distributed as a patch only (no ROMs). Patch it in your browser with your own legal ROM. Full English section below.
 
 <p align="center">
-  <img src="docs/screenshots/v2.1.1/01_titel_2x.png" alt="Pokémon Unbound auf Deutsch: Titelbild mit Versionsnummer DE v2.1.1 (German title screen, line 2.x)" width="380">
-  <img src="docs/screenshots/v2.1.1/02_titel_1x.png" alt="Pokémon Unbound auf Deutsch: Titelbild mit Versionsnummer DE v1.1.1 (German title screen, line 1.x)" width="380">
+  <img src="docs/screenshots/v2.1.2/01_titel_2x.png" alt="Pokémon Unbound auf Deutsch: Titelbild mit Versionsnummer DE v2.1.2 (German title screen, line 2.x)" width="380">
+  <img src="docs/screenshots/v2.1.2/02_titel_1x.png" alt="Pokémon Unbound auf Deutsch: Titelbild mit Versionsnummer DE v1.1.2 (German title screen, line 1.x)" width="380">
 </p>
 <p align="center"><sub>Welche Version du spielst, steht unten rechts im Titelbild.</sub></p>
 
@@ -71,7 +71,7 @@ Alle Bilder stammen aus dem echten Spiel (Linie 2.x, Version v2.1.1). Story, Ite
 
 Vorher-Nachher-Bilder aller Korrekturen stehen im [Änderungsprotokoll](CHANGELOG.md).
 
-## Neu im letzten Update
+## Neu in den finalen Versionen (2.1 und 1.1)
 
 - **Offizielle Pokédex-Texte:** Für Unbound 2.1.1.1 stammen 676 von 994, für Unbound 1.0.1 661 von 901 Einträgen aus den deutschen Pokémon-Spielen (Quelle: PokeAPI), passgenau umbrochen.
 - **Natürlichere Dialoge:** 348 Bearbeitungen aus unserer Dialogwerkstatt sind das Vorbild; 166 davon sind direkt in v2.1.0 und 217 in v1.1.0 übernommen, dazu überarbeitete Story-Abschnitte. Jede Zeile ist durch feste Prüfungen abgesichert.
@@ -105,6 +105,16 @@ Offene Fehler, die wir schon kennen:
 - **Spieltest-Bot:** Ein Emulator-Bot spielt Abschnitte selbst durch und meldet englische Reste, Überläufe und Hänger.
 - **KI hilft, Menschen entscheiden:** KI-Werkzeuge übernahmen Scans, Skripte und Entwürfe. Kanon, Qualität und jede Freigabe lagen bei Menschen.
 
+### Das Projekt in Bildern
+
+<p align="center"><img src="docs/grafiken/6_route.svg" alt="Unsere Route vom englischen Satz zum deutschen Spiel: Texte finden, übersetzen, prüfen, bauen, der Bot spielt, Menschen spielen, Patch-Seite, du spielst" width="860"></p>
+<p align="center"><img src="docs/grafiken/1_verlauf.svg" alt="Projektverlauf: Commits pro Woche von der ersten Alpha bis zur fertigen Übersetzung" width="860"></p>
+<p align="center"><img src="docs/grafiken/5_qualitaet.svg" alt="So prüfen wir die Übersetzung im echten Spiel: 19 Spielstände, 35.606 Gespräche, 0 englische Reste" width="860"></p>
+<p align="center"><img src="docs/grafiken/2_fehler.svg" alt="Wer hat die Fehler gefunden: Community, eigenes Spielen und unsere Prüfkette" width="860"></p>
+<p align="center"><img src="docs/grafiken/4_lint.svg" alt="19.489 Textzeilen einzeln geprüft: von 865 Auffälligkeiten zu 75 echten Verbesserungen" width="860"></p>
+<p align="center"><img src="docs/grafiken/3_mensch_ki.svg" alt="Der Mensch gibt die Richtung, die KI macht die Arbeit" width="860"></p>
+<p align="center"><sub>Die Grafiken passen sich dem hellen oder dunklen GitHub-Modus an. Zahlen mit Stand im Bild.</sub></p>
+
 - **Praxisbericht** mit allen Zahlen für andere ROM-Hacker (ohne ROM-Daten und Spieltext): [docs/PRAXISBERICHT.md](docs/PRAXISBERICHT.md) · **Port-Bau:** [docs/PORT_BAU.md](docs/PORT_BAU.md)
 - **Glyphwerk v1.0.0**, unser offenes Werkzeug für GBA-Übersetzungen (MIT-Lizenz): **[github.com/glyphwerk/glyphwerk](https://github.com/glyphwerk/glyphwerk)**. Austauschformate für Übersetzungsplattformen, offizielle Begriffe, KI-Entwürfe mit eigenem API-Schlüssel oder lokalem Modell, Prüfwerkstatt mit Vier-Augen-Freigabe.
 - **Mitwirkende gesucht:** neue Spielprofile, Sprachen, Prüfungen und Doku. Einstiegsaufgaben tragen das Label „good first issue“.
@@ -119,7 +129,7 @@ Offene Fehler, die wir schon kennen:
 
 ## English
 
-**The German fan translation of Pokémon Unbound is finished:** v2.1.1 for the current Unbound 2.1.1.1 and v1.1.1 for Unbound 1.0.1, a collected fix update based on your reports. Both are final releases; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
+**The German fan translation of Pokémon Unbound is finished:** v2.1.2 for the current Unbound 2.1.1.1 and v1.1.2 for Unbound 1.0.1, a small fix update based on your reports. Both are final releases; from now on we only ship targeted fixes for real bugs. Story, dialogue, battles, menus, items, moves and abilities are in German, using official Pokémon terminology, plus official German Pokédex entries. Players who know the English game can switch places and story characters to their original English names at the start of a new game or any time in the options.
 
 **How to play:** open our [patch page](https://patch.pokemonunboundde.studio/), pick your Unbound version and select your own legal **Pokémon FireRed (USA) Rev 0** or the English Unbound ROM of that version. The German ROM is created in your browser and checksum-verified; your ROM is not uploaded. Alternatively, take a `.bps` from the [releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases) and apply it with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Flips. **No ROMs are provided.** Back up your save first. v2.0.0 for Unbound 2.1.1.1 stays selectable on the patch page for online play on linkcable.app.
 

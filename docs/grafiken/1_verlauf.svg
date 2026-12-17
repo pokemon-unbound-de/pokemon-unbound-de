@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" class="f" role="img" aria-label="Von der ersten Alpha bis zur fertigen Übersetzung">
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
+.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
+.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
+.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
+.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+</style>
+<rect class="bg" width="920" height="420" rx="12"/>
+<text class="t1" x="28" y="38" font-size="19" font-weight="600">Von der ersten Alpha bis zur fertigen Übersetzung</text>
+<text class="t2" x="28" y="60" font-size="13">1.434 Commits in 25 Wochen, 26 veröffentlichte Versionen. Im September ruhte GitHub, ab Oktober ging es fast täglich weiter.</text>
+<line class="grid" x1="60" x2="896" y1="320.0" y2="320.0" stroke-width="1"/>
+<text class="t2" x="52" y="324.0" font-size="11" text-anchor="end">0</text>
+<line class="grid" x1="60" x2="896" y1="264.0" y2="264.0" stroke-width="1"/>
+<text class="t2" x="52" y="268.0" font-size="11" text-anchor="end">75</text>
+<line class="grid" x1="60" x2="896" y1="208.0" y2="208.0" stroke-width="1"/>
+<text class="t2" x="52" y="212.0" font-size="11" text-anchor="end">150</text>
+<line class="grid" x1="60" x2="896" y1="152.0" y2="152.0" stroke-width="1"/>
+<text class="t2" x="52" y="156.0" font-size="11" text-anchor="end">225</text>
+<line class="grid" x1="60" x2="896" y1="96.0" y2="96.0" stroke-width="1"/>
+<text class="t2" x="52" y="100.0" font-size="11" text-anchor="end">300</text>
+<path class="s1" d="M61.0,320.0 V320.0 Q61.0,319.3 61.7,319.3 H91.7 Q92.4,319.3 92.4,320.0 V320.0 Z"><title>Woche ab 29.06.: 1 Commits</title></path>
+<text class="t2" x="60.0" y="338" font-size="12">Jun</text>
+<text class="t2" x="93.4" y="338" font-size="12">Jul</text>
+<path class="s1" d="M228.2,320.0 V301.6 Q228.2,297.6 232.2,297.6 H255.6 Q259.6,297.6 259.6,301.6 V320.0 Z"><title>Woche ab 03.08.: 30 Commits</title></path>
+<text class="t2" x="227.2" y="338" font-size="12">Aug</text>
+<path class="s1" d="M261.6,320.0 V192.6 Q261.6,188.6 265.6,188.6 H289.1 Q293.1,188.6 293.1,192.6 V320.0 Z"><title>Woche ab 10.08.: 176 Commits</title></path>
+<path class="s1" d="M295.1,320.0 V125.4 Q295.1,121.4 299.1,121.4 H322.5 Q326.5,121.4 326.5,125.4 V320.0 Z"><title>Woche ab 17.08.: 266 Commits</title></path>
+<path class="s1" d="M328.5,320.0 V318.8 Q328.5,314.8 332.5,314.8 H356.0 Q360.0,314.8 360.0,318.8 V320.0 Z"><title>Woche ab 24.08.: 7 Commits</title></path>
+<text class="t2" x="394.4" y="338" font-size="12">Sep</text>
+<path class="s1" d="M495.7,320.0 V285.9 Q495.7,281.9 499.7,281.9 H523.2 Q527.2,281.9 527.2,285.9 V320.0 Z"><title>Woche ab 28.09.: 51 Commits</title></path>
+<path class="s1" d="M529.2,320.0 V298.6 Q529.2,294.6 533.2,294.6 H556.6 Q560.6,294.6 560.6,298.6 V320.0 Z"><title>Woche ab 05.10.: 34 Commits</title></path>
+<text class="t2" x="528.2" y="338" font-size="12">Okt</text>
+<path class="s1" d="M562.6,320.0 V229.9 Q562.6,225.9 566.6,225.9 H590.0 Q594.0,225.9 594.0,229.9 V320.0 Z"><title>Woche ab 12.10.: 126 Commits</title></path>
+<path class="s1" d="M596.0,320.0 V303.1 Q596.0,299.1 600.0,299.1 H623.5 Q627.5,299.1 627.5,303.1 V320.0 Z"><title>Woche ab 19.10.: 28 Commits</title></path>
+<path class="s1" d="M629.5,320.0 V300.1 Q629.5,296.1 633.5,296.1 H656.9 Q660.9,296.1 660.9,300.1 V320.0 Z"><title>Woche ab 26.10.: 32 Commits</title></path>
+<path class="s1" d="M662.9,320.0 V292.6 Q662.9,288.6 666.9,288.6 H690.4 Q694.4,288.6 694.4,292.6 V320.0 Z"><title>Woche ab 02.11.: 42 Commits</title></path>
+<text class="t2" x="661.9" y="338" font-size="12">Nov</text>
+<path class="s1" d="M696.4,320.0 V244.9 Q696.4,240.9 700.4,240.9 H723.8 Q727.8,240.9 727.8,244.9 V320.0 Z"><title>Woche ab 09.11.: 106 Commits</title></path>
+<path class="s1" d="M729.8,320.0 V268.7 Q729.8,264.7 733.8,264.7 H757.2 Q761.2,264.7 761.2,268.7 V320.0 Z"><title>Woche ab 16.11.: 74 Commits</title></path>
+<path class="s1" d="M763.2,320.0 V196.3 Q763.2,192.3 767.2,192.3 H790.7 Q794.7,192.3 794.7,196.3 V320.0 Z"><title>Woche ab 23.11.: 171 Commits</title></path>
+<path class="s1" d="M796.7,320.0 V176.9 Q796.7,172.9 800.7,172.9 H824.1 Q828.1,172.9 828.1,176.9 V320.0 Z"><title>Woche ab 30.11.: 197 Commits</title></path>
+<path class="s1" d="M830.1,320.0 V258.3 Q830.1,254.3 834.1,254.3 H857.6 Q861.6,254.3 861.6,258.3 V320.0 Z"><title>Woche ab 07.12.: 88 Commits</title></path>
+<text class="t2" x="829.1" y="338" font-size="12">Dez</text>
+<path class="s1" d="M863.6,320.0 V320.0 Q863.6,316.3 867.3,316.3 H891.3 Q895.0,316.3 895.0,320.0 V320.0 Z"><title>Woche ab 14.12.: 5 Commits</title></path>
+<line class="rel" x1="251.1" x2="251.1" y1="344" y2="356" stroke-width="1.5"><title>v0.1-alpha (08.08.2026)</title></line>
+<line class="rel" x1="251.1" x2="251.1" y1="356" y2="361" stroke-width="1"/>
+<text class="t1" x="251.1" y="372" font-size="12" text-anchor="middle">erste Alpha</text>
+<line class="rel" x1="542.5" x2="542.5" y1="344" y2="356" stroke-width="1.5"><title>v0.1-beta (08.10.2026)</title></line>
+<line class="rel" x1="542.5" x2="542.5" y1="356" y2="361" stroke-width="1"/>
+<text class="t1" x="542.5" y="372" font-size="12" text-anchor="middle">erste Beta</text>
+<line class="rel" x1="556.8" x2="556.8" y1="344" y2="356" stroke-width="1.5"><title>v0.1.1 (11.10.2026)</title></line>
+<line class="rel" x1="556.8" x2="556.8" y1="344" y2="356" stroke-width="1.5"><title>v0.1.2 (11.10.2026)</title></line>
+<line class="rel" x1="561.6" x2="561.6" y1="344" y2="356" stroke-width="1.5"><title>v0.1.3 (12.10.2026)</title></line>
+<line class="rel" x1="585.5" x2="585.5" y1="344" y2="356" stroke-width="1.5"><title>v0.1.4 (17.10.2026)</title></line>
+<line class="rel" x1="590.3" x2="590.3" y1="344" y2="356" stroke-width="1.5"><title>v0.1.5 (18.10.2026)</title></line>
+<line class="rel" x1="595.0" x2="595.0" y1="344" y2="356" stroke-width="1.5"><title>v0.1.6 (19.10.2026)</title></line>
+<line class="rel" x1="618.9" x2="618.9" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7 (24.10.2026)</title></line>
+<line class="rel" x1="623.7" x2="623.7" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7.1 (25.10.2026)</title></line>
+<line class="rel" x1="623.7" x2="623.7" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7.2 (25.10.2026)</title></line>
+<line class="rel" x1="652.4" x2="652.4" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7.3 (31.10.2026)</title></line>
+<line class="rel" x1="690.6" x2="690.6" y1="344" y2="356" stroke-width="1.5"><title>v0.1.8 (08.11.2026)</title></line>
+<line class="rel" x1="738.4" x2="738.4" y1="344" y2="356" stroke-width="1.5"><title>port-beta3b (18.11.2026)</title></line>
+<line class="rel" x1="752.7" x2="752.7" y1="344" y2="356" stroke-width="1.5"><title>v0.1.9 (21.11.2026)</title></line>
+<line class="rel" x1="771.8" x2="771.8" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0-beta.2 (25.11.2026)</title></line>
+<line class="rel" x1="771.8" x2="771.8" y1="344" y2="356" stroke-width="1.5"><title>v1.0.0 (25.11.2026)</title></line>
+<line class="rel" x1="771.8" x2="771.8" y1="356" y2="361" stroke-width="1"/>
+<text class="t1" x="775.8" y="372" font-size="12" text-anchor="end">Version 1.0</text>
+<line class="rel" x1="776.6" x2="776.6" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0-beta.3 (26.11.2026)</title></line>
+<line class="rel" x1="795.7" x2="795.7" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0-rc.1 (30.11.2026)</title></line>
+<line class="rel" x1="795.7" x2="795.7" y1="344" y2="356" stroke-width="1.5"><title>v1.0.1 (30.11.2026)</title></line>
+<line class="rel" x1="800.5" x2="800.5" y1="344" y2="356" stroke-width="1.5"><title>v1.0.2 (01.12.2026)</title></line>
+<line class="rel" x1="810.0" x2="810.0" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0 (03.12.2026)</title></line>
+<line class="rel" x1="810.0" x2="810.0" y1="356" y2="377" stroke-width="1"/>
+<text class="t1" x="814.0" y="388" font-size="12" text-anchor="end">Linie 2.x: 2.0</text>
+<line class="rel" x1="810.0" x2="810.0" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.1 (03.12.2026)</title></line>
+<line class="rel" x1="810.0" x2="810.0" y1="344" y2="356" stroke-width="1.5"><title>v1.0.3 (03.12.2026)</title></line>
+<line class="rel" x1="833.9" x2="833.9" y1="344" y2="356" stroke-width="1.5"><title>port-v2.1.0 (08.12.2026)</title></line>
+<line class="rel" x1="833.9" x2="833.9" y1="344" y2="356" stroke-width="1.5"><title>v1.1.0 (08.12.2026)</title></line>
+<line class="rel" x1="833.9" x2="833.9" y1="356" y2="393" stroke-width="1"/>
+<text class="t1" x="837.9" y="404" font-size="12" text-anchor="end">1.1 + 2.1 final</text>
+<text class="t2" x="60" y="410" font-size="11">Striche unter den Monaten: jede veröffentlichte Version. Quelle: GitHub, Stand 15.12.2026.</text>
+</svg>

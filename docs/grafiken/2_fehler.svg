@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" class="f" role="img" aria-label="Wer hat die Fehler gefunden?">
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
+.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
+.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
+.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
+.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+</style>
+<rect class="bg" width="920" height="400" rx="12"/>
+<text class="t1" x="28" y="38" font-size="19" font-weight="600">Wer hat die Fehler gefunden?</text>
+<text class="t2" x="28" y="60" font-size="13">94 behobene Fehler: 41 % aus der Community, 36 % von Nevio beim Spielen, 22 % von unseren eigenen Prüfungen.</text>
+<line class="grid" x1="60" x2="630" y1="340.0" y2="340.0" stroke-width="1"/>
+<text class="t2" x="52" y="344.0" font-size="11" text-anchor="end">0</text>
+<line class="grid" x1="60" x2="630" y1="279.0" y2="279.0" stroke-width="1"/>
+<text class="t2" x="52" y="283.0" font-size="11" text-anchor="end">25</text>
+<line class="grid" x1="60" x2="630" y1="218.0" y2="218.0" stroke-width="1"/>
+<text class="t2" x="52" y="222.0" font-size="11" text-anchor="end">50</text>
+<line class="grid" x1="60" x2="630" y1="157.0" y2="157.0" stroke-width="1"/>
+<text class="t2" x="52" y="161.0" font-size="11" text-anchor="end">75</text>
+<line class="grid" x1="60" x2="630" y1="96.0" y2="96.0" stroke-width="1"/>
+<text class="t2" x="52" y="100.0" font-size="11" text-anchor="end">100</text>
+<path class="s1" d="M98.0,340.0 V247.3 Q98.0,247.3 98.0,247.3 H212.0 Q212.0,247.3 212.0,247.3 V340.0 Z"><title>Okt: 38 × Community</title></path>
+<line class="gap" x1="98.0" x2="212.0" y1="247.3" y2="247.3" stroke-width="2"/>
+<path class="s2" d="M98.0,247.3 V188.7 Q98.0,188.7 98.0,188.7 H212.0 Q212.0,188.7 212.0,188.7 V247.3 Z"><title>Okt: 24 × Nevio-Test</title></path>
+<line class="gap" x1="98.0" x2="212.0" y1="188.7" y2="188.7" stroke-width="2"/>
+<path class="s3" d="M98.0,188.7 V153.7 Q98.0,149.7 102.0,149.7 H208.0 Q212.0,149.7 212.0,153.7 V188.7 Z"><title>Okt: 16 × Prüfkette</title></path>
+<line class="gap" x1="98.0" x2="212.0" y1="149.7" y2="149.7" stroke-width="2"/>
+<text class="t2" x="155.0" y="360" font-size="13" text-anchor="middle">Okt</text>
+<text class="t1" x="155.0" y="141.7" font-size="13" font-weight="600" text-anchor="middle">78</text>
+<path class="s1" d="M288.0,340.0 V337.6 Q288.0,337.6 288.0,337.6 H402.0 Q402.0,337.6 402.0,337.6 V340.0 Z"><title>Nov: 1 × Community</title></path>
+<line class="gap" x1="288.0" x2="402.0" y1="337.6" y2="337.6" stroke-width="2"/>
+<path class="s2" d="M288.0,337.6 V335.1 Q288.0,335.1 288.0,335.1 H402.0 Q402.0,335.1 402.0,335.1 V337.6 Z"><title>Nov: 1 × Nevio-Test</title></path>
+<line class="gap" x1="288.0" x2="402.0" y1="335.1" y2="335.1" stroke-width="2"/>
+<path class="s3" d="M288.0,335.1 V329.4 Q288.0,325.4 292.0,325.4 H398.0 Q402.0,325.4 402.0,329.4 V335.1 Z"><title>Nov: 4 × Prüfkette</title></path>
+<line class="gap" x1="288.0" x2="402.0" y1="325.4" y2="325.4" stroke-width="2"/>
+<text class="t2" x="345.0" y="360" font-size="13" text-anchor="middle">Nov</text>
+<text class="t1" x="345.0" y="317.4" font-size="13" font-weight="600" text-anchor="middle">6</text>
+<path class="s2" d="M478.0,340.0 V320.5 Q478.0,320.5 478.0,320.5 H592.0 Q592.0,320.5 592.0,320.5 V340.0 Z"><title>Dez: 8 × Nevio-Test</title></path>
+<line class="gap" x1="478.0" x2="592.0" y1="320.5" y2="320.5" stroke-width="2"/>
+<path class="s3" d="M478.0,320.5 V320.5 Q478.0,318.0 480.4,318.0 H589.6 Q592.0,318.0 592.0,320.5 V320.5 Z"><title>Dez: 1 × Prüfkette</title></path>
+<line class="gap" x1="478.0" x2="592.0" y1="318.0" y2="318.0" stroke-width="2"/>
+<text class="t2" x="535.0" y="360" font-size="13" text-anchor="middle">Dez</text>
+<text class="t1" x="535.0" y="310.0" font-size="13" font-weight="600" text-anchor="middle">9</text>
+<rect class="s1" x="660" y="106" width="14" height="14" rx="3"/>
+<text class="t1" x="682" y="118" font-size="14" font-weight="600">39</text>
+<text class="t2" x="682" y="136" font-size="12">Gemeldet aus der Community</text>
+<rect class="s2" x="660" y="162" width="14" height="14" rx="3"/>
+<text class="t1" x="682" y="174" font-size="14" font-weight="600">34</text>
+<text class="t2" x="682" y="192" font-size="12">Von Nevio beim Spielen gefunden</text>
+<rect class="s3" x="660" y="218" width="14" height="14" rx="3"/>
+<text class="t1" x="682" y="230" font-size="14" font-weight="600">21</text>
+<text class="t2" x="682" y="248" font-size="12">Gefunden von unserer Prüfkette</text>
+<text class="t2" x="60" y="392" font-size="11">Ohne die Fehler des aktuellen Hotfixes (eigener Changelog). Quelle: Fehlerliste des Projekts.</text>
+</svg>

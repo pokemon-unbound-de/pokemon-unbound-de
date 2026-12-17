@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" class="f" role="img" aria-label="Der Mensch gibt die Richtung, die KI macht die Arbeit">
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
+.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
+.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
+.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
+.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+</style>
+<rect class="bg" width="920" height="470" rx="12"/>
+<text class="t1" x="28" y="38" font-size="19" font-weight="600">Der Mensch gibt die Richtung, die KI macht die Arbeit</text>
+<text class="t2" x="28" y="60" font-size="13">Ein Mensch hat entschieden, gespielt, widersprochen und Ideen gehabt. Mehrere KIs haben umgesetzt und daraus gelernt.</text>
+<line class="grid" x1="460" x2="460" y1="88" y2="420" stroke-width="1"/>
+<text class="t1" x="28" y="104" font-size="15" font-weight="600">Nevio (Mensch)</text>
+<text class="t2" x="28" y="124" font-size="12">438 eigene Nachrichten. 46.505 Wörter. Darin:</text>
+<text class="t2" x="28" y="160" font-size="12">Entscheidungen und Freigaben</text>
+<rect class="s2" x="28" y="166" width="170.0" height="12" rx="4"><title>Entscheidungen und Freigaben: 130</title></rect>
+<text class="t1" x="204.0" y="177" font-size="13" font-weight="600">130</text>
+<text class="t2" x="28" y="204" font-size="12">Befunde aus eigenem Spielen</text>
+<rect class="s2" x="28" y="210" width="137.3" height="12" rx="4"><title>Befunde aus eigenem Spielen: 105</title></rect>
+<text class="t1" x="171.3" y="221" font-size="13" font-weight="600">105</text>
+<text class="t2" x="28" y="248" font-size="12">Ansprüche an Qualität und Ton</text>
+<rect class="s2" x="28" y="254" width="116.4" height="12" rx="4"><title>Ansprüche an Qualität und Ton: 89</title></rect>
+<text class="t1" x="150.4" y="265" font-size="13" font-weight="600">89</text>
+<text class="t2" x="28" y="292" font-size="12">Neue Ideen</text>
+<rect class="s2" x="28" y="298" width="47.1" height="12" rx="4"><title>Neue Ideen: 36</title></rect>
+<text class="t1" x="81.1" y="309" font-size="13" font-weight="600">36</text>
+<text class="t2" x="28" y="336" font-size="12">Klarer Widerspruch („nein, so nicht“)</text>
+<rect class="s2" x="28" y="342" width="43.2" height="12" rx="4"><title>Klarer Widerspruch („nein, so nicht“): 33</title></rect>
+<text class="t1" x="77.2" y="353" font-size="13" font-weight="600">33</text>
+<text class="t1" x="28" y="384" font-size="13" font-weight="600">34 Fehler selbst beim Spielen gefunden</text>
+<text class="t1" x="28" y="406" font-size="13" font-weight="600">41 feste Regeln, die jede KI beim Start liest</text>
+<text class="t1" x="488" y="104" font-size="15" font-weight="600">KI (Werkzeug)</text>
+<text class="t2" x="488" y="124" font-size="12">Was die Instanzen daraus gemacht haben:</text>
+<rect class="grid" x="488" y="146" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
+<text class="t1" x="504" y="196" font-size="30" font-weight="600">1.434</text>
+<text class="t2" x="504" y="224" font-size="12">Commits auf GitHub</text>
+<rect class="grid" x="698" y="146" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
+<text class="t1" x="714" y="196" font-size="30" font-weight="600">1.493</text>
+<text class="t2" x="714" y="224" font-size="12">Arbeitsberichte im Projektlog</text>
+<rect class="grid" x="488" y="266" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
+<text class="t1" x="504" y="316" font-size="30" font-weight="600">19.489</text>
+<text class="t2" x="504" y="344" font-size="12">Textzeilen einzeln geprüft</text>
+<rect class="grid" x="698" y="266" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
+<text class="t1" x="714" y="316" font-size="30" font-weight="600">132</text>
+<text class="t2" x="714" y="344" font-size="12">Mal „Du hast recht“ gesagt</text>
+<text class="t2" x="488" y="406" font-size="12">Die KI arbeitet, der Mensch entscheidet, was gut genug ist.</text>
+<text class="t2" x="28" y="458" font-size="11">Gezählt per Stichwortsuche in den lokalen Claude-Verläufen und im Projektlog. Inhalte bleiben privat. Andere KI-Konten sind nicht mitgezählt.</text>
+</svg>
