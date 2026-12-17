@@ -1,13 +1,13 @@
 # Pokémon Unbound auf Deutsch: German Patch (Fan-Übersetzung)
 
-[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.1)
-[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1)
+[![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.2)
+[![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.2)
 
-> **Aktuell:** **v2.1.1 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.1 für Unbound 1.0.1**, ein Sammel-Update mit den Korrekturen aus euren Meldungen. Beide sind finale Versionen. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
+> **Aktuell:** **v2.1.2 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.2 für Unbound 1.0.1**, ein kleines Update mit Korrekturen aus euren Meldungen (Kampfklasse „Uber“, Gewinnpunkte, Kampfbilanz). Beide sind finale Versionen. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
 
 | | Für Unbound 2.1.1.1 (aktuell) | Für Unbound 1.0.1 |
 |---|---|---|
-| Unsere Version | **v2.1.1**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.1)) | **v1.1.1**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1)) |
+| Unsere Version | **v2.1.2**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.2)) | **v1.1.2**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.2)) |
 | Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 |
 | Fehler melden | Forum `#stable-bugs` | Forum `#stable-bugs` |
 
@@ -61,7 +61,7 @@ Alle Bilder stammen aus dem echten Spiel (Linie 2.x, Version v2.1.1). Story, Ite
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/v2.1.1/17_missionen_2x.png" alt="Missionslog auf Deutsch" width="380"><br><sub><b>Missionslog:</b> Missionen, Ort und Beschreibung auf Deutsch</sub></td>
-    <td align="center"><img src="docs/screenshots/v2.1.1/18_kampfklassen_2x.png" alt="Kampfanlage mit deutschen Kampfklassen" width="380"><br><sub><b>Kampfanlage:</b> Kampfklassen wie Über und Klein-Cup auf Deutsch</sub></td>
+    <td align="center"><img src="docs/screenshots/v2.1.1/18_kampfklassen_2x.png" alt="Kampfanlage mit deutschen Kampfklassen" width="380"><br><sub><b>Kampfanlage:</b> Kampfklassen wie Uber und Klein-Cup auf Deutsch</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/v2.1.1/12_kampf_arenaleiter_2x.png" alt="Kampfbeginn gegen Arenaleiter Wega" width="380"><br><sub><b>Kampf:</b> „Arenaleiter Wega fordert dich heraus!“</sub></td>
@@ -85,7 +85,7 @@ Story, NPC-Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und das Missi
 
 Offene Fehler, die wir schon kennen:
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 16.12.2026) -->
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 17.12.2026) -->
 - Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
 - Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
@@ -137,19 +137,19 @@ Pokémon and Pokémon Unbound are owned by their respective rights holders. This
 
 Mitmachen am Projekt: [CONTRIBUTING.md](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-<!-- FEHLERLISTE:START (automatisch, Stand 16.12.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 17.12.2026) -->
 ## Fehlerliste für Interessierte und Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
 <!-- FEHLERLISTE:ENDE -->
 
-<!-- MEILENSTEINE:START (automatisch, Stand 16.12.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 17.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v2.1.1 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (16.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
-| v1.1.1 für Unbound 1.0.1 | ✔ veröffentlicht, final |
+| v2.1.2 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (17.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.2 für Unbound 1.0.1 | ✔ veröffentlicht, final |
 | Pokédex-Einträge offiziell (#117) | ✔ für Unbound 2.1.1.1: 676 von 994, für Unbound 1.0.1: 661 von 901 aus den offiziellen Spielen |
 | Legacy-Einstellung (Originalnamen) | ✔ in v2.1.0 und v1.1.0 |
 

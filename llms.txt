@@ -11,7 +11,7 @@ Community: German Discord https://discord.gg/fSkhHppgcv · Glyphwerk Internation
 Key facts:
 - Language: German (Deutsch) localization of an English ROM hack.
 - Base: Pokémon Unbound on Pokémon FireRed (BPRE), CFRU ecosystem.
-- Status: Public since 2026-10-08 (v1.1.1 on 2026-12-16 at the time of writing; latest: https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest). Two versions, named after the Unbound version they patch: v2.1.0 for Unbound 2.1.1.1 (current, tag port-v2.1.0) and v1.1.0 for Unbound 1.0.1 (tag v1.1.0), both final. v2.0.0 for Unbound 2.1.1.1 stays selectable for online play on linkcable.app. AI-assisted and machine-checked; human proofreading ongoing.
+- Status: Public since 2026-10-08 (v1.1.2 on 2026-12-17 at the time of writing; latest: https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest). Two versions, named after the Unbound version they patch: v2.1.0 for Unbound 2.1.1.1 (current, tag port-v2.1.0) and v1.1.0 for Unbound 1.0.1 (tag v1.1.0), both final. v2.0.0 for Unbound 2.1.1.1 stays selectable for online play on linkcable.app. AI-assisted and machine-checked; human proofreading ongoing.
 - Distribution policy: patch-only, no ROMs or commercial assets are hosted or shared.
 - Not affiliated with or endorsed by the rights holders; unofficial fan project.
 

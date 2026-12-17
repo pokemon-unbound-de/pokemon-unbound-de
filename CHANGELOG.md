@@ -1,5 +1,50 @@
 # Pokémon Unbound auf Deutsch: Änderungsprotokoll
 
+## v2.1.2 und v1.1.2 (2026-12-17)
+
+Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.
+
+| Linie | Unbound-Version | Neue deutsche Version | Für wen |
+|---|---|---|---|
+| 2.x | 2.1.1.1 | **v2.1.2** | empfohlen für neue Spielstände |
+| 1.x | 1.0.1 | **v1.1.2** | für bestehende 1.0.1-Spielstände |
+
+Deine Spielstände bleiben gültig. **Sichere sie trotzdem vor dem Update.** Welche Version du spielst, steht unten rechts im Titelbild.
+
+Danke an DMkiller für die Meldungen zu „Uber“ und den Gewinnpunkten, an Maria, Leitplanke und Fabian sowie an alle, die uns Fehler und Screenshots geschickt haben.
+
+### Vorher & Nachher im Spiel
+
+Alle Bilder stammen aus dem laufenden Spiel, links vorher, rechts nachher. Wo „beide“ steht, zeigen die Bilder Linie 2.x; Linie 1.x ist genauso korrigiert.
+
+- **Kampfbilanz im Link-Menü (beide):** „S:“, „N:“ und „U:“ stehen wieder zusammen in einer Zeile, wie im Original. Vorher rutschte „U:“ in die zweite Zeile. Zu finden im Pokémon-Center, 1. OG, bei der Mitarbeiterin links unter „Kampfrekorde“. In Linie 1.x ist dieser Bildschirm im normalen Spiel nicht erreichbar; der Text ist dort gleich korrigiert.
+  ![](docs/releases/v2.1.2/bilder/66_kampfbilanz_2x_vorher.png) ![](docs/releases/v2.1.2/bilder/66_kampfbilanz_2x_nachher.png)
+- **Boss-Klasse von Stachel (2.x):** Die Klasse heißt ausgeschrieben „Boss Schwarze Tentantel“ statt „Boss Schw. Tentantel“, so wie die Bande im Spiel heißt.
+  ![](docs/releases/v2.1.2/bilder/67_stachel_boss_vorher.png) ![](docs/releases/v2.1.2/bilder/67_stachel_boss_nachher.png)
+- **Kampfklasse „Uber“ (beide, gemeldet von DMkiller):** Die Klasse heißt wie auf PokéWiki „Uber“ statt „Über“, also „Smogon Uber“, „Uber Tarnmons“, „Uber-Klasse“ und „Smogon-Uber-Regeln“. Das Wort „über“ in Sätzen bleibt. Zu finden im Kampfturm unter „Kampfoptionen“ und „Kampfklasse“.
+  ![](docs/releases/v2.1.2/bilder/68_uber_vorher.png) ![](docs/releases/v2.1.2/bilder/68_uber_nachher.png)
+- **Gewinnpunkte (GP) statt BP (beide, gemeldet von DMkiller):** Die Punkte der Kampfzone heißen wie im deutschen Original „Gewinnpunkte (GP)“, in Läden, Tauschschaltern, Menüs und Dialogen. In langen Texten, die sonst nicht ins Fenster passen, steht kurz „GP“. Am Tauschschalter steht hinter dem Punktestand nur noch ein Punkt statt zwei.
+  ![](docs/releases/v2.1.2/bilder/69_gp_vorher.png) ![](docs/releases/v2.1.2/bilder/69_gp_nachher.png)
+- **Versionsnummer im Titelbild (beide):** Unten rechts steht jetzt `DE v2.1.2` bzw. `DE v1.1.2`.
+  ![](docs/releases/v2.1.2/bilder/70_titel_2x.png) ![](docs/releases/v2.1.2/bilder/70_titel_1x.png)
+
+### English Summary (v2.1.2 / v1.1.2)
+
+Pokémon Unbound is a game by Skeli; this is an unofficial German fan translation. Small hotfix for both German lines: **2.x for Unbound 2.1.1.1 (v2.1.2, recommended)** and **1.x for Unbound 1.0.1 (v1.1.2, for existing 1.0.1 saves)**. Saves stay valid; back them up first.
+
+- **Battle record (both):** "S:", "N:" and "U:" are on one line again, as in the original.
+- **Boss class (2.x):** Stachel's class is written out as "Boss Schwarze Tentantel".
+- **Battle facility tier "Uber" (both, reported by DMkiller):** "Smogon Uber" and related names now use "Uber" as on PokéWiki instead of "Über".
+- **Battle Points are "Gewinnpunkte (GP)" (both, reported by DMkiller):** as in the official German games, in shops, exchange counters, menus and dialogue; the exchange counter no longer shows a double period after the point count.
+- **Title screen (both):** shows `DE v2.1.2` / `DE v1.1.2`.
+
+Thanks to DMkiller for the reports, to Maria, Leitplanke and Fabian, and to everyone who sent reports and screenshots.
+
+### Prüfsummen (MD5 der fertigen ROMs)
+
+- **Linie 2.x v2.1.2 (Unbound 2.1.1.1):** `d083a8ee9a899f4cc1b4825d3c4a432b` (SHA-256 `fed3e88f08c880892b69400e067b4b3c551923dd68937bc249346e4917b2f6a5`)
+- **Linie 1.x v1.1.2 (Unbound 1.0.1):** `f9c94813a4abf965fb80ab7d0e9ad1df` (SHA-256 `32d6afdc1cab1ad7c758a65b7d7da7bb2c50160b1e44b6bc6b6d1eec792db266`)
+
 ## v2.1.1 und v1.1.1 (2026-12-16)
 
 Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.
