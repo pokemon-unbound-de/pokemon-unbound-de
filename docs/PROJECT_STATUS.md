@@ -11,5 +11,5 @@
   einem Emulator-Test-Bot durchgespielt; menschliches Gegenlesen läuft.
 - **Bekannte Fehler:** angehefteter Beitrag „📌 Bekannte Fehler“ in `#bekannte-fehler` auf
   [Discord](https://discord.gg/fSkhHppgcv).
-- **Aktueller Meilenstein:** [Stable v1.1.1](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.1) (16.12.2026). Wie es weitergeht, steht in der [Roadmap](../ROADMAP.md).
-- **Linie 2.x für Unbound 2.1.1.1:** v2.1.1 (16.12.2026), Patchen im Browser mit Auswahl „Linie 2.x“. Für Online auf linkcable.app ist dort auch v2.0.0 wählbar.
+- **Aktueller Meilenstein:** [Linie 1.x v1.1.2](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.2) (17.12.2026). Wie es weitergeht, steht in der [Roadmap](../ROADMAP.md).
+- **Linie 2.x für Unbound 2.1.1.1:** v2.1.2 (17.12.2026), Patchen im Browser mit Auswahl „Linie 2.x“. Für Online auf linkcable.app ist dort auch v2.0.0 wählbar.
