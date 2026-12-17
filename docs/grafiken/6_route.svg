@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" class="f" role="img" aria-label="Unsere Route: vom englischen Satz zum deutschen Spiel">
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}
+.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.weg{stroke:#c9c9c9}.ring{stroke:#ffffff}
+.schleife{stroke:#f47230}.chip{fill:#f6f6f6;stroke:#e2e2e2}.zahl{fill:#ffffff}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}
+.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.weg{stroke:#444444}.ring{stroke:#191919}
+.schleife{stroke:#e76624}.chip{fill:#202020;stroke:#333333}}
+</style>
+<rect class="bg" width="920" height="540" rx="12"/>
+<text class="t1" x="28" y="38" font-size="19" font-weight="600">Unsere Route: vom englischen Satz zum deutschen Spiel</text>
+<text class="t2" x="28" y="60" font-size="13">Jeder Text läuft diese Route. Was der Bot oder ein Mensch findet, wird eine feste Regel für jeden weiteren Bau.</text>
+
+<path class="weg" d="M110,140 H770 A95,95 0 0 1 770,330 H110" fill="none" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
+
+<path class="schleife" d="M540,303 Q450,262 352,230" fill="none" stroke-width="2" stroke-dasharray="6 5"/>
+<path class="schleife" d="M362,226 l-10,4 l7,8" fill="none" stroke-width="2"/>
+<text class="t2" x="458" y="294" font-size="12" text-anchor="end">jeder Fund wird eine Regel</text>
+
+<g text-anchor="middle">
+<circle cx="110" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="110" y="147" font-size="18" font-weight="600">1</text>
+<text class="t1" x="110" y="190" font-size="14" font-weight="600">Texte finden</text>
+<text class="t2" x="110" y="208" font-size="12">Zeiger, Skripte und</text>
+<text class="t2" x="110" y="224" font-size="12">Grafiken in der ROM</text>
+
+<circle cx="330" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="330" y="147" font-size="18" font-weight="600">2</text>
+<text class="t1" x="330" y="190" font-size="14" font-weight="600">Übersetzen</text>
+<text class="t2" x="330" y="208" font-size="12">offizielle Pokémon-Begriffe,</text>
+<text class="t2" x="330" y="224" font-size="12">Glossar, Dialogwerkstatt</text>
+
+<circle cx="550" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="550" y="147" font-size="18" font-weight="600">3</text>
+<text class="t1" x="550" y="190" font-size="14" font-weight="600">Prüfen</text>
+<text class="t2" x="550" y="208" font-size="12">43 Prüfungen vor jedem Bau:</text>
+<text class="t2" x="550" y="224" font-size="12">Pixelbreite, Zeiger, Schrift</text>
+
+<circle cx="770" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="770" y="147" font-size="18" font-weight="600">4</text>
+<text class="t1" x="770" y="190" font-size="14" font-weight="600">Bauen</text>
+<text class="t2" x="770" y="208" font-size="12">Text bleibt am Platz, wo er</text>
+<text class="t2" x="770" y="224" font-size="12">passt, beide Linien sauber</text>
+
+<circle cx="770" cy="330" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="770" y="337" font-size="18" font-weight="600">5</text>
+<text class="t1" x="770" y="380" font-size="14" font-weight="600">Der Bot spielt</text>
+<text class="t2" x="770" y="398" font-size="12">19 Spielstände, jede Person</text>
+<text class="t2" x="770" y="414" font-size="12">angesprochen, Bild zu allem</text>
+
+<circle cx="550" cy="330" r="26" class="s2 ring" stroke-width="3"/><text class="zahl" x="550" y="337" font-size="18" font-weight="600">6</text>
+<text class="t1" x="550" y="380" font-size="14" font-weight="600">Menschen spielen</text>
+<text class="t2" x="550" y="398" font-size="12">Nevio und die Community</text>
+<text class="t2" x="550" y="414" font-size="12">melden, entscheiden, geben frei</text>
+
+<circle cx="330" cy="330" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="330" y="337" font-size="18" font-weight="600">7</text>
+<text class="t1" x="330" y="380" font-size="14" font-weight="600">Patch-Seite</text>
+<text class="t2" x="330" y="398" font-size="12">im Browser patchen,</text>
+<text class="t2" x="330" y="414" font-size="12">deine ROM bleibt bei dir</text>
+
+<circle cx="110" cy="330" r="26" class="s3 ring" stroke-width="3"/><text class="zahl" x="110" y="337" font-size="18" font-weight="600">★</text>
+<text class="t1" x="110" y="380" font-size="14" font-weight="600">Du spielst</text>
+<text class="t2" x="110" y="398" font-size="12">auf Deutsch, in beiden</text>
+<text class="t2" x="110" y="414" font-size="12">Unbound-Versionen</text>
+</g>
+
+<text class="t1" x="28" y="462" font-size="13" font-weight="600">Ideen, die unterwegs entstanden sind</text>
+<g text-anchor="middle" font-size="12">
+<rect class="chip" x="28" y="476" width="119" height="28" rx="14"/><text class="t1" x="87.5" y="494">Dialogwerkstatt</text>
+<rect class="chip" x="157" y="476" width="165" height="28" rx="14"/><text class="t1" x="239.5" y="494">Originalnamen (Legacy)</text>
+<rect class="chip" x="332" y="476" width="126" height="28" rx="14"/><text class="t1" x="395" y="494">Umlaute im Namen</text>
+<rect class="chip" x="468" y="476" width="139" height="28" rx="14"/><text class="t1" x="537.5" y="494">Patchen im Browser</text>
+<rect class="chip" x="617" y="476" width="106" height="28" rx="14"/><text class="t1" x="670" y="494">Spieltest-Bot</text>
+<rect class="chip" x="733" y="476" width="159" height="28" rx="14"/><text class="t1" x="812.5" y="494">Glyphwerk (offen, MIT)</text>
+</g>
+<text class="t2" x="28" y="528" font-size="11">Stand 17.12.2026. Das Werkzeug hinter dieser Route ist offen: github.com/glyphwerk/glyphwerk</text>
+</svg>

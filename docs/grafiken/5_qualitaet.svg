@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" class="f" role="img" aria-label="So prüfen wir die Übersetzung im echten Spiel">
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
+.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
+.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
+.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
+.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+</style>
+<rect class="bg" width="920" height="500" rx="12"/>
+<text class="t1" x="28" y="38" font-size="19" font-weight="600">So prüfen wir die Übersetzung im echten Spiel</text>
+<text class="t2" x="28" y="60" font-size="13">Ein Bot spielt jeden gespeicherten Spielstand an und spricht jede Person an. Gezählt ist nur, was wirklich auf dem Bildschirm stand.</text>
+<rect x="28" y="92" width="160" height="120" rx="10" class="kachel"/>
+<rect x="28" y="92" width="6" height="120" rx="3" class="s1"/>
+<text class="t1" x="48" y="144" font-size="32" font-weight="600">19</text>
+<text class="t1" x="48" y="172" font-size="13" font-weight="600">Spielstände</text>
+<text class="t2" x="48" y="191" font-size="12">aus allen Story-Phasen</text>
+<path class="pfeil" d="M192,152 l12,0 m-5,-5 l5,5 l-5,5" fill="none" stroke-width="2"/>
+<rect x="208" y="92" width="160" height="120" rx="10" class="kachel"/>
+<rect x="208" y="92" width="6" height="120" rx="3" class="s1"/>
+<text class="t1" x="228" y="144" font-size="32" font-weight="600">35.606</text>
+<text class="t1" x="228" y="172" font-size="13" font-weight="600">Mal angesprochen</text>
+<text class="t2" x="228" y="191" font-size="12">Personen, je Spielstand alle</text>
+<path class="pfeil" d="M372,152 l12,0 m-5,-5 l5,5 l-5,5" fill="none" stroke-width="2"/>
+<rect x="388" y="92" width="160" height="120" rx="10" class="kachel"/>
+<rect x="388" y="92" width="6" height="120" rx="3" class="s1"/>
+<text class="t1" x="408" y="144" font-size="32" font-weight="600">1.198</text>
+<text class="t1" x="408" y="172" font-size="13" font-weight="600">verschiedene Texte</text>
+<text class="t2" x="408" y="191" font-size="12">auf dem Bildschirm</text>
+<path class="pfeil" d="M552,152 l12,0 m-5,-5 l5,5 l-5,5" fill="none" stroke-width="2"/>
+<rect x="568" y="92" width="160" height="120" rx="10" class="kachel"/>
+<rect x="568" y="92" width="6" height="120" rx="3" class="s1"/>
+<text class="t1" x="588" y="144" font-size="32" font-weight="600">2.581</text>
+<text class="t1" x="588" y="172" font-size="13" font-weight="600">Namen und Werte</text>
+<text class="t2" x="588" y="191" font-size="12">in Texte eingesetzt</text>
+<path class="pfeil" d="M732,152 l12,0 m-5,-5 l5,5 l-5,5" fill="none" stroke-width="2"/>
+<rect x="748" y="92" width="160" height="120" rx="10" class="kachel"/>
+<rect x="748" y="92" width="6" height="120" rx="3" class="s3"/>
+<text class="t1" x="768" y="144" font-size="32" font-weight="600">0</text>
+<text class="t1" x="768" y="172" font-size="13" font-weight="600">englische Reste</text>
+<text class="t2" x="768" y="191" font-size="12">in allen Läufen</text>
+<rect x="28" y="244" width="280" height="190" rx="10" class="kachel"/>
+<circle cx="52" cy="274" r="6" class="s2"/>
+<text class="t1" x="68" y="279" font-size="15" font-weight="600">Abstürze zurückverfolgt</text>
+<text class="t2" x="52" y="316" font-size="13">22 Abbrüche im Dauerlauf.</text>
+<text class="t2" x="52" y="340" font-size="13">Jeder wird auf Deutsch und im</text>
+<text class="t2" x="52" y="364" font-size="13">englischen Original wiederholt.</text>
+<text class="t2" x="52" y="388" font-size="13">Durch die Übersetzung: 0.</text>
+<rect x="330" y="244" width="280" height="190" rx="10" class="kachel"/>
+<circle cx="354" cy="274" r="6" class="s1"/>
+<text class="t1" x="370" y="279" font-size="15" font-weight="600">43 Prüfungen bei jedem Bau</text>
+<text class="t2" x="354" y="316" font-size="13">Breite jeder Zeile in Pixeln,</text>
+<text class="t2" x="354" y="340" font-size="13">Steuerzeichen, Zeiger, Schrift,</text>
+<text class="t2" x="354" y="364" font-size="13">Titelbild, Spielstand-Laden.</text>
+<text class="t2" x="354" y="388" font-size="13">Ein Fehler stoppt den Bau.</text>
+<rect x="632" y="244" width="280" height="190" rx="10" class="kachel"/>
+<circle cx="656" cy="274" r="6" class="s2"/>
+<text class="t1" x="672" y="279" font-size="15" font-weight="600">Der Mensch sagt Nein</text>
+<text class="t2" x="656" y="316" font-size="13">33 Mal hat Nevio klar widersprochen,</text>
+<text class="t2" x="656" y="340" font-size="13">105 Befunde aus eigenem Spielen.</text>
+<text class="t2" x="656" y="364" font-size="13">Jeder Widerspruch wurde zu</text>
+<text class="t2" x="656" y="388" font-size="13">einer festen Regel für alle KIs.</text>
+<text class="t2" x="28" y="472" font-size="11">Stand 15.12.2026, Endkandidat beider Linien (1.x und 2.x). Zählung aus den Mitschnitten des Bots; Bilder liegen für jeden Text vor.</text>
+</svg>
