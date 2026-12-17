@@ -115,6 +115,21 @@ Offene Fehler, die wir schon kennen:
 <p align="center"><img src="docs/grafiken/3_mensch_ki.svg" alt="Der Mensch gibt die Richtung, die KI macht die Arbeit" width="860"></p>
 <p align="center"><sub>Die Grafiken passen sich dem hellen oder dunklen GitHub-Modus an. Zahlen mit Stand im Bild.</sub></p>
 
+**Zahlen auf einen Blick** (auch maschinenlesbar: [docs/stats.json](docs/stats.json))
+
+| Kennzahl | Wert | Stand |
+|---|---|---|
+| Aktuelle Versionen | v2.1.2 (Unbound 2.1.1.1), v1.1.2 (Unbound 1.0.1), beide final | 17.12.2026 |
+| Skripttexte einzeln im echten Textfenster geprüft | 8.644 (Linie 2.x), 7.798 (Linie 1.x) | 16.12.2026 |
+| Bot im Spiel: Spielstände, Gespräche, verschiedene Texte | 19, 35.606, 1.198 | 15.12.2026 |
+| Englische Reste auf dem Bildschirm | 0 | 15.12.2026 |
+| Abbrüche im Dauerlauf, davon durch die Übersetzung | 22, davon 0 (jeder auf DE und EN wiederholt) | 15.12.2026 |
+| Prüfungen vor jedem Bau | 43 | 15.12.2026 |
+| Textzeilen geprüft, Auffälligkeiten, echte Korrekturen | 19.489, 865, 75 | 15.12.2026 |
+| Behobene Fehler: Community, eigenes Spielen, Prüfkette | 94: 39, 34, 21 | 15.12.2026 |
+| Offizielle Pokédex-Texte | 676 von 994 (Linie 2.x), 661 von 901 (Linie 1.x) | 08.12.2026 |
+| Commits | 1.434 in 25 Wochen | 15.12.2026 |
+
 - **Praxisbericht** mit allen Zahlen für andere ROM-Hacker (ohne ROM-Daten und Spieltext): [docs/PRAXISBERICHT.md](docs/PRAXISBERICHT.md) · **Port-Bau:** [docs/PORT_BAU.md](docs/PORT_BAU.md)
 - **Glyphwerk v1.0.0**, unser offenes Werkzeug für GBA-Übersetzungen (MIT-Lizenz): **[github.com/glyphwerk/glyphwerk](https://github.com/glyphwerk/glyphwerk)**. Austauschformate für Übersetzungsplattformen, offizielle Begriffe, KI-Entwürfe mit eigenem API-Schlüssel oder lokalem Modell, Prüfwerkstatt mit Vier-Augen-Freigabe.
 - **Mitwirkende gesucht:** neue Spielprofile, Sprachen, Prüfungen und Doku. Einstiegsaufgaben tragen das Label „good first issue“.
