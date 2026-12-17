@@ -1,0 +1,73 @@
+{
+  "project": "Pokémon Unbound auf Deutsch (German fan translation of Pokémon Unbound)",
+  "repository": "https://github.com/pokemon-unbound-de/pokemon-unbound-de",
+  "toolkit": "https://github.com/glyphwerk/glyphwerk",
+  "as_of": "2026-12-17",
+  "note": "Machine-readable numbers behind the graphics in docs/grafiken/. Each block names its own date. No game text, no ROM data.",
+  "releases": {
+    "status": "final",
+    "line_2x": {"version": "v2.1.2", "tag": "port-v2.1.2", "unbound_version": "2.1.1.1", "published": "2026-12-17", "output_md5": "d083a8ee9a899f4cc1b4825d3c4a432b"},
+    "line_1x": {"version": "v1.1.2", "tag": "v1.1.2", "unbound_version": "1.0.1", "published": "2026-12-17", "output_md5": "f9c94813a4abf965fb80ab7d0e9ad1df"},
+    "online_play": {"version": "v2.0.0", "tag": "port-v2.0.0", "use": "linkcable.app"},
+    "first_public": "2026-10-08",
+    "published_versions_until_2026_12_15": 26,
+    "distribution": "patch only (.bps), no ROMs"
+  },
+  "development": {
+    "as_of": "2026-12-15",
+    "commits": 1434,
+    "weeks": 25,
+    "commits_per_week": {"2026-06-29": 1, "2026-08-03": 30, "2026-08-10": 176, "2026-08-17": 266, "2026-08-24": 7, "2026-09-28": 51, "2026-10-05": 34, "2026-10-12": 126, "2026-10-19": 28, "2026-10-26": 32, "2026-11-02": 42, "2026-11-09": 106, "2026-11-16": 74, "2026-11-23": 171, "2026-11-30": 197, "2026-12-07": 88, "2026-12-14": 5}
+  },
+  "in_game_verification": {
+    "as_of": "2026-12-15",
+    "method": "An emulator bot loads save states from all story phases and talks to every person; only what actually appeared on screen is counted.",
+    "save_states": 19,
+    "conversations": 35606,
+    "distinct_texts_on_screen": 1198,
+    "names_and_values_inserted": 2581,
+    "english_leftovers": 0,
+    "crashes_in_long_runs": 22,
+    "crashes_caused_by_translation": 0,
+    "crash_rule": "every crash is replayed on the German and on the original English ROM",
+    "checks_per_build": 43
+  },
+  "script_texts_in_real_textbox": {
+    "as_of": "2026-12-16",
+    "line_2x": 8644,
+    "line_1x": 7798,
+    "method": "each script text displayed one by one in the game's own message window with the real font and line breaks"
+  },
+  "text_review": {
+    "as_of": "2026-12-15",
+    "lines_checked": 19489,
+    "flagged_first_pass": 865,
+    "after_placeholder_noise_filter": 742,
+    "confirmed_by_second_model": 104,
+    "corrections_applied_in_game_context": 75
+  },
+  "bugs_fixed": {
+    "as_of": "2026-12-15",
+    "total": 94,
+    "by_source": {"community_reports": 39, "maintainer_playtesting": 34, "automated_check_chain": 21},
+    "by_month": {"2026-10": 78, "2026-11": 6, "2026-12": 9},
+    "note": "excludes the 2026-12-17 fix update, which has its own changelog"
+  },
+  "human_and_ai": {
+    "as_of": "2026-12-15",
+    "approach": "AI-assisted: AI drafted, scanned and scripted; humans decided canon, quality and every release.",
+    "maintainer_messages": 438,
+    "maintainer_words": 46505,
+    "maintainer_message_roles": {"decisions_and_approvals": 130, "findings_from_own_playtesting": 105, "quality_and_tone_requirements": 89, "new_ideas": 36, "explicit_rejections": 33},
+    "fixed_rules_every_ai_reads_at_start": 41
+  },
+  "official_pokedex_entries": {
+    "line_2x": {"official": 676, "total": 994},
+    "line_1x": {"official": 661, "total": 901},
+    "source": "German Pokémon games via PokeAPI"
+  },
+  "known_open_issues": [
+    {"id": 132, "title": "Link battle in the version for Unbound 2.1.1.1 (use v2.0.0 for online play)", "priority": "P2"},
+    {"id": 145, "title": "Some map script tables contain foreign bytes; identical in the English original, player impact unconfirmed", "priority": "P3"}
+  ]
+}
