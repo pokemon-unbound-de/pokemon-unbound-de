@@ -77,6 +77,8 @@ SAVEFIX_AUS = {"enabled": False, "tag": "en-savefix-v1.0", "wege": {}}
 
 
 def savefix_block(local_block):
+    # 17.12.: kein EN-Speicherfix auf der Patch-Seite (Absprache mit dem Unbound-Team), immer aus.
+    return dict(SAVEFIX_AUS)
     if not isinstance(local_block, dict):
         return dict(SAVEFIX_AUS)
     if local_block.get("enabled") is not True:

@@ -33,10 +33,10 @@
     return !!(w && HEX32.test(w.baseMd5 || '') && HEX8.test(w.baseCrc32 || '') && HEX32.test(w.outputMd5 || '')
       && /^patches\/ensavefix_[a-z0-9_]+\.bps$/.test(w.patch || '') && HEX64.test(w.patchSha256 || ''));
   }
+  /* 17.12.: Der Speicherfix für das englische Original kommt nicht auf diese Seite (Absprache mit dem Unbound-Team).
+     Er steckt nur in den deutschen Versionen. Darum immer aus, egal was in release.json steht. */
   function enSavefixBereit(release) {
-    const s = release && release.enSavefix;
-    return !!(s && s.enabled === true && /^en-savefix-v\d+(?:\.\d+){0,2}$/.test(s.tag || '')
-      && s.wege && SAVEFIX_WEGE.every(k => savefixWegOk(s.wege[k])));
+    return false;
   }
   /* Welcher Speicherfix-Weg passt zu dieser MD5? -> 'unbound101' | 'port' | null (nur wenn bereit) */
   function savefixWeg(md5, release) {
