@@ -1,5 +1,42 @@
 # Pokémon Unbound auf Deutsch: Änderungsprotokoll
 
+## v1.1.3 (2026-12-21)
+
+Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.
+
+| Linie | Unbound-Version | Neue deutsche Version | Für wen |
+|---|---|---|---|
+| 2.x | 2.1.1.1 | **v2.1.3** | empfohlen für neue Spielstände |
+| 1.x | 1.0.1 | **v1.1.3** | für bestehende 1.0.1-Spielstände |
+
+Deine Spielstände bleiben gültig. **Sichere sie trotzdem vor dem Update.** Welche Version du spielst, steht unten rechts im Titelbild.
+
+Danke an Maria, DMkiller, Leitplanke und Fabian sowie an alle, die uns Fehler und Screenshots geschickt haben.
+
+### Vorher & Nachher im Spiel
+
+Alle Bilder stammen aus dem laufenden Spiel, links der eigene Bildschirm, rechts der des Gegners.
+
+- **Link-Kampf (beide):** Flieht der Gegner, steht jetzt der richtige deutsche Satz statt eines Textbruchstücks (2.x) bzw. eines englischen Satzes (1.x). Zu sehen im Einzelkampf über das Link-Kabel, wenn der Gegner flieht: vorher „erzahn“ (2.x) bzw. „… fled!“ (1.x), jetzt „… floh!“.
+  ![](docs/releases/v2.1.3/bilder/71_flucht_2x_vorher.png) ![](docs/releases/v2.1.3/bilder/71_flucht_2x_nachher.png)
+  ![](docs/releases/v2.1.3/bilder/72_flucht_1x_vorher.png) ![](docs/releases/v2.1.3/bilder/72_flucht_1x_nachher.png)
+- **Versionsnummer im Titelbild (beide):** Unten rechts steht jetzt `DE v2.1.3` bzw. `DE v1.1.3`.
+  ![](docs/releases/v2.1.3/bilder/73_titel_2x.png) ![](docs/releases/v2.1.3/bilder/73_titel_1x.png)
+
+### English Summary (v2.1.3 / v1.1.3)
+
+Pokémon Unbound is a game by Skeli; this is an unofficial German fan translation. Small hotfix for both German lines: **2.x for Unbound 2.1.1.1 (v2.1.3, recommended)** and **1.x for Unbound 1.0.1 (v1.1.3, for existing 1.0.1 saves)**. Saves stay valid; back them up first.
+
+- **Link battle (both):** When the opponent runs away, the correct German sentence now appears instead of a text fragment (2.x) or an English sentence (1.x).
+- **Title screen (both):** shows `DE v2.1.3` / `DE v1.1.3`.
+
+Thanks to Maria, DMkiller, Leitplanke and Fabian, and to everyone who sent reports and screenshots.
+
+### Prüfsummen (MD5 der fertigen ROMs)
+
+- **Linie 2.x v2.1.3 (Unbound 2.1.1.1):** `3d2129cc706169f8f306788d6ee4d156` (SHA-256 `53cb7b7901d7e7176234540128a3208cf0e4c9072445bde840a43fb80014703d`)
+- **Linie 1.x v1.1.3 (Unbound 1.0.1):** `ffca2439cf94be33f2507b70d3d8c6a6` (SHA-256 `aede56eed4f0ec57da762e164750c736a05dfc0fad98917a743d4eba346eaaf5`)
+
 ## v2.1.2 und v1.1.2 (2026-12-17)
 
 Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.

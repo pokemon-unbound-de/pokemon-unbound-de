@@ -6,8 +6,8 @@
   "note": "Machine-readable numbers behind the graphics in docs/grafiken/. Each block names its own date. No game text, no ROM data.",
   "releases": {
     "status": "final",
-    "line_2x": {"version": "v2.1.2", "tag": "port-v2.1.2", "unbound_version": "2.1.1.1", "published": "2026-12-17", "output_md5": "d083a8ee9a899f4cc1b4825d3c4a432b"},
-    "line_1x": {"version": "v1.1.2", "tag": "v1.1.2", "unbound_version": "1.0.1", "published": "2026-12-17", "output_md5": "f9c94813a4abf965fb80ab7d0e9ad1df"},
+    "line_2x": {"version": "v2.1.3", "tag": "port-v2.1.3", "unbound_version": "2.1.1.1", "published": "2026-12-21", "output_md5": "3d2129cc706169f8f306788d6ee4d156"},
+    "line_1x": {"version": "v1.1.3", "tag": "v1.1.3", "unbound_version": "1.0.1", "published": "2026-12-21", "output_md5": "ffca2439cf94be33f2507b70d3d8c6a6"},
     "online_play": {"version": "v2.0.0", "tag": "port-v2.0.0", "use": "linkcable.app"},
     "first_public": "2026-10-08",
     "published_versions_until_2026_12_15": 26,
