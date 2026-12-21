@@ -1,22 +1,24 @@
 # Pokémon Unbound auf Deutsch: German Patch (Fan-Übersetzung)
 
+<p align="center"><img src="docs/grafiken/banner.svg" alt="Pokémon Unbound, Deutsche Fan-Übersetzung: Linie 2.x v2.1.3 für Unbound 2.1.1.1, Linie 1.x v1.1.3 für Unbound 1.0.1" width="860"></p>
+
 [![Für Unbound 2.1.1.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=port-v*&label=f%C3%BCr%20Unbound%202.1.1.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.3)
 [![Für Unbound 1.0.1](https://img.shields.io/github/v/release/pokemon-unbound-de/pokemon-unbound-de?filter=v1.*&label=f%C3%BCr%20Unbound%201.0.1&color=blue)](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.3)
 
 > **Aktuell:** **v2.1.3 für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **v1.1.3 für Unbound 1.0.1**, ein kleines Update mit Korrekturen aus euren Meldungen (zuletzt: Gegner-Flucht im Link-Kampf). Beide sind finale Versionen. Künftig gibt es nur noch gezielte Fixes, wenn echte Fehler gemeldet werden. Das Werkzeug, mit dem alles entstanden ist, ist jetzt offen: **[Glyphwerk v1.0.0](https://github.com/glyphwerk/glyphwerk)**.
 
-| | Für Unbound 2.1.1.1 (aktuell) | Für Unbound 1.0.1 |
+| | <img src="docs/grafiken/icons/linie-2x.svg" width="16" height="16" alt=""> Für Unbound 2.1.1.1 (aktuell) | <img src="docs/grafiken/icons/linie-1x.svg" width="16" height="16" alt=""> Für Unbound 1.0.1 |
 |---|---|---|
 | Unsere Version | **v2.1.3**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.3)) | **v1.1.3**, final ([Release](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.3)) |
 | Patchen mit | FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1 | FireRed (USA) Rev 0 oder Unbound EN 1.0.1 |
-| Fehler melden | Forum `#stable-bugs` | Forum `#stable-bugs` |
+| <img src="docs/grafiken/icons/fehler.svg" width="16" height="16" alt=""> Fehler melden | Forum `#stable-bugs` | Forum `#stable-bugs` |
 
-·  🧩 **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** (beide Versionen, deine ROM wird nicht hochgeladen)
-·  📖 **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)**
-·  💬 **[Discord](https://discord.gg/fSkhHppgcv)** · 🌍 **[Glyphwerk International](https://discord.gg/f57UWx5xPc)** (weitere Hacks, alle Sprachen) · 🇩🇪 **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)** · 📚 **[Wiki](https://unboundwiki.de)**
-·  🛠️ **[Wie wir übersetzt haben](#wie-wir-übersetzt-haben)** und **[Glyphwerk](https://github.com/glyphwerk/glyphwerk)**
+·  <img src="docs/grafiken/icons/patch.svg" width="16" height="16" alt=""> **[Im Browser patchen](https://patch.pokemonunboundde.studio/)** (beide Versionen, deine ROM wird nicht hochgeladen)
+·  <img src="docs/grafiken/icons/anleitung.svg" width="16" height="16" alt=""> **[Patch-Anleitung](docs/PATCH_ANLEITUNG.md)**
+·  <img src="docs/grafiken/icons/chat.svg" width="16" height="16" alt=""> **[Discord](https://discord.gg/fSkhHppgcv)** · <img src="docs/grafiken/icons/glyphwerk.svg" width="16" height="16" alt=""> **[Glyphwerk International](https://discord.gg/f57UWx5xPc)** (weitere Hacks, alle Sprachen) · <img src="docs/grafiken/icons/forum.svg" width="16" height="16" alt=""> **[Reddit](https://www.reddit.com/r/PokemonUnboundDE/)** · <img src="docs/grafiken/icons/wiki.svg" width="16" height="16" alt=""> **[Wiki](https://unboundwiki.de)**
+·  <img src="docs/grafiken/icons/werkstatt.svg" width="16" height="16" alt=""> **[Wie wir übersetzt haben](#wie-wir-übersetzt-haben)** und **[Glyphwerk](https://github.com/glyphwerk/glyphwerk)**
 
-Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app bleibt v2.0.0 für Unbound 2.1.1.1 auf der Patch-Seite wählbar.
+<img src="docs/grafiken/icons/spielstand.svg" width="16" height="16" alt=""> Sichere vor dem Update deinen Spielstand. Für Online-Kämpfe auf linkcable.app bleibt v2.0.0 für Unbound 2.1.1.1 auf der Patch-Seite wählbar.
 
 **Transparenz:** Wir nutzen KI-Werkzeuge, zum Beispiel für Übersetzungsentwürfe und automatische Prüfungen von Zeilenbreite, Steuerzeichen und Namen. Geprüft und freigegeben wird von Menschen: Kein Release geht ohne menschliche Prüfung raus.
 
@@ -69,7 +71,7 @@ Alle Bilder stammen aus dem echten Spiel (Linie 2.x, Version v2.1.1). Story, Ite
   </tr>
 </table>
 
-Vorher-Nachher-Bilder aller Korrekturen stehen im [Änderungsprotokoll](CHANGELOG.md).
+<img src="docs/grafiken/icons/vorher-nachher.svg" width="16" height="16" alt=""> Vorher-Nachher-Bilder aller Korrekturen stehen im [Änderungsprotokoll](CHANGELOG.md).
 
 ## Neu in den finalen Versionen (2.1 und 1.1)
 

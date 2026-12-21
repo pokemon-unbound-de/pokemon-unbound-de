@@ -1,72 +1,195 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" class="f" role="img" aria-label="Unsere Route: vom englischen Satz zum deutschen Spiel">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 552" width="920" height="552" class="f" role="img" aria-label="Unsere Route: vom englischen Satz zum deutschen Spiel" shape-rendering="crispEdges">
+<title>Unsere Route: vom englischen Satz zum deutschen Spiel</title>
 <style>
-.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}
-.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.weg{stroke:#c9c9c9}.ring{stroke:#ffffff}
-.schleife{stroke:#f47230}.chip{fill:#f6f6f6;stroke:#e2e2e2}.zahl{fill:#ffffff}
-@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}
-.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.weg{stroke:#444444}.ring{stroke:#191919}
-.schleife{stroke:#e76624}.chip{fill:#202020;stroke:#333333}}
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff}.rim{fill:#283048}.acc{fill:#8fb0e0}
+.t1{fill:#283048}.t2{fill:#5a6278}.sh{fill:#cfd6e4}
+.grid{fill:#e3e7ef}.gs{stroke:#e3e7ef}.tick{fill:#5a6278}
+.s1{fill:#2d6fd2}.s2{fill:#e86a2a}.s3{fill:#0f8a6e}
+.hi{fill:#ffffff;fill-opacity:.35}.gap{fill:#ffffff}
+.tile{fill:#f3f5f9}.trim{fill:#c3cde0}.weg{fill:#c3cde0}.zahl{fill:#ffffff}.zs{fill:#283048;fill-opacity:.35}
+@media (prefers-color-scheme: dark){
+.bg{fill:#1d2233}.rim{fill:#0b0e1a}.acc{fill:#3f5f96}
+.t1{fill:#eceff6}.t2{fill:#a3abbf}.sh{fill:#0b0e1a}
+.grid{fill:#333a52}.gs{stroke:#333a52}.tick{fill:#a3abbf}
+.s1{fill:#4a8ef0}.s2{fill:#ec7a3c}.s3{fill:#1fa996}
+.hi{fill:#ffffff;fill-opacity:.22}.gap{fill:#1d2233}
+.tile{fill:#262c40}.trim{fill:#3a4360}.weg{fill:#3a4360}.zahl{fill:#ffffff}.zs{fill:#0b0e1a;fill-opacity:.5}
+}
 </style>
-<rect class="bg" width="920" height="540" rx="12"/>
-<text class="t1" x="28" y="38" font-size="19" font-weight="600">Unsere Route: vom englischen Satz zum deutschen Spiel</text>
-<text class="t2" x="28" y="60" font-size="13">Jeder Text läuft diese Route. Was der Bot oder ein Mensch findet, wird eine feste Regel für jeden weiteren Bau.</text>
-
-<path class="weg" d="M110,140 H770 A95,95 0 0 1 770,330 H110" fill="none" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
-
-<path class="schleife" d="M540,303 Q450,262 352,230" fill="none" stroke-width="2" stroke-dasharray="6 5"/>
-<path class="schleife" d="M362,226 l-10,4 l7,8" fill="none" stroke-width="2"/>
-<text class="t2" x="458" y="294" font-size="12" text-anchor="end">jeder Fund wird eine Regel</text>
-
-<g text-anchor="middle">
-<circle cx="110" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="110" y="147" font-size="18" font-weight="600">1</text>
-<text class="t1" x="110" y="190" font-size="14" font-weight="600">Texte finden</text>
-<text class="t2" x="110" y="208" font-size="12">Zeiger, Skripte und</text>
-<text class="t2" x="110" y="224" font-size="12">Grafiken in der ROM</text>
-
-<circle cx="330" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="330" y="147" font-size="18" font-weight="600">2</text>
-<text class="t1" x="330" y="190" font-size="14" font-weight="600">Übersetzen</text>
-<text class="t2" x="330" y="208" font-size="12">offizielle Pokémon-Begriffe,</text>
-<text class="t2" x="330" y="224" font-size="12">Glossar, Dialogwerkstatt</text>
-
-<circle cx="550" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="550" y="147" font-size="18" font-weight="600">3</text>
-<text class="t1" x="550" y="190" font-size="14" font-weight="600">Prüfen</text>
-<text class="t2" x="550" y="208" font-size="12">43 Prüfungen vor jedem Bau:</text>
-<text class="t2" x="550" y="224" font-size="12">Pixelbreite, Zeiger, Schrift</text>
-
-<circle cx="770" cy="140" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="770" y="147" font-size="18" font-weight="600">4</text>
-<text class="t1" x="770" y="190" font-size="14" font-weight="600">Bauen</text>
-<text class="t2" x="770" y="208" font-size="12">Text bleibt am Platz, wo er</text>
-<text class="t2" x="770" y="224" font-size="12">passt, beide Linien sauber</text>
-
-<circle cx="770" cy="330" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="770" y="337" font-size="18" font-weight="600">5</text>
-<text class="t1" x="770" y="380" font-size="14" font-weight="600">Der Bot spielt</text>
-<text class="t2" x="770" y="398" font-size="12">19 Spielstände, jede Person</text>
-<text class="t2" x="770" y="414" font-size="12">angesprochen, Bild zu allem</text>
-
-<circle cx="550" cy="330" r="26" class="s2 ring" stroke-width="3"/><text class="zahl" x="550" y="337" font-size="18" font-weight="600">6</text>
-<text class="t1" x="550" y="380" font-size="14" font-weight="600">Menschen spielen</text>
-<text class="t2" x="550" y="398" font-size="12">Nevio und die Community</text>
-<text class="t2" x="550" y="414" font-size="12">melden, entscheiden, geben frei</text>
-
-<circle cx="330" cy="330" r="26" class="s1 ring" stroke-width="3"/><text class="zahl" x="330" y="337" font-size="18" font-weight="600">7</text>
-<text class="t1" x="330" y="380" font-size="14" font-weight="600">Patch-Seite</text>
-<text class="t2" x="330" y="398" font-size="12">im Browser patchen,</text>
-<text class="t2" x="330" y="414" font-size="12">deine ROM bleibt bei dir</text>
-
-<circle cx="110" cy="330" r="26" class="s3 ring" stroke-width="3"/><text class="zahl" x="110" y="337" font-size="18" font-weight="600">★</text>
-<text class="t1" x="110" y="380" font-size="14" font-weight="600">Du spielst</text>
-<text class="t2" x="110" y="398" font-size="12">auf Deutsch, in beiden</text>
-<text class="t2" x="110" y="414" font-size="12">Unbound-Versionen</text>
-</g>
-
-<text class="t1" x="28" y="462" font-size="13" font-weight="600">Ideen, die unterwegs entstanden sind</text>
-<g text-anchor="middle" font-size="12">
-<rect class="chip" x="28" y="476" width="119" height="28" rx="14"/><text class="t1" x="87.5" y="494">Dialogwerkstatt</text>
-<rect class="chip" x="157" y="476" width="165" height="28" rx="14"/><text class="t1" x="239.5" y="494">Originalnamen (Legacy)</text>
-<rect class="chip" x="332" y="476" width="126" height="28" rx="14"/><text class="t1" x="395" y="494">Umlaute im Namen</text>
-<rect class="chip" x="468" y="476" width="139" height="28" rx="14"/><text class="t1" x="537.5" y="494">Patchen im Browser</text>
-<rect class="chip" x="617" y="476" width="106" height="28" rx="14"/><text class="t1" x="670" y="494">Spieltest-Bot</text>
-<rect class="chip" x="733" y="476" width="159" height="28" rx="14"/><text class="t1" x="812.5" y="494">Glyphwerk (offen, MIT)</text>
-</g>
-<text class="t2" x="28" y="528" font-size="11">Stand 17.12.2026. Das Werkzeug hinter dieser Route ist offen: github.com/glyphwerk/glyphwerk</text>
+<rect class="rim" x="4" y="0" width="912" height="552"/><rect class="rim" x="0" y="4" width="920" height="544"/><rect class="acc" x="8" y="4" width="904" height="544"/><rect class="acc" x="4" y="8" width="912" height="536"/><rect class="bg" x="12" y="8" width="896" height="536"/><rect class="bg" x="8" y="12" width="904" height="528"/>
+<g aria-hidden="true"><path class="sh" d="M31 24h3v3h-3zM43 24h3v3h-3zM157 24h3v3h-3zM205 24h3v3h-3zM373 24h3v3h-3zM382 24h3v3h-3zM421 24h3v3h-3zM496 24h3v3h-3zM526 24h3v3h-3zM646 24h3v3h-3zM691 24h3v3h-3zM736 24h3v3h-3zM811 24h3v3h-3zM838 24h3v3h-3zM862 24h3v3h-3zM31 27h3v3h-3zM43 27h3v3h-3zM148 27h9v3h-9zM160 27h3v3h-3zM205 27h3v3h-3zM373 27h3v3h-3zM379 27h6v3h-6zM421 27h3v3h-3zM487 27h9v3h-9zM499 27h3v3h-3zM526 27h3v3h-3zM646 27h3v3h-3zM691 27h3v3h-3zM736 27h3v3h-3zM802 27h9v3h-9zM814 27h3v3h-3zM835 27h6v3h-6zM862 27h3v3h-3zM31 30h3v3h-3zM43 30h3v3h-3zM58 30h3v3h-3zM79 30h3v3h-3zM94 30h3v3h-3zM103 30h3v3h-3zM112 30h3v3h-3zM127 30h3v3h-3zM148 30h3v3h-3zM160 30h3v3h-3zM175 30h3v3h-3zM184 30h3v3h-3zM196 30h3v3h-3zM211 30h3v3h-3zM226 30h3v3h-3zM235 30h3v3h-3zM253 30h3v3h-3zM265 30h3v3h-3zM280 30h3v3h-3zM298 30h3v3h-3zM328 30h3v3h-3zM346 30h3v3h-3zM367 30h3v3h-3zM373 30h3v3h-3zM382 30h3v3h-3zM400 30h3v3h-3zM415 30h3v3h-3zM430 30h3v3h-3zM448 30h3v3h-3zM466 30h3v3h-3zM487 30h3v3h-3zM496 30h6v3h-6zM514 30h3v3h-3zM532 30h3v3h-3zM550 30h3v3h-3zM580 30h3v3h-3zM586 30h3v3h-3zM598 30h3v3h-3zM613 30h3v3h-3zM646 30h3v3h-3zM661 30h3v3h-3zM670 30h3v3h-3zM682 30h3v3h-3zM697 30h3v3h-3zM715 30h3v3h-3zM730 30h3v3h-3zM745 30h3v3h-3zM763 30h3v3h-3zM781 30h3v3h-3zM802 30h3v3h-3zM811 30h6v3h-6zM829 30h3v3h-3zM838 30h3v3h-3zM853 30h3v3h-3zM862 30h3v3h-3zM31 33h3v3h-3zM43 33h3v3h-3zM49 33h9v3h-9zM61 33h3v3h-3zM67 33h15v3h-15zM85 33h9v3h-9zM97 33h3v3h-3zM106 33h9v3h-9zM118 33h9v3h-9zM130 33h3v3h-3zM157 33h6v3h-6zM166 33h9v3h-9zM178 33h3v3h-3zM184 33h3v3h-3zM196 33h6v3h-6zM205 33h9v3h-9zM217 33h9v3h-9zM229 33h9v3h-9zM253 33h3v3h-3zM265 33h3v3h-3zM271 33h9v3h-9zM283 33h3v3h-3zM289 33h3v3h-3zM295 33h3v3h-3zM301 33h3v3h-3zM319 33h9v3h-9zM331 33h3v3h-3zM337 33h9v3h-9zM349 33h3v3h-3zM355 33h9v3h-9zM367 33h3v3h-3zM373 33h3v3h-3zM382 33h3v3h-3zM388 33h15v3h-15zM406 33h12v3h-12zM421 33h9v3h-9zM433 33h3v3h-3zM439 33h9v3h-9zM451 33h3v3h-3zM457 33h9v3h-9zM469 33h3v3h-3zM484 33h3v3h-3zM496 33h3v3h-3zM505 33h9v3h-9zM517 33h6v3h-6zM526 33h18v3h-18zM547 33h6v3h-6zM565 33h9v3h-9zM577 33h6v3h-6zM586 33h3v3h-3zM598 33h3v3h-3zM604 33h3v3h-3zM610 33h3v3h-3zM616 33h3v3h-3zM634 33h9v3h-9zM646 33h3v3h-3zM652 33h9v3h-9zM664 33h3v3h-3zM670 33h3v3h-3zM682 33h6v3h-6zM691 33h9v3h-9zM703 33h15v3h-15zM721 33h12v3h-12zM736 33h9v3h-9zM748 33h3v3h-3zM754 33h9v3h-9zM766 33h3v3h-3zM772 33h9v3h-9zM784 33h3v3h-3zM799 33h3v3h-3zM811 33h3v3h-3zM820 33h9v3h-9zM832 33h3v3h-3zM838 33h3v3h-3zM844 33h9v3h-9zM856 33h3v3h-3zM862 33h3v3h-3zM31 36h3v3h-3zM43 36h3v3h-3zM49 36h3v3h-3zM61 36h6v3h-6zM76 36h3v3h-3zM97 36h3v3h-3zM103 36h6v3h-6zM130 36h3v3h-3zM148 36h3v3h-3zM154 36h6v3h-6zM166 36h3v3h-3zM178 36h3v3h-3zM184 36h3v3h-3zM196 36h3v3h-3zM205 36h3v3h-3zM229 36h3v3h-3zM253 36h3v3h-3zM265 36h3v3h-3zM271 36h3v3h-3zM283 36h3v3h-3zM289 36h3v3h-3zM295 36h3v3h-3zM301 36h3v3h-3zM331 36h3v3h-3zM337 36h3v3h-3zM349 36h3v3h-3zM355 36h3v3h-3zM367 36h3v3h-3zM373 36h3v3h-3zM382 36h6v3h-6zM397 36h3v3h-3zM406 36h3v3h-3zM421 36h3v3h-3zM433 36h3v3h-3zM451 36h3v3h-3zM457 36h3v3h-3zM469 36h3v3h-3zM487 36h9v3h-9zM499 36h3v3h-3zM517 36h3v3h-3zM526 36h3v3h-3zM544 36h6v3h-6zM574 36h6v3h-6zM586 36h3v3h-3zM598 36h3v3h-3zM604 36h3v3h-3zM610 36h3v3h-3zM616 36h3v3h-3zM634 36h3v3h-3zM646 36h3v3h-3zM664 36h3v3h-3zM670 36h3v3h-3zM682 36h3v3h-3zM691 36h3v3h-3zM700 36h3v3h-3zM712 36h3v3h-3zM721 36h3v3h-3zM736 36h3v3h-3zM748 36h3v3h-3zM766 36h3v3h-3zM772 36h3v3h-3zM784 36h3v3h-3zM802 36h9v3h-9zM814 36h3v3h-3zM820 36h3v3h-3zM832 36h3v3h-3zM838 36h3v3h-3zM856 36h3v3h-3zM862 36h3v3h-3zM31 39h3v3h-3zM43 39h3v3h-3zM49 39h3v3h-3zM61 39h3v3h-3zM67 39h9v3h-9zM79 39h3v3h-3zM85 39h15v3h-15zM103 39h3v3h-3zM118 39h15v3h-15zM148 39h6v3h-6zM157 39h3v3h-3zM166 39h3v3h-3zM178 39h3v3h-3zM184 39h3v3h-3zM196 39h3v3h-3zM205 39h3v3h-3zM217 39h15v3h-15zM250 39h3v3h-3zM256 39h3v3h-3zM262 39h6v3h-6zM271 39h3v3h-3zM283 39h3v3h-3zM289 39h3v3h-3zM295 39h3v3h-3zM301 39h3v3h-3zM319 39h15v3h-15zM337 39h3v3h-3zM349 39h3v3h-3zM355 39h3v3h-3zM367 39h3v3h-3zM373 39h3v3h-3zM382 39h3v3h-3zM388 39h9v3h-9zM400 39h3v3h-3zM406 39h3v3h-3zM421 39h3v3h-3zM433 39h3v3h-3zM439 39h15v3h-15zM457 39h3v3h-3zM469 39h3v3h-3zM487 39h3v3h-3zM499 39h3v3h-3zM505 39h9v3h-9zM517 39h3v3h-3zM526 39h3v3h-3zM541 39h6v3h-6zM571 39h6v3h-6zM586 39h3v3h-3zM598 39h3v3h-3zM604 39h3v3h-3zM610 39h3v3h-3zM616 39h3v3h-3zM634 39h3v3h-3zM646 39h3v3h-3zM652 39h15v3h-15zM670 39h3v3h-3zM682 39h3v3h-3zM691 39h3v3h-3zM703 39h9v3h-9zM715 39h3v3h-3zM721 39h3v3h-3zM736 39h3v3h-3zM748 39h3v3h-3zM754 39h15v3h-15zM772 39h3v3h-3zM784 39h3v3h-3zM802 39h3v3h-3zM814 39h3v3h-3zM820 39h3v3h-3zM832 39h3v3h-3zM838 39h3v3h-3zM844 39h15v3h-15zM862 39h3v3h-3zM28 42h3v3h-3zM40 42h6v3h-6zM49 42h3v3h-3zM61 42h3v3h-3zM76 42h9v3h-9zM94 42h3v3h-3zM103 42h3v3h-3zM115 42h3v3h-3zM127 42h3v3h-3zM148 42h3v3h-3zM154 42h3v3h-3zM160 42h6v3h-6zM175 42h9v3h-9zM196 42h3v3h-3zM202 42h3v3h-3zM211 42h6v3h-6zM226 42h3v3h-3zM235 42h3v3h-3zM253 42h3v3h-3zM259 42h6v3h-6zM268 42h3v3h-3zM280 42h6v3h-6zM289 42h3v3h-3zM295 42h3v3h-3zM301 42h3v3h-3zM316 42h3v3h-3zM328 42h3v3h-3zM337 42h3v3h-3zM349 42h6v3h-6zM367 42h6v3h-6zM376 42h3v3h-3zM382 42h3v3h-3zM397 42h9v3h-9zM415 42h3v3h-3zM421 42h3v3h-3zM433 42h6v3h-6zM448 42h3v3h-3zM457 42h3v3h-3zM469 42h3v3h-3zM484 42h3v3h-3zM496 42h9v3h-9zM517 42h3v3h-3zM523 42h3v3h-3zM532 42h3v3h-3zM550 42h3v3h-3zM580 42h6v3h-6zM598 42h3v3h-3zM604 42h3v3h-3zM610 42h3v3h-3zM616 42h3v3h-3zM631 42h3v3h-3zM646 42h6v3h-6zM661 42h3v3h-3zM667 42h3v3h-3zM682 42h3v3h-3zM688 42h3v3h-3zM697 42h3v3h-3zM712 42h9v3h-9zM730 42h3v3h-3zM736 42h3v3h-3zM748 42h6v3h-6zM763 42h3v3h-3zM772 42h3v3h-3zM784 42h3v3h-3zM799 42h3v3h-3zM811 42h6v3h-6zM829 42h6v3h-6zM838 42h6v3h-6zM853 42h3v3h-3zM859 42h3v3h-3zM865 42h3v3h-3zM31 45h12v3h-12zM46 45h6v3h-6zM58 45h21v3h-21zM85 45h12v3h-12zM100 45h6v3h-6zM118 45h12v3h-12zM145 45h6v3h-6zM157 45h6v3h-6zM166 45h12v3h-12zM184 45h15v3h-15zM205 45h9v3h-9zM217 45h12v3h-12zM232 45h6v3h-6zM256 45h6v3h-6zM271 45h12v3h-12zM286 45h18v3h-18zM319 45h12v3h-12zM334 45h6v3h-6zM346 45h6v3h-6zM355 45h9v3h-9zM367 45h3v3h-3zM373 45h27v3h-27zM406 45h18v3h-18zM430 45h6v3h-6zM439 45h12v3h-12zM454 45h6v3h-6zM466 45h6v3h-6zM487 45h12v3h-12zM505 45h15v3h-15zM526 45h27v3h-27zM565 45h18v3h-18zM586 45h33v3h-33zM634 45h15v3h-15zM652 45h12v3h-12zM670 45h15v3h-15zM691 45h24v3h-24zM721 45h18v3h-18zM745 45h6v3h-6zM754 45h12v3h-12zM769 45h6v3h-6zM781 45h6v3h-6zM802 45h12v3h-12zM820 45h12v3h-12zM835 45h6v3h-6zM844 45h12v3h-12zM862 45h6v3h-6zM364 48h6v3h-6zM820 48h3v3h-3zM355 51h12v3h-12zM817 51h6v3h-6z"/><path class="t1" d="M28 24h3v3h-3zM40 24h3v3h-3zM145 24h12v3h-12zM202 24h3v3h-3zM370 24h3v3h-3zM379 24h3v3h-3zM418 24h3v3h-3zM487 24h9v3h-9zM523 24h3v3h-3zM643 24h3v3h-3zM688 24h3v3h-3zM733 24h3v3h-3zM802 24h9v3h-9zM835 24h3v3h-3zM859 24h3v3h-3zM28 27h3v3h-3zM40 27h3v3h-3zM145 27h3v3h-3zM157 27h3v3h-3zM202 27h3v3h-3zM370 27h3v3h-3zM418 27h3v3h-3zM484 27h3v3h-3zM496 27h3v3h-3zM523 27h3v3h-3zM643 27h3v3h-3zM688 27h3v3h-3zM733 27h3v3h-3zM799 27h3v3h-3zM811 27h3v3h-3zM859 27h3v3h-3zM28 30h3v3h-3zM40 30h3v3h-3zM46 30h12v3h-12zM67 30h12v3h-12zM85 30h9v3h-9zM100 30h3v3h-3zM106 30h6v3h-6zM118 30h9v3h-9zM145 30h3v3h-3zM157 30h3v3h-3zM166 30h9v3h-9zM181 30h3v3h-3zM193 30h3v3h-3zM199 30h12v3h-12zM217 30h9v3h-9zM232 30h3v3h-3zM250 30h3v3h-3zM262 30h3v3h-3zM271 30h9v3h-9zM286 30h12v3h-12zM319 30h9v3h-9zM334 30h12v3h-12zM355 30h12v3h-12zM370 30h3v3h-3zM379 30h3v3h-3zM388 30h12v3h-12zM406 30h9v3h-9zM418 30h12v3h-12zM439 30h9v3h-9zM454 30h12v3h-12zM484 30h3v3h-3zM505 30h9v3h-9zM520 30h12v3h-12zM535 30h15v3h-15zM565 30h15v3h-15zM583 30h3v3h-3zM595 30h3v3h-3zM601 30h12v3h-12zM634 30h12v3h-12zM652 30h9v3h-9zM667 30h3v3h-3zM679 30h3v3h-3zM685 30h12v3h-12zM703 30h12v3h-12zM721 30h9v3h-9zM733 30h12v3h-12zM754 30h9v3h-9zM769 30h12v3h-12zM799 30h3v3h-3zM817 30h12v3h-12zM835 30h3v3h-3zM844 30h9v3h-9zM859 30h3v3h-3zM28 33h3v3h-3zM40 33h3v3h-3zM46 33h3v3h-3zM58 33h3v3h-3zM64 33h3v3h-3zM82 33h3v3h-3zM94 33h3v3h-3zM100 33h6v3h-6zM115 33h3v3h-3zM127 33h3v3h-3zM145 33h12v3h-12zM163 33h3v3h-3zM175 33h3v3h-3zM181 33h3v3h-3zM193 33h3v3h-3zM202 33h3v3h-3zM214 33h3v3h-3zM226 33h3v3h-3zM250 33h3v3h-3zM262 33h3v3h-3zM268 33h3v3h-3zM280 33h3v3h-3zM286 33h3v3h-3zM292 33h3v3h-3zM298 33h3v3h-3zM316 33h3v3h-3zM328 33h3v3h-3zM334 33h3v3h-3zM346 33h3v3h-3zM352 33h3v3h-3zM364 33h3v3h-3zM370 33h3v3h-3zM379 33h3v3h-3zM385 33h3v3h-3zM403 33h3v3h-3zM418 33h3v3h-3zM430 33h3v3h-3zM436 33h3v3h-3zM448 33h3v3h-3zM454 33h3v3h-3zM466 33h3v3h-3zM487 33h9v3h-9zM514 33h3v3h-3zM523 33h3v3h-3zM544 33h3v3h-3zM574 33h3v3h-3zM583 33h3v3h-3zM595 33h3v3h-3zM601 33h3v3h-3zM607 33h3v3h-3zM613 33h3v3h-3zM631 33h3v3h-3zM643 33h3v3h-3zM649 33h3v3h-3zM661 33h3v3h-3zM667 33h3v3h-3zM679 33h3v3h-3zM688 33h3v3h-3zM700 33h3v3h-3zM718 33h3v3h-3zM733 33h3v3h-3zM745 33h3v3h-3zM751 33h3v3h-3zM763 33h3v3h-3zM769 33h3v3h-3zM781 33h3v3h-3zM802 33h9v3h-9zM817 33h3v3h-3zM829 33h3v3h-3zM835 33h3v3h-3zM841 33h3v3h-3zM853 33h3v3h-3zM859 33h3v3h-3zM28 36h3v3h-3zM40 36h3v3h-3zM46 36h3v3h-3zM58 36h3v3h-3zM67 36h9v3h-9zM82 36h15v3h-15zM100 36h3v3h-3zM115 36h15v3h-15zM145 36h3v3h-3zM151 36h3v3h-3zM163 36h3v3h-3zM175 36h3v3h-3zM181 36h3v3h-3zM193 36h3v3h-3zM202 36h3v3h-3zM214 36h15v3h-15zM250 36h3v3h-3zM262 36h3v3h-3zM268 36h3v3h-3zM280 36h3v3h-3zM286 36h3v3h-3zM292 36h3v3h-3zM298 36h3v3h-3zM316 36h15v3h-15zM334 36h3v3h-3zM346 36h3v3h-3zM352 36h3v3h-3zM364 36h3v3h-3zM370 36h3v3h-3zM379 36h3v3h-3zM388 36h9v3h-9zM403 36h3v3h-3zM418 36h3v3h-3zM430 36h3v3h-3zM436 36h15v3h-15zM454 36h3v3h-3zM466 36h3v3h-3zM496 36h3v3h-3zM505 36h12v3h-12zM523 36h3v3h-3zM541 36h3v3h-3zM571 36h3v3h-3zM583 36h3v3h-3zM595 36h3v3h-3zM601 36h3v3h-3zM607 36h3v3h-3zM613 36h3v3h-3zM631 36h3v3h-3zM643 36h3v3h-3zM649 36h15v3h-15zM667 36h3v3h-3zM679 36h3v3h-3zM688 36h3v3h-3zM703 36h9v3h-9zM718 36h3v3h-3zM733 36h3v3h-3zM745 36h3v3h-3zM751 36h15v3h-15zM769 36h3v3h-3zM781 36h3v3h-3zM811 36h3v3h-3zM817 36h3v3h-3zM829 36h3v3h-3zM835 36h3v3h-3zM841 36h15v3h-15zM859 36h3v3h-3zM28 39h3v3h-3zM40 39h3v3h-3zM46 39h3v3h-3zM58 39h3v3h-3zM76 39h3v3h-3zM82 39h3v3h-3zM100 39h3v3h-3zM115 39h3v3h-3zM145 39h3v3h-3zM154 39h3v3h-3zM163 39h3v3h-3zM175 39h3v3h-3zM181 39h3v3h-3zM193 39h3v3h-3zM202 39h3v3h-3zM214 39h3v3h-3zM253 39h3v3h-3zM259 39h3v3h-3zM268 39h3v3h-3zM280 39h3v3h-3zM286 39h3v3h-3zM292 39h3v3h-3zM298 39h3v3h-3zM316 39h3v3h-3zM334 39h3v3h-3zM346 39h3v3h-3zM352 39h3v3h-3zM364 39h3v3h-3zM370 39h3v3h-3zM379 39h3v3h-3zM397 39h3v3h-3zM403 39h3v3h-3zM418 39h3v3h-3zM430 39h3v3h-3zM436 39h3v3h-3zM454 39h3v3h-3zM466 39h3v3h-3zM484 39h3v3h-3zM496 39h3v3h-3zM502 39h3v3h-3zM514 39h3v3h-3zM523 39h3v3h-3zM538 39h3v3h-3zM568 39h3v3h-3zM583 39h3v3h-3zM595 39h3v3h-3zM601 39h3v3h-3zM607 39h3v3h-3zM613 39h3v3h-3zM631 39h3v3h-3zM643 39h3v3h-3zM649 39h3v3h-3zM667 39h3v3h-3zM679 39h3v3h-3zM688 39h3v3h-3zM712 39h3v3h-3zM718 39h3v3h-3zM733 39h3v3h-3zM745 39h3v3h-3zM751 39h3v3h-3zM769 39h3v3h-3zM781 39h3v3h-3zM799 39h3v3h-3zM811 39h3v3h-3zM817 39h3v3h-3zM829 39h3v3h-3zM835 39h3v3h-3zM841 39h3v3h-3zM859 39h3v3h-3zM31 42h9v3h-9zM46 42h3v3h-3zM58 42h3v3h-3zM64 42h12v3h-12zM85 42h9v3h-9zM100 42h3v3h-3zM118 42h9v3h-9zM145 42h3v3h-3zM157 42h3v3h-3zM166 42h9v3h-9zM184 42h12v3h-12zM205 42h6v3h-6zM217 42h9v3h-9zM232 42h3v3h-3zM256 42h3v3h-3zM271 42h9v3h-9zM286 42h3v3h-3zM292 42h3v3h-3zM298 42h3v3h-3zM319 42h9v3h-9zM334 42h3v3h-3zM346 42h3v3h-3zM355 42h12v3h-12zM373 42h3v3h-3zM379 42h3v3h-3zM385 42h12v3h-12zM406 42h9v3h-9zM418 42h3v3h-3zM430 42h3v3h-3zM439 42h9v3h-9zM454 42h3v3h-3zM466 42h3v3h-3zM487 42h9v3h-9zM505 42h12v3h-12zM526 42h6v3h-6zM535 42h15v3h-15zM565 42h15v3h-15zM586 42h12v3h-12zM601 42h3v3h-3zM607 42h3v3h-3zM613 42h3v3h-3zM634 42h12v3h-12zM652 42h9v3h-9zM670 42h12v3h-12zM691 42h6v3h-6zM700 42h12v3h-12zM721 42h9v3h-9zM733 42h3v3h-3zM745 42h3v3h-3zM754 42h9v3h-9zM769 42h3v3h-3zM781 42h3v3h-3zM802 42h9v3h-9zM817 42h12v3h-12zM835 42h3v3h-3zM844 42h9v3h-9zM862 42h3v3h-3zM364 45h3v3h-3zM817 45h3v3h-3zM355 48h9v3h-9zM817 48h3v3h-3z"/></g><text class="t2" x="28" y="74" font-size="13">Jeder Text läuft diese Route. Was der Bot oder ein Mensch findet, wird eine feste Regel für jeden weiteren Bau.</text>
+<rect class="weg" x="114" y="148" width="8" height="8"/>
+<rect class="weg" x="114" y="338" width="8" height="8"/>
+<rect class="weg" x="132" y="148" width="8" height="8"/>
+<rect class="weg" x="132" y="338" width="8" height="8"/>
+<rect class="weg" x="150" y="148" width="8" height="8"/>
+<rect class="weg" x="150" y="338" width="8" height="8"/>
+<rect class="weg" x="168" y="148" width="8" height="8"/>
+<rect class="weg" x="168" y="338" width="8" height="8"/>
+<rect class="weg" x="186" y="148" width="8" height="8"/>
+<rect class="weg" x="186" y="338" width="8" height="8"/>
+<rect class="weg" x="204" y="148" width="8" height="8"/>
+<rect class="weg" x="204" y="338" width="8" height="8"/>
+<rect class="weg" x="222" y="148" width="8" height="8"/>
+<rect class="weg" x="222" y="338" width="8" height="8"/>
+<rect class="weg" x="240" y="148" width="8" height="8"/>
+<rect class="weg" x="240" y="338" width="8" height="8"/>
+<rect class="weg" x="258" y="148" width="8" height="8"/>
+<rect class="weg" x="258" y="338" width="8" height="8"/>
+<rect class="weg" x="276" y="148" width="8" height="8"/>
+<rect class="weg" x="276" y="338" width="8" height="8"/>
+<rect class="weg" x="294" y="148" width="8" height="8"/>
+<rect class="weg" x="294" y="338" width="8" height="8"/>
+<rect class="weg" x="312" y="148" width="8" height="8"/>
+<rect class="weg" x="312" y="338" width="8" height="8"/>
+<rect class="weg" x="330" y="148" width="8" height="8"/>
+<rect class="weg" x="330" y="338" width="8" height="8"/>
+<rect class="weg" x="348" y="148" width="8" height="8"/>
+<rect class="weg" x="348" y="338" width="8" height="8"/>
+<rect class="weg" x="366" y="148" width="8" height="8"/>
+<rect class="weg" x="366" y="338" width="8" height="8"/>
+<rect class="weg" x="384" y="148" width="8" height="8"/>
+<rect class="weg" x="384" y="338" width="8" height="8"/>
+<rect class="weg" x="402" y="148" width="8" height="8"/>
+<rect class="weg" x="402" y="338" width="8" height="8"/>
+<rect class="weg" x="420" y="148" width="8" height="8"/>
+<rect class="weg" x="420" y="338" width="8" height="8"/>
+<rect class="weg" x="438" y="148" width="8" height="8"/>
+<rect class="weg" x="438" y="338" width="8" height="8"/>
+<rect class="weg" x="456" y="148" width="8" height="8"/>
+<rect class="weg" x="456" y="338" width="8" height="8"/>
+<rect class="weg" x="474" y="148" width="8" height="8"/>
+<rect class="weg" x="474" y="338" width="8" height="8"/>
+<rect class="weg" x="492" y="148" width="8" height="8"/>
+<rect class="weg" x="492" y="338" width="8" height="8"/>
+<rect class="weg" x="510" y="148" width="8" height="8"/>
+<rect class="weg" x="510" y="338" width="8" height="8"/>
+<rect class="weg" x="528" y="148" width="8" height="8"/>
+<rect class="weg" x="528" y="338" width="8" height="8"/>
+<rect class="weg" x="546" y="148" width="8" height="8"/>
+<rect class="weg" x="546" y="338" width="8" height="8"/>
+<rect class="weg" x="564" y="148" width="8" height="8"/>
+<rect class="weg" x="564" y="338" width="8" height="8"/>
+<rect class="weg" x="582" y="148" width="8" height="8"/>
+<rect class="weg" x="582" y="338" width="8" height="8"/>
+<rect class="weg" x="600" y="148" width="8" height="8"/>
+<rect class="weg" x="600" y="338" width="8" height="8"/>
+<rect class="weg" x="618" y="148" width="8" height="8"/>
+<rect class="weg" x="618" y="338" width="8" height="8"/>
+<rect class="weg" x="636" y="148" width="8" height="8"/>
+<rect class="weg" x="636" y="338" width="8" height="8"/>
+<rect class="weg" x="654" y="148" width="8" height="8"/>
+<rect class="weg" x="654" y="338" width="8" height="8"/>
+<rect class="weg" x="672" y="148" width="8" height="8"/>
+<rect class="weg" x="672" y="338" width="8" height="8"/>
+<rect class="weg" x="690" y="148" width="8" height="8"/>
+<rect class="weg" x="690" y="338" width="8" height="8"/>
+<rect class="weg" x="708" y="148" width="8" height="8"/>
+<rect class="weg" x="708" y="338" width="8" height="8"/>
+<rect class="weg" x="726" y="148" width="8" height="8"/>
+<rect class="weg" x="726" y="338" width="8" height="8"/>
+<rect class="weg" x="744" y="148" width="8" height="8"/>
+<rect class="weg" x="744" y="338" width="8" height="8"/>
+<rect class="weg" x="762" y="148" width="8" height="8"/>
+<rect class="weg" x="762" y="338" width="8" height="8"/>
+<rect class="weg" x="785" y="150" width="8" height="8"/>
+<rect class="weg" x="802" y="155" width="8" height="8"/>
+<rect class="weg" x="819" y="164" width="8" height="8"/>
+<rect class="weg" x="833" y="176" width="8" height="8"/>
+<rect class="weg" x="845" y="190" width="8" height="8"/>
+<rect class="weg" x="854" y="207" width="8" height="8"/>
+<rect class="weg" x="859" y="224" width="8" height="8"/>
+<rect class="weg" x="861" y="243" width="8" height="8"/>
+<rect class="weg" x="859" y="262" width="8" height="8"/>
+<rect class="weg" x="854" y="279" width="8" height="8"/>
+<rect class="weg" x="845" y="296" width="8" height="8"/>
+<rect class="weg" x="833" y="310" width="8" height="8"/>
+<rect class="weg" x="819" y="322" width="8" height="8"/>
+<rect class="weg" x="802" y="331" width="8" height="8"/>
+<rect class="weg" x="785" y="336" width="8" height="8"/>
+<rect class="s2" x="533" y="309" width="6" height="6"/>
+<rect class="s2" x="519" y="303" width="6" height="6"/>
+<rect class="s2" x="503" y="295" width="6" height="6"/>
+<rect class="s2" x="489" y="289" width="6" height="6"/>
+<rect class="s2" x="475" y="283" width="6" height="6"/>
+<rect class="s2" x="461" y="277" width="6" height="6"/>
+<rect class="s2" x="447" y="273" width="6" height="6"/>
+<rect class="s2" x="433" y="267" width="6" height="6"/>
+<rect class="s2" x="421" y="263" width="6" height="6"/>
+<rect class="s2" x="407" y="259" width="6" height="6"/>
+<rect class="s2" x="400" y="256" width="16" height="4"/>
+<rect class="s2" x="400" y="256" width="4" height="16"/>
+<rect class="s2" x="404" y="260" width="4" height="4"/>
+<text class="t2" x="462" y="312" font-size="12" text-anchor="end">jeder Fund wird eine Regel</text>
+<rect class="rim" x="98" y="122" width="24" height="4"/><rect class="rim" x="94" y="126" width="32" height="4"/><rect class="rim" x="86" y="130" width="48" height="4"/><rect class="rim" x="86" y="134" width="48" height="4"/><rect class="rim" x="82" y="138" width="56" height="4"/><rect class="rim" x="82" y="142" width="56" height="4"/><rect class="rim" x="82" y="146" width="56" height="4"/><rect class="rim" x="78" y="150" width="64" height="4"/><rect class="rim" x="82" y="154" width="56" height="4"/><rect class="rim" x="82" y="158" width="56" height="4"/><rect class="rim" x="82" y="162" width="56" height="4"/><rect class="rim" x="86" y="166" width="48" height="4"/><rect class="rim" x="86" y="170" width="48" height="4"/><rect class="rim" x="94" y="174" width="32" height="4"/><rect class="rim" x="98" y="178" width="24" height="4"/>
+<rect class="s1" x="102" y="126" width="16" height="4"/><rect class="s1" x="94" y="130" width="32" height="4"/><rect class="s1" x="90" y="134" width="40" height="4"/><rect class="s1" x="86" y="138" width="48" height="4"/><rect class="s1" x="86" y="142" width="48" height="4"/><rect class="s1" x="86" y="146" width="48" height="4"/><rect class="s1" x="86" y="150" width="48" height="4"/><rect class="s1" x="86" y="154" width="48" height="4"/><rect class="s1" x="86" y="158" width="48" height="4"/><rect class="s1" x="86" y="162" width="48" height="4"/><rect class="s1" x="90" y="166" width="40" height="4"/><rect class="s1" x="94" y="170" width="32" height="4"/><rect class="s1" x="102" y="174" width="16" height="4"/>
+<rect class="hi" x="98" y="130" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M111.5 143h3v3h-3zM111.5 146h3v3h-3zM105.5 149h3v3h-3zM111.5 149h3v3h-3zM111.5 152h3v3h-3zM111.5 155h3v3h-3zM111.5 158h3v3h-3zM114.5 161h3v3h-3zM105.5 164h12v3h-12z"/><path class="zahl" d="M108.5 143h3v3h-3zM105.5 146h6v3h-6zM108.5 149h3v3h-3zM108.5 152h3v3h-3zM108.5 155h3v3h-3zM108.5 158h3v3h-3zM105.5 161h9v3h-9z"/></g>
+<text class="t1" x="110" y="202" font-size="14" text-anchor="middle" font-weight="600">Texte finden</text>
+<text class="t2" x="110" y="220" font-size="12" text-anchor="middle">Zeiger, Skripte und</text>
+<text class="t2" x="110" y="236" font-size="12" text-anchor="middle">Grafiken in der ROM</text>
+<rect class="rim" x="318" y="122" width="24" height="4"/><rect class="rim" x="314" y="126" width="32" height="4"/><rect class="rim" x="306" y="130" width="48" height="4"/><rect class="rim" x="306" y="134" width="48" height="4"/><rect class="rim" x="302" y="138" width="56" height="4"/><rect class="rim" x="302" y="142" width="56" height="4"/><rect class="rim" x="302" y="146" width="56" height="4"/><rect class="rim" x="298" y="150" width="64" height="4"/><rect class="rim" x="302" y="154" width="56" height="4"/><rect class="rim" x="302" y="158" width="56" height="4"/><rect class="rim" x="302" y="162" width="56" height="4"/><rect class="rim" x="306" y="166" width="48" height="4"/><rect class="rim" x="306" y="170" width="48" height="4"/><rect class="rim" x="314" y="174" width="32" height="4"/><rect class="rim" x="318" y="178" width="24" height="4"/>
+<rect class="s1" x="322" y="126" width="16" height="4"/><rect class="s1" x="314" y="130" width="32" height="4"/><rect class="s1" x="310" y="134" width="40" height="4"/><rect class="s1" x="306" y="138" width="48" height="4"/><rect class="s1" x="306" y="142" width="48" height="4"/><rect class="s1" x="306" y="146" width="48" height="4"/><rect class="s1" x="306" y="150" width="48" height="4"/><rect class="s1" x="306" y="154" width="48" height="4"/><rect class="s1" x="306" y="158" width="48" height="4"/><rect class="s1" x="306" y="162" width="48" height="4"/><rect class="s1" x="310" y="166" width="40" height="4"/><rect class="s1" x="314" y="170" width="32" height="4"/><rect class="s1" x="322" y="174" width="16" height="4"/>
+<rect class="hi" x="318" y="130" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M334.5 143h3v3h-3zM325.5 146h9v3h-9zM337.5 146h3v3h-3zM322.5 149h6v3h-6zM337.5 149h3v3h-3zM334.5 152h6v3h-6zM331.5 155h6v3h-6zM328.5 158h6v3h-6zM337.5 161h3v3h-3zM322.5 164h18v3h-18z"/><path class="zahl" d="M325.5 143h9v3h-9zM322.5 146h3v3h-3zM334.5 146h3v3h-3zM334.5 149h3v3h-3zM331.5 152h3v3h-3zM328.5 155h3v3h-3zM325.5 158h3v3h-3zM322.5 161h15v3h-15z"/></g>
+<text class="t1" x="330" y="202" font-size="14" text-anchor="middle" font-weight="600">Übersetzen</text>
+<text class="t2" x="330" y="220" font-size="12" text-anchor="middle">offizielle Pokémon-Begriffe,</text>
+<text class="t2" x="330" y="236" font-size="12" text-anchor="middle">Glossar, Dialogwerkstatt</text>
+<rect class="rim" x="538" y="122" width="24" height="4"/><rect class="rim" x="534" y="126" width="32" height="4"/><rect class="rim" x="526" y="130" width="48" height="4"/><rect class="rim" x="526" y="134" width="48" height="4"/><rect class="rim" x="522" y="138" width="56" height="4"/><rect class="rim" x="522" y="142" width="56" height="4"/><rect class="rim" x="522" y="146" width="56" height="4"/><rect class="rim" x="518" y="150" width="64" height="4"/><rect class="rim" x="522" y="154" width="56" height="4"/><rect class="rim" x="522" y="158" width="56" height="4"/><rect class="rim" x="522" y="162" width="56" height="4"/><rect class="rim" x="526" y="166" width="48" height="4"/><rect class="rim" x="526" y="170" width="48" height="4"/><rect class="rim" x="534" y="174" width="32" height="4"/><rect class="rim" x="538" y="178" width="24" height="4"/>
+<rect class="s1" x="542" y="126" width="16" height="4"/><rect class="s1" x="534" y="130" width="32" height="4"/><rect class="s1" x="530" y="134" width="40" height="4"/><rect class="s1" x="526" y="138" width="48" height="4"/><rect class="s1" x="526" y="142" width="48" height="4"/><rect class="s1" x="526" y="146" width="48" height="4"/><rect class="s1" x="526" y="150" width="48" height="4"/><rect class="s1" x="526" y="154" width="48" height="4"/><rect class="s1" x="526" y="158" width="48" height="4"/><rect class="s1" x="526" y="162" width="48" height="4"/><rect class="s1" x="530" y="166" width="40" height="4"/><rect class="s1" x="534" y="170" width="32" height="4"/><rect class="s1" x="542" y="174" width="16" height="4"/>
+<rect class="hi" x="538" y="130" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M557.5 143h3v3h-3zM542.5 146h9v3h-9zM554.5 146h6v3h-6zM551.5 149h6v3h-6zM548.5 152h3v3h-3zM554.5 152h3v3h-3zM551.5 155h3v3h-3zM557.5 155h3v3h-3zM545.5 158h3v3h-3zM557.5 158h3v3h-3zM542.5 161h3v3h-3zM554.5 161h6v3h-6zM545.5 164h12v3h-12z"/><path class="zahl" d="M542.5 143h15v3h-15zM551.5 146h3v3h-3zM548.5 149h3v3h-3zM551.5 152h3v3h-3zM554.5 155h3v3h-3zM542.5 158h3v3h-3zM554.5 158h3v3h-3zM545.5 161h9v3h-9z"/></g>
+<text class="t1" x="550" y="202" font-size="14" text-anchor="middle" font-weight="600">Prüfen</text>
+<text class="t2" x="550" y="220" font-size="12" text-anchor="middle">43 Prüfungen vor jedem Bau:</text>
+<text class="t2" x="550" y="236" font-size="12" text-anchor="middle">Pixelbreite, Zeiger, Schrift</text>
+<rect class="rim" x="758" y="122" width="24" height="4"/><rect class="rim" x="754" y="126" width="32" height="4"/><rect class="rim" x="746" y="130" width="48" height="4"/><rect class="rim" x="746" y="134" width="48" height="4"/><rect class="rim" x="742" y="138" width="56" height="4"/><rect class="rim" x="742" y="142" width="56" height="4"/><rect class="rim" x="742" y="146" width="56" height="4"/><rect class="rim" x="738" y="150" width="64" height="4"/><rect class="rim" x="742" y="154" width="56" height="4"/><rect class="rim" x="742" y="158" width="56" height="4"/><rect class="rim" x="742" y="162" width="56" height="4"/><rect class="rim" x="746" y="166" width="48" height="4"/><rect class="rim" x="746" y="170" width="48" height="4"/><rect class="rim" x="754" y="174" width="32" height="4"/><rect class="rim" x="758" y="178" width="24" height="4"/>
+<rect class="s1" x="762" y="126" width="16" height="4"/><rect class="s1" x="754" y="130" width="32" height="4"/><rect class="s1" x="750" y="134" width="40" height="4"/><rect class="s1" x="746" y="138" width="48" height="4"/><rect class="s1" x="746" y="142" width="48" height="4"/><rect class="s1" x="746" y="146" width="48" height="4"/><rect class="s1" x="746" y="150" width="48" height="4"/><rect class="s1" x="746" y="154" width="48" height="4"/><rect class="s1" x="746" y="158" width="48" height="4"/><rect class="s1" x="746" y="162" width="48" height="4"/><rect class="s1" x="750" y="166" width="40" height="4"/><rect class="s1" x="754" y="170" width="32" height="4"/><rect class="s1" x="762" y="174" width="16" height="4"/>
+<rect class="hi" x="758" y="130" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M774.5 143h3v3h-3zM774.5 146h3v3h-3zM768.5 149h3v3h-3zM774.5 149h3v3h-3zM765.5 152h6v3h-6zM774.5 152h3v3h-3zM777.5 155h3v3h-3zM762.5 158h9v3h-9zM774.5 158h6v3h-6zM774.5 161h3v3h-3zM771.5 164h6v3h-6z"/><path class="zahl" d="M771.5 143h3v3h-3zM768.5 146h6v3h-6zM765.5 149h3v3h-3zM771.5 149h3v3h-3zM762.5 152h3v3h-3zM771.5 152h3v3h-3zM762.5 155h15v3h-15zM771.5 158h3v3h-3zM771.5 161h3v3h-3z"/></g>
+<text class="t1" x="770" y="202" font-size="14" text-anchor="middle" font-weight="600">Bauen</text>
+<text class="t2" x="770" y="220" font-size="12" text-anchor="middle">Text bleibt am Platz, wo er</text>
+<text class="t2" x="770" y="236" font-size="12" text-anchor="middle">passt, beide Linien sauber</text>
+<rect class="rim" x="758" y="312" width="24" height="4"/><rect class="rim" x="754" y="316" width="32" height="4"/><rect class="rim" x="746" y="320" width="48" height="4"/><rect class="rim" x="746" y="324" width="48" height="4"/><rect class="rim" x="742" y="328" width="56" height="4"/><rect class="rim" x="742" y="332" width="56" height="4"/><rect class="rim" x="742" y="336" width="56" height="4"/><rect class="rim" x="738" y="340" width="64" height="4"/><rect class="rim" x="742" y="344" width="56" height="4"/><rect class="rim" x="742" y="348" width="56" height="4"/><rect class="rim" x="742" y="352" width="56" height="4"/><rect class="rim" x="746" y="356" width="48" height="4"/><rect class="rim" x="746" y="360" width="48" height="4"/><rect class="rim" x="754" y="364" width="32" height="4"/><rect class="rim" x="758" y="368" width="24" height="4"/>
+<rect class="s1" x="762" y="316" width="16" height="4"/><rect class="s1" x="754" y="320" width="32" height="4"/><rect class="s1" x="750" y="324" width="40" height="4"/><rect class="s1" x="746" y="328" width="48" height="4"/><rect class="s1" x="746" y="332" width="48" height="4"/><rect class="s1" x="746" y="336" width="48" height="4"/><rect class="s1" x="746" y="340" width="48" height="4"/><rect class="s1" x="746" y="344" width="48" height="4"/><rect class="s1" x="746" y="348" width="48" height="4"/><rect class="s1" x="746" y="352" width="48" height="4"/><rect class="s1" x="750" y="356" width="40" height="4"/><rect class="s1" x="754" y="360" width="32" height="4"/><rect class="s1" x="762" y="364" width="16" height="4"/>
+<rect class="hi" x="758" y="320" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M777.5 333h3v3h-3zM765.5 336h15v3h-15zM774.5 339h3v3h-3zM762.5 342h12v3h-12zM777.5 342h3v3h-3zM777.5 345h3v3h-3zM765.5 348h3v3h-3zM777.5 348h3v3h-3zM762.5 351h3v3h-3zM774.5 351h6v3h-6zM765.5 354h12v3h-12z"/><path class="zahl" d="M762.5 333h15v3h-15zM762.5 336h3v3h-3zM762.5 339h12v3h-12zM774.5 342h3v3h-3zM774.5 345h3v3h-3zM762.5 348h3v3h-3zM774.5 348h3v3h-3zM765.5 351h9v3h-9z"/></g>
+<text class="t1" x="770" y="392" font-size="14" text-anchor="middle" font-weight="600">Der Bot spielt</text>
+<text class="t2" x="770" y="410" font-size="12" text-anchor="middle">19 Spielstände, jede Person</text>
+<text class="t2" x="770" y="426" font-size="12" text-anchor="middle">angesprochen, Bild zu allem</text>
+<rect class="rim" x="538" y="312" width="24" height="4"/><rect class="rim" x="534" y="316" width="32" height="4"/><rect class="rim" x="526" y="320" width="48" height="4"/><rect class="rim" x="526" y="324" width="48" height="4"/><rect class="rim" x="522" y="328" width="56" height="4"/><rect class="rim" x="522" y="332" width="56" height="4"/><rect class="rim" x="522" y="336" width="56" height="4"/><rect class="rim" x="518" y="340" width="64" height="4"/><rect class="rim" x="522" y="344" width="56" height="4"/><rect class="rim" x="522" y="348" width="56" height="4"/><rect class="rim" x="522" y="352" width="56" height="4"/><rect class="rim" x="526" y="356" width="48" height="4"/><rect class="rim" x="526" y="360" width="48" height="4"/><rect class="rim" x="534" y="364" width="32" height="4"/><rect class="rim" x="538" y="368" width="24" height="4"/>
+<rect class="s2" x="542" y="316" width="16" height="4"/><rect class="s2" x="534" y="320" width="32" height="4"/><rect class="s2" x="530" y="324" width="40" height="4"/><rect class="s2" x="526" y="328" width="48" height="4"/><rect class="s2" x="526" y="332" width="48" height="4"/><rect class="s2" x="526" y="336" width="48" height="4"/><rect class="s2" x="526" y="340" width="48" height="4"/><rect class="s2" x="526" y="344" width="48" height="4"/><rect class="s2" x="526" y="348" width="48" height="4"/><rect class="s2" x="526" y="352" width="48" height="4"/><rect class="s2" x="530" y="356" width="40" height="4"/><rect class="s2" x="534" y="360" width="32" height="4"/><rect class="s2" x="542" y="364" width="16" height="4"/>
+<rect class="hi" x="538" y="320" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M554.5 333h3v3h-3zM548.5 336h9v3h-9zM545.5 339h6v3h-6zM554.5 342h3v3h-3zM545.5 345h9v3h-9zM557.5 345h3v3h-3zM545.5 348h3v3h-3zM557.5 348h3v3h-3zM542.5 351h3v3h-3zM554.5 351h6v3h-6zM545.5 354h12v3h-12z"/><path class="zahl" d="M548.5 333h6v3h-6zM545.5 336h3v3h-3zM542.5 339h3v3h-3zM542.5 342h12v3h-12zM542.5 345h3v3h-3zM554.5 345h3v3h-3zM542.5 348h3v3h-3zM554.5 348h3v3h-3zM545.5 351h9v3h-9z"/></g>
+<text class="t1" x="550" y="392" font-size="14" text-anchor="middle" font-weight="600">Menschen spielen</text>
+<text class="t2" x="550" y="410" font-size="12" text-anchor="middle">Nevio und die Community</text>
+<text class="t2" x="550" y="426" font-size="12" text-anchor="middle">melden, entscheiden, geben frei</text>
+<rect class="rim" x="318" y="312" width="24" height="4"/><rect class="rim" x="314" y="316" width="32" height="4"/><rect class="rim" x="306" y="320" width="48" height="4"/><rect class="rim" x="306" y="324" width="48" height="4"/><rect class="rim" x="302" y="328" width="56" height="4"/><rect class="rim" x="302" y="332" width="56" height="4"/><rect class="rim" x="302" y="336" width="56" height="4"/><rect class="rim" x="298" y="340" width="64" height="4"/><rect class="rim" x="302" y="344" width="56" height="4"/><rect class="rim" x="302" y="348" width="56" height="4"/><rect class="rim" x="302" y="352" width="56" height="4"/><rect class="rim" x="306" y="356" width="48" height="4"/><rect class="rim" x="306" y="360" width="48" height="4"/><rect class="rim" x="314" y="364" width="32" height="4"/><rect class="rim" x="318" y="368" width="24" height="4"/>
+<rect class="s1" x="322" y="316" width="16" height="4"/><rect class="s1" x="314" y="320" width="32" height="4"/><rect class="s1" x="310" y="324" width="40" height="4"/><rect class="s1" x="306" y="328" width="48" height="4"/><rect class="s1" x="306" y="332" width="48" height="4"/><rect class="s1" x="306" y="336" width="48" height="4"/><rect class="s1" x="306" y="340" width="48" height="4"/><rect class="s1" x="306" y="344" width="48" height="4"/><rect class="s1" x="306" y="348" width="48" height="4"/><rect class="s1" x="306" y="352" width="48" height="4"/><rect class="s1" x="310" y="356" width="40" height="4"/><rect class="s1" x="314" y="360" width="32" height="4"/><rect class="s1" x="322" y="364" width="16" height="4"/>
+<rect class="hi" x="318" y="320" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M337.5 333h3v3h-3zM322.5 336h12v3h-12zM337.5 336h3v3h-3zM334.5 339h6v3h-6zM331.5 342h6v3h-6zM328.5 345h6v3h-6zM328.5 348h3v3h-3zM328.5 351h3v3h-3zM325.5 354h6v3h-6z"/><path class="zahl" d="M322.5 333h15v3h-15zM334.5 336h3v3h-3zM331.5 339h3v3h-3zM328.5 342h3v3h-3zM325.5 345h3v3h-3zM325.5 348h3v3h-3zM325.5 351h3v3h-3z"/></g>
+<text class="t1" x="330" y="392" font-size="14" text-anchor="middle" font-weight="600">Patch-Seite</text>
+<text class="t2" x="330" y="410" font-size="12" text-anchor="middle">im Browser patchen,</text>
+<text class="t2" x="330" y="426" font-size="12" text-anchor="middle">deine ROM bleibt bei dir</text>
+<rect class="rim" x="98" y="312" width="24" height="4"/><rect class="rim" x="94" y="316" width="32" height="4"/><rect class="rim" x="86" y="320" width="48" height="4"/><rect class="rim" x="86" y="324" width="48" height="4"/><rect class="rim" x="82" y="328" width="56" height="4"/><rect class="rim" x="82" y="332" width="56" height="4"/><rect class="rim" x="82" y="336" width="56" height="4"/><rect class="rim" x="78" y="340" width="64" height="4"/><rect class="rim" x="82" y="344" width="56" height="4"/><rect class="rim" x="82" y="348" width="56" height="4"/><rect class="rim" x="82" y="352" width="56" height="4"/><rect class="rim" x="86" y="356" width="48" height="4"/><rect class="rim" x="86" y="360" width="48" height="4"/><rect class="rim" x="94" y="364" width="32" height="4"/><rect class="rim" x="98" y="368" width="24" height="4"/>
+<rect class="s3" x="102" y="316" width="16" height="4"/><rect class="s3" x="94" y="320" width="32" height="4"/><rect class="s3" x="90" y="324" width="40" height="4"/><rect class="s3" x="86" y="328" width="48" height="4"/><rect class="s3" x="86" y="332" width="48" height="4"/><rect class="s3" x="86" y="336" width="48" height="4"/><rect class="s3" x="86" y="340" width="48" height="4"/><rect class="s3" x="86" y="344" width="48" height="4"/><rect class="s3" x="86" y="348" width="48" height="4"/><rect class="s3" x="86" y="352" width="48" height="4"/><rect class="s3" x="90" y="356" width="40" height="4"/><rect class="s3" x="94" y="360" width="32" height="4"/><rect class="s3" x="102" y="364" width="16" height="4"/>
+<rect class="hi" x="98" y="320" width="12" height="4"/>
+<g aria-hidden="true"><path class="zs" d="M111.5 333h3v3h-3zM114.5 336h3v3h-3zM120.5 339h3v3h-3zM99.5 342h3v3h-3zM117.5 342h6v3h-6zM102.5 345h3v3h-3zM114.5 345h6v3h-6zM108.5 348h3v3h-3zM117.5 348h3v3h-3zM105.5 351h9v3h-9zM120.5 351h3v3h-3zM99.5 354h9v3h-9zM114.5 354h9v3h-9z"/><path class="zahl" d="M108.5 333h3v3h-3zM105.5 336h9v3h-9zM99.5 339h21v3h-21zM102.5 342h15v3h-15zM105.5 345h9v3h-9zM102.5 348h6v3h-6zM111.5 348h6v3h-6zM99.5 351h6v3h-6zM114.5 351h6v3h-6z"/></g>
+<text class="t1" x="110" y="392" font-size="14" text-anchor="middle" font-weight="600">Du spielst</text>
+<text class="t2" x="110" y="410" font-size="12" text-anchor="middle">auf Deutsch, in beiden</text>
+<text class="t2" x="110" y="426" font-size="12" text-anchor="middle">Unbound-Versionen</text>
+<text class="t1" x="28" y="474" font-size="13" font-weight="600">Ideen, die unterwegs entstanden sind</text>
+<rect class="trim" x="30" y="488" width="115" height="28"/><rect class="trim" x="28" y="490" width="119" height="24"/><rect class="tile" x="32" y="490" width="111" height="24"/><rect class="tile" x="30" y="492" width="115" height="20"/>
+<text class="t1" x="87.5" y="506" font-size="12" text-anchor="middle">Dialogwerkstatt</text>
+<rect class="trim" x="159" y="488" width="161" height="28"/><rect class="trim" x="157" y="490" width="165" height="24"/><rect class="tile" x="161" y="490" width="157" height="24"/><rect class="tile" x="159" y="492" width="161" height="20"/>
+<text class="t1" x="239.5" y="506" font-size="12" text-anchor="middle">Originalnamen (Legacy)</text>
+<rect class="trim" x="334" y="488" width="122" height="28"/><rect class="trim" x="332" y="490" width="126" height="24"/><rect class="tile" x="336" y="490" width="118" height="24"/><rect class="tile" x="334" y="492" width="122" height="20"/>
+<text class="t1" x="395" y="506" font-size="12" text-anchor="middle">Umlaute im Namen</text>
+<rect class="trim" x="470" y="488" width="135" height="28"/><rect class="trim" x="468" y="490" width="139" height="24"/><rect class="tile" x="472" y="490" width="131" height="24"/><rect class="tile" x="470" y="492" width="135" height="20"/>
+<text class="t1" x="537.5" y="506" font-size="12" text-anchor="middle">Patchen im Browser</text>
+<rect class="trim" x="619" y="488" width="102" height="28"/><rect class="trim" x="617" y="490" width="106" height="24"/><rect class="tile" x="621" y="490" width="98" height="24"/><rect class="tile" x="619" y="492" width="102" height="20"/>
+<text class="t1" x="670" y="506" font-size="12" text-anchor="middle">Spieltest-Bot</text>
+<rect class="trim" x="735" y="488" width="155" height="28"/><rect class="trim" x="733" y="490" width="159" height="24"/><rect class="tile" x="737" y="490" width="151" height="24"/><rect class="tile" x="735" y="492" width="155" height="20"/>
+<text class="t1" x="812.5" y="506" font-size="12" text-anchor="middle">Glyphwerk (offen, MIT)</text>
+<text class="t2" x="28" y="538" font-size="11">Stand 17.12.2026. Das Werkzeug hinter dieser Route ist offen: github.com/glyphwerk/glyphwerk</text>
 </svg>

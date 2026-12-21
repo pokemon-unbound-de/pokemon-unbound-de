@@ -1,49 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" class="f" role="img" aria-label="Der Mensch gibt die Richtung, die KI macht die Arbeit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 482" width="920" height="482" class="f" role="img" aria-label="Der Mensch gibt die Richtung, die KI macht die Arbeit" shape-rendering="crispEdges">
+<title>Der Mensch gibt die Richtung, die KI macht die Arbeit</title>
 <style>
-.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
-.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
-.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
-@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
-.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
-.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff}.rim{fill:#283048}.acc{fill:#8fb0e0}
+.t1{fill:#283048}.t2{fill:#5a6278}.sh{fill:#cfd6e4}
+.grid{fill:#e3e7ef}.gs{stroke:#e3e7ef}.tick{fill:#5a6278}
+.s1{fill:#2d6fd2}.s2{fill:#e86a2a}.s3{fill:#0f8a6e}
+.hi{fill:#ffffff;fill-opacity:.35}.gap{fill:#ffffff}
+.tile{fill:#f3f5f9}.trim{fill:#c3cde0}.weg{fill:#c3cde0}.zahl{fill:#ffffff}.zs{fill:#283048;fill-opacity:.35}
+@media (prefers-color-scheme: dark){
+.bg{fill:#1d2233}.rim{fill:#0b0e1a}.acc{fill:#3f5f96}
+.t1{fill:#eceff6}.t2{fill:#a3abbf}.sh{fill:#0b0e1a}
+.grid{fill:#333a52}.gs{stroke:#333a52}.tick{fill:#a3abbf}
+.s1{fill:#4a8ef0}.s2{fill:#ec7a3c}.s3{fill:#1fa996}
+.hi{fill:#ffffff;fill-opacity:.22}.gap{fill:#1d2233}
+.tile{fill:#262c40}.trim{fill:#3a4360}.weg{fill:#3a4360}.zahl{fill:#ffffff}.zs{fill:#0b0e1a;fill-opacity:.5}
+}
 </style>
-<rect class="bg" width="920" height="470" rx="12"/>
-<text class="t1" x="28" y="38" font-size="19" font-weight="600">Der Mensch gibt die Richtung, die KI macht die Arbeit</text>
-<text class="t2" x="28" y="60" font-size="13">Ein Mensch hat entschieden, gespielt, widersprochen und Ideen gehabt. Mehrere KIs haben umgesetzt und daraus gelernt.</text>
-<line class="grid" x1="460" x2="460" y1="88" y2="420" stroke-width="1"/>
-<text class="t1" x="28" y="104" font-size="15" font-weight="600">Nevio (Mensch)</text>
-<text class="t2" x="28" y="124" font-size="12">438 eigene Nachrichten. 46.505 Wörter. Darin:</text>
-<text class="t2" x="28" y="160" font-size="12">Entscheidungen und Freigaben</text>
-<rect class="s2" x="28" y="166" width="170.0" height="12" rx="4"><title>Entscheidungen und Freigaben: 130</title></rect>
-<text class="t1" x="204.0" y="177" font-size="13" font-weight="600">130</text>
-<text class="t2" x="28" y="204" font-size="12">Befunde aus eigenem Spielen</text>
-<rect class="s2" x="28" y="210" width="137.3" height="12" rx="4"><title>Befunde aus eigenem Spielen: 105</title></rect>
-<text class="t1" x="171.3" y="221" font-size="13" font-weight="600">105</text>
-<text class="t2" x="28" y="248" font-size="12">Ansprüche an Qualität und Ton</text>
-<rect class="s2" x="28" y="254" width="116.4" height="12" rx="4"><title>Ansprüche an Qualität und Ton: 89</title></rect>
-<text class="t1" x="150.4" y="265" font-size="13" font-weight="600">89</text>
-<text class="t2" x="28" y="292" font-size="12">Neue Ideen</text>
-<rect class="s2" x="28" y="298" width="47.1" height="12" rx="4"><title>Neue Ideen: 36</title></rect>
-<text class="t1" x="81.1" y="309" font-size="13" font-weight="600">36</text>
-<text class="t2" x="28" y="336" font-size="12">Klarer Widerspruch („nein, so nicht“)</text>
-<rect class="s2" x="28" y="342" width="43.2" height="12" rx="4"><title>Klarer Widerspruch („nein, so nicht“): 33</title></rect>
-<text class="t1" x="77.2" y="353" font-size="13" font-weight="600">33</text>
-<text class="t1" x="28" y="384" font-size="13" font-weight="600">34 Fehler selbst beim Spielen gefunden</text>
-<text class="t1" x="28" y="406" font-size="13" font-weight="600">41 feste Regeln, die jede KI beim Start liest</text>
-<text class="t1" x="488" y="104" font-size="15" font-weight="600">KI (Werkzeug)</text>
-<text class="t2" x="488" y="124" font-size="12">Was die Instanzen daraus gemacht haben:</text>
-<rect class="grid" x="488" y="146" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
-<text class="t1" x="504" y="196" font-size="30" font-weight="600">1.434</text>
-<text class="t2" x="504" y="224" font-size="12">Commits auf GitHub</text>
-<rect class="grid" x="698" y="146" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
-<text class="t1" x="714" y="196" font-size="30" font-weight="600">1.493</text>
-<text class="t2" x="714" y="224" font-size="12">Arbeitsberichte im Projektlog</text>
-<rect class="grid" x="488" y="266" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
-<text class="t1" x="504" y="316" font-size="30" font-weight="600">19.489</text>
-<text class="t2" x="504" y="344" font-size="12">Textzeilen einzeln geprüft</text>
-<rect class="grid" x="698" y="266" width="196" height="104" rx="10" fill="none" stroke-width="1.5"/>
-<text class="t1" x="714" y="316" font-size="30" font-weight="600">132</text>
-<text class="t2" x="714" y="344" font-size="12">Mal „Du hast recht“ gesagt</text>
-<text class="t2" x="488" y="406" font-size="12">Die KI arbeitet, der Mensch entscheidet, was gut genug ist.</text>
-<text class="t2" x="28" y="458" font-size="11">Gezählt per Stichwortsuche in den lokalen Claude-Verläufen und im Projektlog. Inhalte bleiben privat. Andere KI-Konten sind nicht mitgezählt.</text>
+<rect class="rim" x="4" y="0" width="912" height="482"/><rect class="rim" x="0" y="4" width="920" height="474"/><rect class="acc" x="8" y="4" width="904" height="474"/><rect class="acc" x="4" y="8" width="912" height="466"/><rect class="bg" x="12" y="8" width="896" height="466"/><rect class="bg" x="8" y="12" width="904" height="458"/>
+<g aria-hidden="true"><path class="sh" d="M37 24h3v3h-3zM94 24h3v3h-3zM106 24h3v3h-3zM181 24h3v3h-3zM229 24h3v3h-3zM235 24h3v3h-3zM256 24h3v3h-3zM292 24h3v3h-3zM298 24h3v3h-3zM343 24h3v3h-3zM352 24h3v3h-3zM373 24h3v3h-3zM394 24h3v3h-3zM493 24h3v3h-3zM499 24h3v3h-3zM535 24h3v3h-3zM547 24h3v3h-3zM559 24h3v3h-3zM628 24h3v3h-3zM649 24h3v3h-3zM685 24h3v3h-3zM691 24h3v3h-3zM736 24h3v3h-3zM760 24h3v3h-3zM796 24h3v3h-3zM805 24h3v3h-3zM31 27h6v3h-6zM40 27h3v3h-3zM97 27h3v3h-3zM106 27h3v3h-3zM181 27h3v3h-3zM226 27h6v3h-6zM235 27h3v3h-3zM256 27h3v3h-3zM292 27h9v3h-9zM334 27h9v3h-9zM346 27h9v3h-9zM373 27h3v3h-3zM394 27h3v3h-3zM493 27h9v3h-9zM535 27h3v3h-3zM544 27h9v3h-9zM556 27h6v3h-6zM628 27h3v3h-3zM649 27h3v3h-3zM685 27h9v3h-9zM727 27h9v3h-9zM739 27h3v3h-3zM760 27h3v3h-3zM793 27h6v3h-6zM805 27h3v3h-3zM31 30h3v3h-3zM37 30h3v3h-3zM43 30h3v3h-3zM58 30h3v3h-3zM67 30h3v3h-3zM76 30h3v3h-3zM94 30h3v3h-3zM100 30h3v3h-3zM106 30h3v3h-3zM121 30h3v3h-3zM139 30h3v3h-3zM160 30h3v3h-3zM175 30h3v3h-3zM190 30h3v3h-3zM223 30h3v3h-3zM229 30h3v3h-3zM244 30h3v3h-3zM262 30h3v3h-3zM292 30h3v3h-3zM298 30h3v3h-3zM313 30h3v3h-3zM334 30h3v3h-3zM346 30h3v3h-3zM352 30h3v3h-3zM367 30h3v3h-3zM382 30h3v3h-3zM400 30h3v3h-3zM406 30h3v3h-3zM418 30h3v3h-3zM433 30h3v3h-3zM454 30h3v3h-3zM493 30h3v3h-3zM499 30h3v3h-3zM514 30h3v3h-3zM535 30h3v3h-3zM541 30h6v3h-6zM556 30h3v3h-3zM586 30h3v3h-3zM604 30h3v3h-3zM622 30h3v3h-3zM637 30h3v3h-3zM655 30h3v3h-3zM685 30h3v3h-3zM691 30h3v3h-3zM706 30h3v3h-3zM727 30h3v3h-3zM739 30h3v3h-3zM745 30h3v3h-3zM754 30h3v3h-3zM769 30h3v3h-3zM787 30h3v3h-3zM796 30h3v3h-3zM811 30h3v3h-3zM31 33h3v3h-3zM43 33h3v3h-3zM49 33h9v3h-9zM61 33h3v3h-3zM70 33h9v3h-9zM94 33h3v3h-3zM100 33h3v3h-3zM106 33h3v3h-3zM112 33h9v3h-9zM124 33h3v3h-3zM130 33h9v3h-9zM142 33h3v3h-3zM148 33h15v3h-15zM166 33h12v3h-12zM181 33h9v3h-9zM193 33h3v3h-3zM211 33h9v3h-9zM223 33h3v3h-3zM229 33h3v3h-3zM235 33h9v3h-9zM247 33h6v3h-6zM256 33h9v3h-9zM280 33h9v3h-9zM292 33h3v3h-3zM298 33h3v3h-3zM304 33h9v3h-9zM316 33h3v3h-3zM343 33h6v3h-6zM352 33h3v3h-3zM358 33h12v3h-12zM373 33h9v3h-9zM385 33h6v3h-6zM394 33h9v3h-9zM406 33h3v3h-3zM418 33h3v3h-3zM424 33h9v3h-9zM436 33h3v3h-3zM442 33h9v3h-9zM454 33h3v3h-3zM481 33h9v3h-9zM493 33h3v3h-3zM499 33h3v3h-3zM505 33h9v3h-9zM517 33h3v3h-3zM538 33h6v3h-6zM556 33h3v3h-3zM577 33h3v3h-3zM583 33h3v3h-3zM589 33h3v3h-3zM595 33h9v3h-9zM607 33h3v3h-3zM613 33h12v3h-12zM628 33h9v3h-9zM640 33h6v3h-6zM649 33h9v3h-9zM673 33h9v3h-9zM685 33h3v3h-3zM691 33h3v3h-3zM697 33h9v3h-9zM709 33h3v3h-3zM739 33h3v3h-3zM748 33h9v3h-9zM760 33h9v3h-9zM772 33h3v3h-3zM778 33h9v3h-9zM790 33h3v3h-3zM796 33h6v3h-6zM805 33h9v3h-9zM31 36h3v3h-3zM43 36h3v3h-3zM61 36h3v3h-3zM67 36h6v3h-6zM94 36h9v3h-9zM106 36h3v3h-3zM124 36h3v3h-3zM130 36h3v3h-3zM142 36h6v3h-6zM157 36h3v3h-3zM166 36h3v3h-3zM181 36h3v3h-3zM193 36h3v3h-3zM211 36h3v3h-3zM223 36h3v3h-3zM229 36h3v3h-3zM235 36h3v3h-3zM247 36h3v3h-3zM256 36h3v3h-3zM280 36h3v3h-3zM292 36h3v3h-3zM298 36h3v3h-3zM316 36h3v3h-3zM334 36h3v3h-3zM340 36h6v3h-6zM352 36h3v3h-3zM358 36h3v3h-3zM373 36h3v3h-3zM385 36h3v3h-3zM394 36h3v3h-3zM406 36h3v3h-3zM418 36h3v3h-3zM424 36h3v3h-3zM436 36h3v3h-3zM442 36h3v3h-3zM454 36h3v3h-3zM481 36h3v3h-3zM493 36h3v3h-3zM499 36h3v3h-3zM517 36h3v3h-3zM535 36h3v3h-3zM541 36h3v3h-3zM556 36h3v3h-3zM577 36h3v3h-3zM583 36h3v3h-3zM589 36h3v3h-3zM607 36h3v3h-3zM613 36h3v3h-3zM628 36h3v3h-3zM640 36h3v3h-3zM649 36h3v3h-3zM673 36h3v3h-3zM685 36h3v3h-3zM691 36h3v3h-3zM709 36h3v3h-3zM727 36h9v3h-9zM739 36h3v3h-3zM745 36h6v3h-6zM760 36h3v3h-3zM772 36h3v3h-3zM790 36h3v3h-3zM796 36h3v3h-3zM805 36h3v3h-3zM31 39h3v3h-3zM40 39h6v3h-6zM49 39h15v3h-15zM67 39h3v3h-3zM94 39h3v3h-3zM106 39h3v3h-3zM112 39h15v3h-15zM130 39h3v3h-3zM142 39h3v3h-3zM148 39h9v3h-9zM160 39h3v3h-3zM166 39h3v3h-3zM181 39h3v3h-3zM193 39h3v3h-3zM211 39h3v3h-3zM223 39h3v3h-3zM229 39h3v3h-3zM235 39h3v3h-3zM247 39h3v3h-3zM256 39h3v3h-3zM280 39h3v3h-3zM292 39h3v3h-3zM298 39h3v3h-3zM304 39h15v3h-15zM334 39h6v3h-6zM343 39h3v3h-3zM352 39h3v3h-3zM358 39h3v3h-3zM373 39h3v3h-3zM385 39h3v3h-3zM394 39h3v3h-3zM406 39h3v3h-3zM418 39h3v3h-3zM424 39h3v3h-3zM436 39h3v3h-3zM442 39h3v3h-3zM454 39h3v3h-3zM481 39h3v3h-3zM493 39h3v3h-3zM499 39h3v3h-3zM505 39h15v3h-15zM535 39h6v3h-6zM544 39h3v3h-3zM556 39h3v3h-3zM577 39h3v3h-3zM583 39h3v3h-3zM589 39h3v3h-3zM595 39h9v3h-9zM607 39h3v3h-3zM613 39h3v3h-3zM628 39h3v3h-3zM640 39h3v3h-3zM649 39h3v3h-3zM673 39h3v3h-3zM685 39h3v3h-3zM691 39h3v3h-3zM697 39h15v3h-15zM727 39h3v3h-3zM739 39h3v3h-3zM745 39h3v3h-3zM760 39h3v3h-3zM772 39h3v3h-3zM778 39h15v3h-15zM796 39h3v3h-3zM805 39h3v3h-3zM37 42h6v3h-6zM46 42h3v3h-3zM58 42h3v3h-3zM67 42h3v3h-3zM94 42h3v3h-3zM106 42h6v3h-6zM121 42h3v3h-3zM130 42h3v3h-3zM142 42h3v3h-3zM157 42h9v3h-9zM175 42h3v3h-3zM181 42h3v3h-3zM193 42h3v3h-3zM208 42h3v3h-3zM223 42h3v3h-3zM229 42h3v3h-3zM244 42h6v3h-6zM253 42h3v3h-3zM262 42h3v3h-3zM277 42h3v3h-3zM292 42h3v3h-3zM298 42h6v3h-6zM313 42h3v3h-3zM334 42h3v3h-3zM340 42h3v3h-3zM346 42h3v3h-3zM352 42h6v3h-6zM367 42h3v3h-3zM373 42h3v3h-3zM385 42h3v3h-3zM391 42h3v3h-3zM400 42h6v3h-6zM418 42h3v3h-3zM424 42h3v3h-3zM436 42h6v3h-6zM454 42h3v3h-3zM463 42h3v3h-3zM478 42h3v3h-3zM493 42h3v3h-3zM499 42h6v3h-6zM514 42h3v3h-3zM535 42h3v3h-3zM541 42h3v3h-3zM547 42h3v3h-3zM559 42h3v3h-3zM577 42h3v3h-3zM583 42h3v3h-3zM589 42h6v3h-6zM607 42h6v3h-6zM622 42h3v3h-3zM628 42h3v3h-3zM640 42h3v3h-3zM646 42h3v3h-3zM655 42h3v3h-3zM670 42h3v3h-3zM685 42h3v3h-3zM691 42h6v3h-6zM706 42h3v3h-3zM727 42h3v3h-3zM739 42h3v3h-3zM745 42h3v3h-3zM769 42h9v3h-9zM787 42h3v3h-3zM796 42h3v3h-3zM802 42h3v3h-3zM811 42h3v3h-3zM28 45h12v3h-12zM49 45h12v3h-12zM64 45h6v3h-6zM91 45h6v3h-6zM103 45h6v3h-6zM112 45h12v3h-12zM127 45h6v3h-6zM139 45h21v3h-21zM166 45h18v3h-18zM190 45h6v3h-6zM211 45h9v3h-9zM223 45h24v3h-24zM256 45h9v3h-9zM280 45h21v3h-21zM304 45h12v3h-12zM331 45h6v3h-6zM343 45h12v3h-12zM358 45h18v3h-18zM382 45h6v3h-6zM394 45h9v3h-9zM406 45h21v3h-21zM433 45h6v3h-6zM442 45h9v3h-9zM454 45h3v3h-3zM460 45h6v3h-6zM481 45h21v3h-21zM505 45h12v3h-12zM532 45h6v3h-6zM544 45h18v3h-18zM574 45h18v3h-18zM595 45h15v3h-15zM613 45h18v3h-18zM637 45h6v3h-6zM649 45h9v3h-9zM673 45h21v3h-21zM697 45h12v3h-12zM724 45h6v3h-6zM736 45h12v3h-12zM757 45h15v3h-15zM778 45h12v3h-12zM793 45h6v3h-6zM805 45h9v3h-9zM220 48h6v3h-6zM451 48h12v3h-12zM211 51h12v3h-12zM442 51h12v3h-12z"/><path class="t1" d="M28 24h9v3h-9zM91 24h3v3h-3zM103 24h3v3h-3zM178 24h3v3h-3zM226 24h3v3h-3zM232 24h3v3h-3zM253 24h3v3h-3zM289 24h3v3h-3zM295 24h3v3h-3zM331 24h12v3h-12zM349 24h3v3h-3zM370 24h3v3h-3zM391 24h3v3h-3zM490 24h3v3h-3zM496 24h3v3h-3zM532 24h3v3h-3zM544 24h3v3h-3zM550 24h9v3h-9zM625 24h3v3h-3zM646 24h3v3h-3zM682 24h3v3h-3zM688 24h3v3h-3zM727 24h9v3h-9zM757 24h3v3h-3zM793 24h3v3h-3zM802 24h3v3h-3zM28 27h3v3h-3zM37 27h3v3h-3zM91 27h6v3h-6zM100 27h6v3h-6zM178 27h3v3h-3zM232 27h3v3h-3zM253 27h3v3h-3zM289 27h3v3h-3zM331 27h3v3h-3zM343 27h3v3h-3zM370 27h3v3h-3zM391 27h3v3h-3zM490 27h3v3h-3zM532 27h3v3h-3zM541 27h3v3h-3zM553 27h3v3h-3zM625 27h3v3h-3zM646 27h3v3h-3zM682 27h3v3h-3zM724 27h3v3h-3zM736 27h3v3h-3zM757 27h3v3h-3zM802 27h3v3h-3zM28 30h3v3h-3zM40 30h3v3h-3zM49 30h9v3h-9zM64 30h3v3h-3zM70 30h6v3h-6zM91 30h3v3h-3zM97 30h3v3h-3zM103 30h3v3h-3zM112 30h9v3h-9zM127 30h12v3h-12zM148 30h12v3h-12zM166 30h9v3h-9zM178 30h12v3h-12zM211 30h12v3h-12zM226 30h3v3h-3zM232 30h12v3h-12zM250 30h12v3h-12zM280 30h12v3h-12zM295 30h3v3h-3zM304 30h9v3h-9zM331 30h3v3h-3zM343 30h3v3h-3zM349 30h3v3h-3zM358 30h9v3h-9zM370 30h12v3h-12zM388 30h12v3h-12zM403 30h3v3h-3zM415 30h3v3h-3zM421 30h12v3h-12zM442 30h12v3h-12zM481 30h12v3h-12zM496 30h3v3h-3zM505 30h9v3h-9zM532 30h3v3h-3zM538 30h3v3h-3zM553 30h3v3h-3zM574 30h12v3h-12zM595 30h9v3h-9zM613 30h9v3h-9zM625 30h12v3h-12zM643 30h12v3h-12zM673 30h12v3h-12zM688 30h3v3h-3zM697 30h9v3h-9zM724 30h3v3h-3zM736 30h3v3h-3zM742 30h3v3h-3zM748 30h6v3h-6zM757 30h12v3h-12zM778 30h9v3h-9zM793 30h3v3h-3zM799 30h12v3h-12zM28 33h3v3h-3zM40 33h3v3h-3zM46 33h3v3h-3zM58 33h3v3h-3zM64 33h6v3h-6zM91 33h3v3h-3zM97 33h3v3h-3zM103 33h3v3h-3zM109 33h3v3h-3zM121 33h3v3h-3zM127 33h3v3h-3zM139 33h3v3h-3zM145 33h3v3h-3zM163 33h3v3h-3zM178 33h3v3h-3zM190 33h3v3h-3zM208 33h3v3h-3zM220 33h3v3h-3zM226 33h3v3h-3zM232 33h3v3h-3zM244 33h3v3h-3zM253 33h3v3h-3zM277 33h3v3h-3zM289 33h3v3h-3zM295 33h3v3h-3zM301 33h3v3h-3zM313 33h3v3h-3zM331 33h12v3h-12zM349 33h3v3h-3zM355 33h3v3h-3zM370 33h3v3h-3zM382 33h3v3h-3zM391 33h3v3h-3zM403 33h3v3h-3zM415 33h3v3h-3zM421 33h3v3h-3zM433 33h3v3h-3zM439 33h3v3h-3zM451 33h3v3h-3zM478 33h3v3h-3zM490 33h3v3h-3zM496 33h3v3h-3zM502 33h3v3h-3zM514 33h3v3h-3zM532 33h6v3h-6zM553 33h3v3h-3zM574 33h3v3h-3zM580 33h3v3h-3zM586 33h3v3h-3zM604 33h3v3h-3zM610 33h3v3h-3zM625 33h3v3h-3zM637 33h3v3h-3zM646 33h3v3h-3zM670 33h3v3h-3zM682 33h3v3h-3zM688 33h3v3h-3zM694 33h3v3h-3zM706 33h3v3h-3zM724 33h15v3h-15zM742 33h6v3h-6zM757 33h3v3h-3zM769 33h3v3h-3zM775 33h3v3h-3zM787 33h3v3h-3zM793 33h3v3h-3zM802 33h3v3h-3zM28 36h3v3h-3zM40 36h3v3h-3zM46 36h15v3h-15zM64 36h3v3h-3zM91 36h3v3h-3zM103 36h3v3h-3zM109 36h15v3h-15zM127 36h3v3h-3zM139 36h3v3h-3zM148 36h9v3h-9zM163 36h3v3h-3zM178 36h3v3h-3zM190 36h3v3h-3zM208 36h3v3h-3zM220 36h3v3h-3zM226 36h3v3h-3zM232 36h3v3h-3zM244 36h3v3h-3zM253 36h3v3h-3zM277 36h3v3h-3zM289 36h3v3h-3zM295 36h3v3h-3zM301 36h15v3h-15zM331 36h3v3h-3zM337 36h3v3h-3zM349 36h3v3h-3zM355 36h3v3h-3zM370 36h3v3h-3zM382 36h3v3h-3zM391 36h3v3h-3zM403 36h3v3h-3zM415 36h3v3h-3zM421 36h3v3h-3zM433 36h3v3h-3zM439 36h3v3h-3zM451 36h3v3h-3zM478 36h3v3h-3zM490 36h3v3h-3zM496 36h3v3h-3zM502 36h15v3h-15zM532 36h3v3h-3zM538 36h3v3h-3zM553 36h3v3h-3zM574 36h3v3h-3zM580 36h3v3h-3zM586 36h3v3h-3zM595 36h12v3h-12zM610 36h3v3h-3zM625 36h3v3h-3zM637 36h3v3h-3zM646 36h3v3h-3zM670 36h3v3h-3zM682 36h3v3h-3zM688 36h3v3h-3zM694 36h15v3h-15zM724 36h3v3h-3zM736 36h3v3h-3zM742 36h3v3h-3zM757 36h3v3h-3zM769 36h3v3h-3zM775 36h15v3h-15zM793 36h3v3h-3zM802 36h3v3h-3zM28 39h3v3h-3zM37 39h3v3h-3zM46 39h3v3h-3zM64 39h3v3h-3zM91 39h3v3h-3zM103 39h3v3h-3zM109 39h3v3h-3zM127 39h3v3h-3zM139 39h3v3h-3zM157 39h3v3h-3zM163 39h3v3h-3zM178 39h3v3h-3zM190 39h3v3h-3zM208 39h3v3h-3zM220 39h3v3h-3zM226 39h3v3h-3zM232 39h3v3h-3zM244 39h3v3h-3zM253 39h3v3h-3zM277 39h3v3h-3zM289 39h3v3h-3zM295 39h3v3h-3zM301 39h3v3h-3zM331 39h3v3h-3zM340 39h3v3h-3zM349 39h3v3h-3zM355 39h3v3h-3zM370 39h3v3h-3zM382 39h3v3h-3zM391 39h3v3h-3zM403 39h3v3h-3zM415 39h3v3h-3zM421 39h3v3h-3zM433 39h3v3h-3zM439 39h3v3h-3zM451 39h3v3h-3zM478 39h3v3h-3zM490 39h3v3h-3zM496 39h3v3h-3zM502 39h3v3h-3zM532 39h3v3h-3zM541 39h3v3h-3zM553 39h3v3h-3zM574 39h3v3h-3zM580 39h3v3h-3zM586 39h3v3h-3zM592 39h3v3h-3zM604 39h3v3h-3zM610 39h3v3h-3zM625 39h3v3h-3zM637 39h3v3h-3zM646 39h3v3h-3zM670 39h3v3h-3zM682 39h3v3h-3zM688 39h3v3h-3zM694 39h3v3h-3zM724 39h3v3h-3zM736 39h3v3h-3zM742 39h3v3h-3zM757 39h3v3h-3zM769 39h3v3h-3zM775 39h3v3h-3zM793 39h3v3h-3zM802 39h3v3h-3zM28 42h9v3h-9zM49 42h9v3h-9zM64 42h3v3h-3zM91 42h3v3h-3zM103 42h3v3h-3zM112 42h9v3h-9zM127 42h3v3h-3zM139 42h3v3h-3zM145 42h12v3h-12zM166 42h9v3h-9zM178 42h3v3h-3zM190 42h3v3h-3zM211 42h12v3h-12zM226 42h3v3h-3zM232 42h12v3h-12zM256 42h6v3h-6zM280 42h12v3h-12zM295 42h3v3h-3zM304 42h9v3h-9zM331 42h3v3h-3zM343 42h3v3h-3zM349 42h3v3h-3zM358 42h9v3h-9zM370 42h3v3h-3zM382 42h3v3h-3zM394 42h6v3h-6zM406 42h12v3h-12zM421 42h3v3h-3zM433 42h3v3h-3zM442 42h12v3h-12zM460 42h3v3h-3zM481 42h12v3h-12zM496 42h3v3h-3zM505 42h9v3h-9zM532 42h3v3h-3zM544 42h3v3h-3zM550 42h9v3h-9zM574 42h3v3h-3zM580 42h3v3h-3zM586 42h3v3h-3zM595 42h12v3h-12zM613 42h9v3h-9zM625 42h3v3h-3zM637 42h3v3h-3zM649 42h6v3h-6zM673 42h12v3h-12zM688 42h3v3h-3zM697 42h9v3h-9zM724 42h3v3h-3zM736 42h3v3h-3zM742 42h3v3h-3zM757 42h12v3h-12zM778 42h9v3h-9zM793 42h3v3h-3zM805 42h6v3h-6zM220 45h3v3h-3zM451 45h3v3h-3zM457 45h3v3h-3zM211 48h9v3h-9zM442 48h9v3h-9z"/></g><text class="t2" x="28" y="74" font-size="13">Ein Mensch hat entschieden, gespielt, widersprochen und Ideen gehabt. Mehrere KIs haben umgesetzt und daraus gelernt.</text>
+<rect class="grid" x="459" y="100" width="2" height="4"/>
+<rect class="grid" x="459" y="108" width="2" height="4"/>
+<rect class="grid" x="459" y="116" width="2" height="4"/>
+<rect class="grid" x="459" y="124" width="2" height="4"/>
+<rect class="grid" x="459" y="132" width="2" height="4"/>
+<rect class="grid" x="459" y="140" width="2" height="4"/>
+<rect class="grid" x="459" y="148" width="2" height="4"/>
+<rect class="grid" x="459" y="156" width="2" height="4"/>
+<rect class="grid" x="459" y="164" width="2" height="4"/>
+<rect class="grid" x="459" y="172" width="2" height="4"/>
+<rect class="grid" x="459" y="180" width="2" height="4"/>
+<rect class="grid" x="459" y="188" width="2" height="4"/>
+<rect class="grid" x="459" y="196" width="2" height="4"/>
+<rect class="grid" x="459" y="204" width="2" height="4"/>
+<rect class="grid" x="459" y="212" width="2" height="4"/>
+<rect class="grid" x="459" y="220" width="2" height="4"/>
+<rect class="grid" x="459" y="228" width="2" height="4"/>
+<rect class="grid" x="459" y="236" width="2" height="4"/>
+<rect class="grid" x="459" y="244" width="2" height="4"/>
+<rect class="grid" x="459" y="252" width="2" height="4"/>
+<rect class="grid" x="459" y="260" width="2" height="4"/>
+<rect class="grid" x="459" y="268" width="2" height="4"/>
+<rect class="grid" x="459" y="276" width="2" height="4"/>
+<rect class="grid" x="459" y="284" width="2" height="4"/>
+<rect class="grid" x="459" y="292" width="2" height="4"/>
+<rect class="grid" x="459" y="300" width="2" height="4"/>
+<rect class="grid" x="459" y="308" width="2" height="4"/>
+<rect class="grid" x="459" y="316" width="2" height="4"/>
+<rect class="grid" x="459" y="324" width="2" height="4"/>
+<rect class="grid" x="459" y="332" width="2" height="4"/>
+<rect class="grid" x="459" y="340" width="2" height="4"/>
+<rect class="grid" x="459" y="348" width="2" height="4"/>
+<rect class="grid" x="459" y="356" width="2" height="4"/>
+<rect class="grid" x="459" y="364" width="2" height="4"/>
+<rect class="grid" x="459" y="372" width="2" height="4"/>
+<rect class="grid" x="459" y="380" width="2" height="4"/>
+<rect class="grid" x="459" y="388" width="2" height="4"/>
+<rect class="grid" x="459" y="396" width="2" height="4"/>
+<rect class="grid" x="459" y="404" width="2" height="4"/>
+<rect class="grid" x="459" y="412" width="2" height="4"/>
+<rect class="grid" x="459" y="420" width="2" height="4"/>
+<rect class="grid" x="459" y="428" width="2" height="4"/>
+<text class="t1" x="28" y="116" font-size="15" font-weight="600">Nevio (Mensch)</text>
+<text class="t2" x="28" y="136" font-size="12">438 eigene Nachrichten. 46.505 Wörter. Darin:</text>
+<text class="t2" x="28" y="172" font-size="12">Entscheidungen und Freigaben</text>
+<rect class="s2" x="28" y="178" width="170" height="12"><title>Entscheidungen und Freigaben: 130</title></rect>
+<rect class="hi" x="28" y="178" width="170" height="2"/>
+<text class="t1" x="204" y="189" font-size="13" font-weight="600">130</text>
+<text class="t2" x="28" y="216" font-size="12">Befunde aus eigenem Spielen</text>
+<rect class="s2" x="28" y="222" width="137.31" height="12"><title>Befunde aus eigenem Spielen: 105</title></rect>
+<rect class="hi" x="28" y="222" width="137.31" height="2"/>
+<text class="t1" x="171.31" y="233" font-size="13" font-weight="600">105</text>
+<text class="t2" x="28" y="260" font-size="12">Ansprüche an Qualität und Ton</text>
+<rect class="s2" x="28" y="266" width="116.38" height="12"><title>Ansprüche an Qualität und Ton: 89</title></rect>
+<rect class="hi" x="28" y="266" width="116.38" height="2"/>
+<text class="t1" x="150.38" y="277" font-size="13" font-weight="600">89</text>
+<text class="t2" x="28" y="304" font-size="12">Neue Ideen</text>
+<rect class="s2" x="28" y="310" width="47.08" height="12"><title>Neue Ideen: 36</title></rect>
+<rect class="hi" x="28" y="310" width="47.08" height="2"/>
+<text class="t1" x="81.08" y="321" font-size="13" font-weight="600">36</text>
+<text class="t2" x="28" y="348" font-size="12">Klarer Widerspruch („nein, so nicht“)</text>
+<rect class="s2" x="28" y="354" width="43.15" height="12"><title>Klarer Widerspruch („nein, so nicht“): 33</title></rect>
+<rect class="hi" x="28" y="354" width="43.15" height="2"/>
+<text class="t1" x="77.15" y="365" font-size="13" font-weight="600">33</text>
+<text class="t1" x="28" y="396" font-size="13" font-weight="600">34 Fehler selbst beim Spielen gefunden</text>
+<text class="t1" x="28" y="418" font-size="13" font-weight="600">41 feste Regeln, die jede KI beim Start liest</text>
+<text class="t1" x="488" y="116" font-size="15" font-weight="600">KI (Werkzeug)</text>
+<text class="t2" x="488" y="136" font-size="12">Was die Instanzen daraus gemacht haben:</text>
+<rect class="trim" x="490" y="158" width="192" height="104"/><rect class="trim" x="488" y="160" width="196" height="100"/><rect class="tile" x="492" y="160" width="188" height="100"/><rect class="tile" x="490" y="162" width="192" height="96"/>
+<g aria-hidden="true"><path class="sh" d="M519 182h5v5h-5zM564 182h5v5h-5zM599 182h5v5h-5zM624 182h5v5h-5zM519 187h5v5h-5zM564 187h5v5h-5zM574 187h15v5h-15zM594 187h10v5h-10zM624 187h5v5h-5zM509 192h5v5h-5zM519 192h5v5h-5zM554 192h5v5h-5zM564 192h5v5h-5zM589 192h10v5h-10zM614 192h5v5h-5zM624 192h5v5h-5zM519 197h5v5h-5zM549 197h10v5h-10zM564 197h5v5h-5zM584 197h5v5h-5zM594 197h5v5h-5zM609 197h10v5h-10zM624 197h5v5h-5zM519 202h5v5h-5zM569 202h5v5h-5zM589 202h5v5h-5zM599 202h5v5h-5zM629 202h5v5h-5zM519 207h5v5h-5zM544 207h15v5h-15zM564 207h10v5h-10zM579 207h5v5h-5zM599 207h20v5h-20zM624 207h10v5h-10zM524 212h5v5h-5zM539 212h5v5h-5zM564 212h5v5h-5zM574 212h5v5h-5zM594 212h10v5h-10zM624 212h5v5h-5zM509 217h20v5h-20zM534 217h10v5h-10zM559 217h10v5h-10zM579 217h20v5h-20zM619 217h10v5h-10z"/><path class="t1" d="M514 182h5v5h-5zM559 182h5v5h-5zM574 182h25v5h-25zM619 182h5v5h-5zM509 187h10v5h-10zM554 187h10v5h-10zM589 187h5v5h-5zM614 187h10v5h-10zM514 192h5v5h-5zM549 192h5v5h-5zM559 192h5v5h-5zM584 192h5v5h-5zM609 192h5v5h-5zM619 192h5v5h-5zM514 197h5v5h-5zM544 197h5v5h-5zM559 197h5v5h-5zM589 197h5v5h-5zM604 197h5v5h-5zM619 197h5v5h-5zM514 202h5v5h-5zM544 202h25v5h-25zM594 202h5v5h-5zM604 202h25v5h-25zM514 207h5v5h-5zM559 207h5v5h-5zM574 207h5v5h-5zM594 207h5v5h-5zM619 207h5v5h-5zM509 212h15v5h-15zM534 212h5v5h-5zM559 212h5v5h-5zM579 212h15v5h-15zM619 212h5v5h-5z"/></g>
+<text class="t2" x="504" y="242" font-size="12">Commits auf GitHub</text>
+<rect class="trim" x="700" y="158" width="192" height="104"/><rect class="trim" x="698" y="160" width="196" height="100"/><rect class="tile" x="702" y="160" width="188" height="100"/><rect class="tile" x="700" y="162" width="192" height="96"/>
+<g aria-hidden="true"><path class="sh" d="M729 182h5v5h-5zM774 182h5v5h-5zM804 182h5v5h-5zM839 182h5v5h-5zM729 187h5v5h-5zM774 187h5v5h-5zM789 187h15v5h-15zM809 187h20v5h-20zM834 187h10v5h-10zM719 192h5v5h-5zM729 192h5v5h-5zM764 192h5v5h-5zM774 192h5v5h-5zM789 192h5v5h-5zM809 192h5v5h-5zM829 192h10v5h-10zM729 197h5v5h-5zM759 197h10v5h-10zM774 197h5v5h-5zM784 197h5v5h-5zM809 197h5v5h-5zM824 197h5v5h-5zM834 197h5v5h-5zM729 202h5v5h-5zM779 202h5v5h-5zM789 202h15v5h-15zM809 202h5v5h-5zM829 202h5v5h-5zM839 202h5v5h-5zM729 207h5v5h-5zM754 207h15v5h-15zM774 207h10v5h-10zM804 207h10v5h-10zM819 207h5v5h-5zM839 207h5v5h-5zM734 212h5v5h-5zM749 212h5v5h-5zM774 212h5v5h-5zM799 212h10v5h-10zM814 212h5v5h-5zM834 212h10v5h-10zM719 217h20v5h-20zM744 217h10v5h-10zM769 217h10v5h-10zM789 217h15v5h-15zM819 217h20v5h-20z"/><path class="t1" d="M724 182h5v5h-5zM769 182h5v5h-5zM789 182h15v5h-15zM814 182h25v5h-25zM719 187h10v5h-10zM764 187h10v5h-10zM784 187h5v5h-5zM804 187h5v5h-5zM829 187h5v5h-5zM724 192h5v5h-5zM759 192h5v5h-5zM769 192h5v5h-5zM784 192h5v5h-5zM804 192h5v5h-5zM824 192h5v5h-5zM724 197h5v5h-5zM754 197h5v5h-5zM769 197h5v5h-5zM789 197h20v5h-20zM829 197h5v5h-5zM724 202h5v5h-5zM754 202h25v5h-25zM804 202h5v5h-5zM834 202h5v5h-5zM724 207h5v5h-5zM769 207h5v5h-5zM799 207h5v5h-5zM814 207h5v5h-5zM834 207h5v5h-5zM719 212h15v5h-15zM744 212h5v5h-5zM769 212h5v5h-5zM789 212h10v5h-10zM819 212h15v5h-15z"/></g>
+<text class="t2" x="714" y="242" font-size="12">Arbeitsberichte im Projektlog</text>
+<rect class="trim" x="490" y="278" width="192" height="104"/><rect class="trim" x="488" y="280" width="196" height="100"/><rect class="tile" x="492" y="280" width="188" height="100"/><rect class="tile" x="490" y="282" width="192" height="96"/>
+<g aria-hidden="true"><path class="sh" d="M519 302h5v5h-5zM554 302h5v5h-5zM594 302h5v5h-5zM624 302h5v5h-5zM654 302h5v5h-5zM519 307h5v5h-5zM539 307h15v5h-15zM559 307h5v5h-5zM594 307h5v5h-5zM609 307h15v5h-15zM629 307h5v5h-5zM639 307h15v5h-15zM659 307h5v5h-5zM509 312h5v5h-5zM519 312h5v5h-5zM539 312h5v5h-5zM559 312h5v5h-5zM584 312h5v5h-5zM594 312h5v5h-5zM609 312h5v5h-5zM629 312h5v5h-5zM639 312h5v5h-5zM659 312h5v5h-5zM519 317h5v5h-5zM534 317h5v5h-5zM559 317h5v5h-5zM579 317h10v5h-10zM594 317h5v5h-5zM604 317h5v5h-5zM624 317h15v5h-15zM659 317h5v5h-5zM519 322h5v5h-5zM539 322h15v5h-15zM559 322h5v5h-5zM599 322h5v5h-5zM609 322h15v5h-15zM629 322h5v5h-5zM639 322h15v5h-15zM659 322h5v5h-5zM519 327h5v5h-5zM554 327h10v5h-10zM574 327h15v5h-15zM594 327h10v5h-10zM609 327h5v5h-5zM629 327h5v5h-5zM654 327h10v5h-10zM524 332h5v5h-5zM549 332h10v5h-10zM569 332h5v5h-5zM594 332h5v5h-5zM604 332h5v5h-5zM624 332h10v5h-10zM649 332h10v5h-10zM509 337h20v5h-20zM539 337h15v5h-15zM564 337h10v5h-10zM589 337h10v5h-10zM609 337h20v5h-20zM639 337h15v5h-15z"/><path class="t1" d="M514 302h5v5h-5zM539 302h15v5h-15zM589 302h5v5h-5zM609 302h15v5h-15zM639 302h15v5h-15zM509 307h10v5h-10zM534 307h5v5h-5zM554 307h5v5h-5zM584 307h10v5h-10zM604 307h5v5h-5zM624 307h5v5h-5zM634 307h5v5h-5zM654 307h5v5h-5zM514 312h5v5h-5zM534 312h5v5h-5zM554 312h5v5h-5zM579 312h5v5h-5zM589 312h5v5h-5zM604 312h5v5h-5zM624 312h5v5h-5zM634 312h5v5h-5zM654 312h5v5h-5zM514 317h5v5h-5zM539 317h20v5h-20zM574 317h5v5h-5zM589 317h5v5h-5zM609 317h15v5h-15zM639 317h20v5h-20zM514 322h5v5h-5zM554 322h5v5h-5zM574 322h25v5h-25zM604 322h5v5h-5zM624 322h5v5h-5zM654 322h5v5h-5zM514 327h5v5h-5zM549 327h5v5h-5zM589 327h5v5h-5zM604 327h5v5h-5zM624 327h5v5h-5zM649 327h5v5h-5zM509 332h15v5h-15zM539 332h10v5h-10zM564 332h5v5h-5zM589 332h5v5h-5zM609 332h15v5h-15zM639 332h10v5h-10z"/></g>
+<text class="t2" x="504" y="362" font-size="12">Textzeilen einzeln geprüft</text>
+<rect class="trim" x="700" y="278" width="192" height="104"/><rect class="trim" x="698" y="280" width="196" height="100"/><rect class="tile" x="702" y="280" width="188" height="100"/><rect class="tile" x="700" y="282" width="192" height="96"/>
+<g aria-hidden="true"><path class="sh" d="M729 302h5v5h-5zM769 302h5v5h-5zM794 302h5v5h-5zM729 307h5v5h-5zM744 307h15v5h-15zM764 307h10v5h-10zM779 307h15v5h-15zM799 307h5v5h-5zM719 312h5v5h-5zM729 312h5v5h-5zM759 312h10v5h-10zM774 312h10v5h-10zM799 312h5v5h-5zM729 317h5v5h-5zM754 317h5v5h-5zM764 317h5v5h-5zM794 317h10v5h-10zM729 322h5v5h-5zM759 322h5v5h-5zM769 322h5v5h-5zM789 322h10v5h-10zM729 327h5v5h-5zM749 327h5v5h-5zM769 327h5v5h-5zM784 327h10v5h-10zM734 332h5v5h-5zM744 332h5v5h-5zM764 332h10v5h-10zM799 332h5v5h-5zM719 337h20v5h-20zM749 337h20v5h-20zM774 337h30v5h-30z"/><path class="t1" d="M724 302h5v5h-5zM744 302h25v5h-25zM779 302h15v5h-15zM719 307h10v5h-10zM759 307h5v5h-5zM774 307h5v5h-5zM794 307h5v5h-5zM724 312h5v5h-5zM754 312h5v5h-5zM794 312h5v5h-5zM724 317h5v5h-5zM759 317h5v5h-5zM789 317h5v5h-5zM724 322h5v5h-5zM764 322h5v5h-5zM784 322h5v5h-5zM724 327h5v5h-5zM744 327h5v5h-5zM764 327h5v5h-5zM779 327h5v5h-5zM719 332h15v5h-15zM749 332h15v5h-15zM774 332h25v5h-25z"/></g>
+<text class="t2" x="714" y="362" font-size="12">Mal „Du hast recht“ gesagt</text>
+<text class="t2" x="488" y="418" font-size="12">Die KI arbeitet, der Mensch entscheidet, was gut genug ist.</text>
+<text class="t2" x="28" y="468" font-size="11">Gezählt per Stichwortsuche in den lokalen Claude-Verläufen und im Projektlog. Inhalte bleiben privat. Andere KI-Konten sind nicht mitgezählt.</text>
 </svg>
