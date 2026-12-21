@@ -29,30 +29,34 @@
 <text class="t2" x="52" y="171" font-size="11" text-anchor="end">75</text>
 <rect class="grid" x="60" y="106" width="570" height="1"/>
 <text class="t2" x="52" y="110" font-size="11" text-anchor="end">100</text>
-<rect class="s1" x="98" y="257.28" width="114" height="92.72"><title>Okt: 38 × Community</title></rect>
-<rect class="gap" x="98" y="256.28" width="114" height="2"/>
-<rect class="s2" x="98" y="198.72" width="114" height="58.56"><title>Okt: 24 × Nevio-Test</title></rect>
-<rect class="gap" x="98" y="197.72" width="114" height="2"/>
-<rect class="s3" x="98" y="159.68" width="114" height="39.04"><title>Okt: 16 × Prüfkette</title></rect>
-<rect class="hi" x="98" y="159.68" width="114" height="2"/>
-<rect class="gap" x="98" y="158.68" width="114" height="2"/>
-<text class="t2" x="155" y="370" font-size="13" text-anchor="middle">Okt</text>
-<g aria-hidden="true"><path class="sh" d="M153.5 129.68h3v3h-3zM168.5 129.68h3v3h-3zM138.5 132.68h12v3h-12zM153.5 132.68h3v3h-3zM159.5 132.68h9v3h-9zM171.5 132.68h3v3h-3zM150.5 135.68h6v3h-6zM159.5 135.68h3v3h-3zM171.5 135.68h3v3h-3zM147.5 138.68h6v3h-6zM156.5 138.68h3v3h-3zM168.5 138.68h6v3h-6zM144.5 141.68h6v3h-6zM159.5 141.68h9v3h-9zM171.5 141.68h3v3h-3zM144.5 144.68h3v3h-3zM159.5 144.68h3v3h-3zM171.5 144.68h3v3h-3zM144.5 147.68h3v3h-3zM156.5 147.68h3v3h-3zM168.5 147.68h6v3h-6zM141.5 150.68h6v3h-6zM159.5 150.68h12v3h-12z"/><path class="t1" d="M138.5 129.68h15v3h-15zM159.5 129.68h9v3h-9zM150.5 132.68h3v3h-3zM156.5 132.68h3v3h-3zM168.5 132.68h3v3h-3zM147.5 135.68h3v3h-3zM156.5 135.68h3v3h-3zM168.5 135.68h3v3h-3zM144.5 138.68h3v3h-3zM159.5 138.68h9v3h-9zM141.5 141.68h3v3h-3zM156.5 141.68h3v3h-3zM168.5 141.68h3v3h-3zM141.5 144.68h3v3h-3zM156.5 144.68h3v3h-3zM168.5 144.68h3v3h-3zM141.5 147.68h3v3h-3zM159.5 147.68h9v3h-9z"/></g>
-<rect class="s1" x="288" y="347.56" width="114" height="2.44"><title>Nov: 1 × Community</title></rect>
-<rect class="gap" x="288" y="346.56" width="114" height="2"/>
-<rect class="s2" x="288" y="345.12" width="114" height="2.44"><title>Nov: 1 × Nevio-Test</title></rect>
-<rect class="gap" x="288" y="344.12" width="114" height="2"/>
-<rect class="s3" x="288" y="335.36" width="114" height="9.76"><title>Nov: 4 × Prüfkette</title></rect>
-<rect class="hi" x="288" y="335.36" width="114" height="2"/>
-<rect class="gap" x="288" y="334.36" width="114" height="2"/>
-<text class="t2" x="345" y="370" font-size="13" text-anchor="middle">Nov</text>
-<g aria-hidden="true"><path class="sh" d="M349.5 305.36h3v3h-3zM343.5 308.36h9v3h-9zM340.5 311.36h6v3h-6zM349.5 314.36h3v3h-3zM340.5 317.36h9v3h-9zM352.5 317.36h3v3h-3zM340.5 320.36h3v3h-3zM352.5 320.36h3v3h-3zM337.5 323.36h3v3h-3zM349.5 323.36h6v3h-6zM340.5 326.36h12v3h-12z"/><path class="t1" d="M343.5 305.36h6v3h-6zM340.5 308.36h3v3h-3zM337.5 311.36h3v3h-3zM337.5 314.36h12v3h-12zM337.5 317.36h3v3h-3zM349.5 317.36h3v3h-3zM337.5 320.36h3v3h-3zM349.5 320.36h3v3h-3zM340.5 323.36h9v3h-9z"/></g>
-<rect class="s2" x="478" y="330.48" width="114" height="19.52"><title>Dez: 8 × Nevio-Test</title></rect>
-<rect class="gap" x="478" y="329.48" width="114" height="2"/>
-<rect class="s3" x="478" y="328.04" width="114" height="2.44"><title>Dez: 1 × Prüfkette</title></rect>
-<rect class="gap" x="478" y="327.04" width="114" height="2"/>
-<text class="t2" x="535" y="370" font-size="13" text-anchor="middle">Dez</text>
-<g aria-hidden="true"><path class="sh" d="M539.5 298.04h3v3h-3zM530.5 301.04h9v3h-9zM542.5 301.04h3v3h-3zM530.5 304.04h3v3h-3zM542.5 304.04h3v3h-3zM527.5 307.04h3v3h-3zM542.5 307.04h3v3h-3zM530.5 310.04h9v3h-9zM542.5 310.04h3v3h-3zM539.5 313.04h6v3h-6zM536.5 316.04h6v3h-6zM530.5 319.04h9v3h-9z"/><path class="t1" d="M530.5 298.04h9v3h-9zM527.5 301.04h3v3h-3zM539.5 301.04h3v3h-3zM527.5 304.04h3v3h-3zM539.5 304.04h3v3h-3zM530.5 307.04h12v3h-12zM539.5 310.04h3v3h-3zM536.5 313.04h3v3h-3zM530.5 316.04h6v3h-6z"/></g>
+<rect class="s1" x="84" y="257.28" width="100" height="92.72"><title>Okt: 38 × Community</title></rect>
+<rect class="gap" x="84" y="256.28" width="100" height="2"/>
+<rect class="s2" x="84" y="198.72" width="100" height="58.56"><title>Okt: 24 × Nevio-Test</title></rect>
+<rect class="gap" x="84" y="197.72" width="100" height="2"/>
+<rect class="s3" x="84" y="159.68" width="100" height="39.04"><title>Okt: 16 × Prüfkette</title></rect>
+<rect class="hi" x="84" y="159.68" width="100" height="2"/>
+<rect class="gap" x="84" y="158.68" width="100" height="2"/>
+<text class="t2" x="134" y="370" font-size="13" text-anchor="middle">Okt</text>
+<g aria-hidden="true"><path class="sh" d="M132.5 129.68h3v3h-3zM147.5 129.68h3v3h-3zM117.5 132.68h12v3h-12zM132.5 132.68h3v3h-3zM138.5 132.68h9v3h-9zM150.5 132.68h3v3h-3zM129.5 135.68h6v3h-6zM138.5 135.68h3v3h-3zM150.5 135.68h3v3h-3zM126.5 138.68h6v3h-6zM135.5 138.68h3v3h-3zM147.5 138.68h6v3h-6zM123.5 141.68h6v3h-6zM138.5 141.68h9v3h-9zM150.5 141.68h3v3h-3zM123.5 144.68h3v3h-3zM138.5 144.68h3v3h-3zM150.5 144.68h3v3h-3zM123.5 147.68h3v3h-3zM135.5 147.68h3v3h-3zM147.5 147.68h6v3h-6zM120.5 150.68h6v3h-6zM138.5 150.68h12v3h-12z"/><path class="t1" d="M117.5 129.68h15v3h-15zM138.5 129.68h9v3h-9zM129.5 132.68h3v3h-3zM135.5 132.68h3v3h-3zM147.5 132.68h3v3h-3zM126.5 135.68h3v3h-3zM135.5 135.68h3v3h-3zM147.5 135.68h3v3h-3zM123.5 138.68h3v3h-3zM138.5 138.68h9v3h-9zM120.5 141.68h3v3h-3zM135.5 141.68h3v3h-3zM147.5 141.68h3v3h-3zM120.5 144.68h3v3h-3zM135.5 144.68h3v3h-3zM147.5 144.68h3v3h-3zM120.5 147.68h3v3h-3zM138.5 147.68h9v3h-9z"/></g>
+<rect class="s1" x="222" y="347.56" width="100" height="2.44"><title>Nov: 1 × Community</title></rect>
+<rect class="gap" x="222" y="346.56" width="100" height="2"/>
+<rect class="s2" x="222" y="345.12" width="100" height="2.44"><title>Nov: 1 × Nevio-Test</title></rect>
+<rect class="gap" x="222" y="344.12" width="100" height="2"/>
+<rect class="s3" x="222" y="335.36" width="100" height="9.76"><title>Nov: 4 × Prüfkette</title></rect>
+<rect class="hi" x="222" y="335.36" width="100" height="2"/>
+<rect class="gap" x="222" y="334.36" width="100" height="2"/>
+<text class="t2" x="272" y="370" font-size="13" text-anchor="middle">Nov</text>
+<g aria-hidden="true"><path class="sh" d="M276.5 305.36h3v3h-3zM270.5 308.36h9v3h-9zM267.5 311.36h6v3h-6zM276.5 314.36h3v3h-3zM267.5 317.36h9v3h-9zM279.5 317.36h3v3h-3zM267.5 320.36h3v3h-3zM279.5 320.36h3v3h-3zM264.5 323.36h3v3h-3zM276.5 323.36h6v3h-6zM267.5 326.36h12v3h-12z"/><path class="t1" d="M270.5 305.36h6v3h-6zM267.5 308.36h3v3h-3zM264.5 311.36h3v3h-3zM264.5 314.36h12v3h-12zM264.5 317.36h3v3h-3zM276.5 317.36h3v3h-3zM264.5 320.36h3v3h-3zM276.5 320.36h3v3h-3zM267.5 323.36h9v3h-9z"/></g>
+<rect class="s2" x="360" y="330.48" width="100" height="19.52"><title>Dez: 8 × Nevio-Test</title></rect>
+<rect class="gap" x="360" y="329.48" width="100" height="2"/>
+<rect class="s3" x="360" y="328.04" width="100" height="2.44"><title>Dez: 1 × Prüfkette</title></rect>
+<rect class="gap" x="360" y="327.04" width="100" height="2"/>
+<text class="t2" x="410" y="370" font-size="13" text-anchor="middle">Dez</text>
+<g aria-hidden="true"><path class="sh" d="M414.5 298.04h3v3h-3zM405.5 301.04h9v3h-9zM417.5 301.04h3v3h-3zM405.5 304.04h3v3h-3zM417.5 304.04h3v3h-3zM402.5 307.04h3v3h-3zM417.5 307.04h3v3h-3zM405.5 310.04h9v3h-9zM417.5 310.04h3v3h-3zM414.5 313.04h6v3h-6zM411.5 316.04h6v3h-6zM405.5 319.04h9v3h-9z"/><path class="t1" d="M405.5 298.04h9v3h-9zM402.5 301.04h3v3h-3zM414.5 301.04h3v3h-3zM402.5 304.04h3v3h-3zM414.5 304.04h3v3h-3zM405.5 307.04h12v3h-12zM414.5 310.04h3v3h-3zM411.5 313.04h3v3h-3zM405.5 316.04h6v3h-6z"/></g>
+<rect class="s2" x="498" y="347.56" width="100" height="2.44"><title>ohne Datum: 1 × Nevio-Test</title></rect>
+<rect class="gap" x="498" y="346.56" width="100" height="2"/>
+<text class="t2" x="548" y="370" font-size="13" text-anchor="middle">ohne Datum</text>
+<g aria-hidden="true"><path class="sh" d="M549.5 317.56h3v3h-3zM549.5 320.56h3v3h-3zM543.5 323.56h3v3h-3zM549.5 323.56h3v3h-3zM549.5 326.56h3v3h-3zM549.5 329.56h3v3h-3zM549.5 332.56h3v3h-3zM552.5 335.56h3v3h-3zM543.5 338.56h12v3h-12z"/><path class="t1" d="M546.5 317.56h3v3h-3zM543.5 320.56h6v3h-6zM546.5 323.56h3v3h-3zM546.5 326.56h3v3h-3zM546.5 329.56h3v3h-3zM546.5 332.56h3v3h-3zM543.5 335.56h9v3h-9z"/></g>
 <rect class="rim" x="60" y="350" width="570" height="2"/>
 <rect class="trim" x="654" y="100" width="240" height="178"/><rect class="trim" x="652" y="102" width="244" height="174"/><rect class="tile" x="656" y="102" width="236" height="174"/><rect class="tile" x="654" y="104" width="240" height="170"/>
 <rect class="s1" x="670" y="118" width="12" height="16"/><rect class="s1" x="668" y="120" width="16" height="12"/>
@@ -64,5 +68,5 @@
 <rect class="s3" x="670" y="226" width="12" height="16"/><rect class="s3" x="668" y="228" width="16" height="12"/>
 <g aria-hidden="true"><path class="sh" d="M708 226h3v3h-3zM723 226h3v3h-3zM699 229h9v3h-9zM711 229h3v3h-3zM723 229h3v3h-3zM696 232h6v3h-6zM711 232h3v3h-3zM717 232h3v3h-3zM723 232h3v3h-3zM708 235h6v3h-6zM723 235h3v3h-3zM705 238h6v3h-6zM723 238h3v3h-3zM702 241h6v3h-6zM723 241h3v3h-3zM711 244h3v3h-3zM726 244h3v3h-3zM696 247h18v3h-18zM717 247h12v3h-12z"/><path class="t1" d="M699 226h9v3h-9zM720 226h3v3h-3zM696 229h3v3h-3zM708 229h3v3h-3zM717 229h6v3h-6zM708 232h3v3h-3zM720 232h3v3h-3zM705 235h3v3h-3zM720 235h3v3h-3zM702 238h3v3h-3zM720 238h3v3h-3zM699 241h3v3h-3zM720 241h3v3h-3zM696 244h15v3h-15zM717 244h9v3h-9z"/></g>
 <text class="t2" x="696" y="262" font-size="12">Gefunden von unserer Prüfkette</text>
-<text class="t2" x="28" y="398" font-size="11">Ohne die Fehler des aktuellen Hotfixes (eigener Changelog). Quelle: Fehlerliste des Projekts.</text>
+<text class="t2" x="28" y="398" font-size="11">Ohne Datum: ein Fund, für den die Fehlerliste keinen Monat nennt. Ohne die Fehler des aktuellen Hotfixes (eigener Changelog). Quelle: Fehlerliste des Projekts.</text>
 </svg>
