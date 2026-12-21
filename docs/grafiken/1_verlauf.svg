@@ -1,84 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" class="f" role="img" aria-label="Von der ersten Alpha bis zur fertigen Übersetzung">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 444" width="920" height="444" class="f" role="img" aria-label="Von der ersten Alpha bis zur fertigen Übersetzung" shape-rendering="crispEdges">
+<title>Von der ersten Alpha bis zur fertigen Übersetzung</title>
 <style>
-.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
-.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
-.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
-@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
-.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
-.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff}.rim{fill:#283048}.acc{fill:#8fb0e0}
+.t1{fill:#283048}.t2{fill:#5a6278}.sh{fill:#cfd6e4}
+.grid{fill:#e3e7ef}.gs{stroke:#e3e7ef}.tick{fill:#5a6278}
+.s1{fill:#2d6fd2}.s2{fill:#e86a2a}.s3{fill:#0f8a6e}
+.hi{fill:#ffffff;fill-opacity:.35}.gap{fill:#ffffff}
+.tile{fill:#f3f5f9}.trim{fill:#c3cde0}.weg{fill:#c3cde0}.zahl{fill:#ffffff}.zs{fill:#283048;fill-opacity:.35}
+@media (prefers-color-scheme: dark){
+.bg{fill:#1d2233}.rim{fill:#0b0e1a}.acc{fill:#3f5f96}
+.t1{fill:#eceff6}.t2{fill:#a3abbf}.sh{fill:#0b0e1a}
+.grid{fill:#333a52}.gs{stroke:#333a52}.tick{fill:#a3abbf}
+.s1{fill:#4a8ef0}.s2{fill:#ec7a3c}.s3{fill:#1fa996}
+.hi{fill:#ffffff;fill-opacity:.22}.gap{fill:#1d2233}
+.tile{fill:#262c40}.trim{fill:#3a4360}.weg{fill:#3a4360}.zahl{fill:#ffffff}.zs{fill:#0b0e1a;fill-opacity:.5}
+}
 </style>
-<rect class="bg" width="920" height="420" rx="12"/>
-<text class="t1" x="28" y="38" font-size="19" font-weight="600">Von der ersten Alpha bis zur fertigen Übersetzung</text>
-<text class="t2" x="28" y="60" font-size="13">1.434 Commits in 25 Wochen, 26 veröffentlichte Versionen. Im September ruhte GitHub, ab Oktober ging es fast täglich weiter.</text>
-<line class="grid" x1="60" x2="896" y1="320.0" y2="320.0" stroke-width="1"/>
-<text class="t2" x="52" y="324.0" font-size="11" text-anchor="end">0</text>
-<line class="grid" x1="60" x2="896" y1="264.0" y2="264.0" stroke-width="1"/>
-<text class="t2" x="52" y="268.0" font-size="11" text-anchor="end">75</text>
-<line class="grid" x1="60" x2="896" y1="208.0" y2="208.0" stroke-width="1"/>
-<text class="t2" x="52" y="212.0" font-size="11" text-anchor="end">150</text>
-<line class="grid" x1="60" x2="896" y1="152.0" y2="152.0" stroke-width="1"/>
-<text class="t2" x="52" y="156.0" font-size="11" text-anchor="end">225</text>
-<line class="grid" x1="60" x2="896" y1="96.0" y2="96.0" stroke-width="1"/>
-<text class="t2" x="52" y="100.0" font-size="11" text-anchor="end">300</text>
-<path class="s1" d="M61.0,320.0 V320.0 Q61.0,319.3 61.7,319.3 H91.7 Q92.4,319.3 92.4,320.0 V320.0 Z"><title>Woche ab 29.06.: 1 Commits</title></path>
-<text class="t2" x="60.0" y="338" font-size="12">Jun</text>
-<text class="t2" x="93.4" y="338" font-size="12">Jul</text>
-<path class="s1" d="M228.2,320.0 V301.6 Q228.2,297.6 232.2,297.6 H255.6 Q259.6,297.6 259.6,301.6 V320.0 Z"><title>Woche ab 03.08.: 30 Commits</title></path>
-<text class="t2" x="227.2" y="338" font-size="12">Aug</text>
-<path class="s1" d="M261.6,320.0 V192.6 Q261.6,188.6 265.6,188.6 H289.1 Q293.1,188.6 293.1,192.6 V320.0 Z"><title>Woche ab 10.08.: 176 Commits</title></path>
-<path class="s1" d="M295.1,320.0 V125.4 Q295.1,121.4 299.1,121.4 H322.5 Q326.5,121.4 326.5,125.4 V320.0 Z"><title>Woche ab 17.08.: 266 Commits</title></path>
-<path class="s1" d="M328.5,320.0 V318.8 Q328.5,314.8 332.5,314.8 H356.0 Q360.0,314.8 360.0,318.8 V320.0 Z"><title>Woche ab 24.08.: 7 Commits</title></path>
-<text class="t2" x="394.4" y="338" font-size="12">Sep</text>
-<path class="s1" d="M495.7,320.0 V285.9 Q495.7,281.9 499.7,281.9 H523.2 Q527.2,281.9 527.2,285.9 V320.0 Z"><title>Woche ab 28.09.: 51 Commits</title></path>
-<path class="s1" d="M529.2,320.0 V298.6 Q529.2,294.6 533.2,294.6 H556.6 Q560.6,294.6 560.6,298.6 V320.0 Z"><title>Woche ab 05.10.: 34 Commits</title></path>
-<text class="t2" x="528.2" y="338" font-size="12">Okt</text>
-<path class="s1" d="M562.6,320.0 V229.9 Q562.6,225.9 566.6,225.9 H590.0 Q594.0,225.9 594.0,229.9 V320.0 Z"><title>Woche ab 12.10.: 126 Commits</title></path>
-<path class="s1" d="M596.0,320.0 V303.1 Q596.0,299.1 600.0,299.1 H623.5 Q627.5,299.1 627.5,303.1 V320.0 Z"><title>Woche ab 19.10.: 28 Commits</title></path>
-<path class="s1" d="M629.5,320.0 V300.1 Q629.5,296.1 633.5,296.1 H656.9 Q660.9,296.1 660.9,300.1 V320.0 Z"><title>Woche ab 26.10.: 32 Commits</title></path>
-<path class="s1" d="M662.9,320.0 V292.6 Q662.9,288.6 666.9,288.6 H690.4 Q694.4,288.6 694.4,292.6 V320.0 Z"><title>Woche ab 02.11.: 42 Commits</title></path>
-<text class="t2" x="661.9" y="338" font-size="12">Nov</text>
-<path class="s1" d="M696.4,320.0 V244.9 Q696.4,240.9 700.4,240.9 H723.8 Q727.8,240.9 727.8,244.9 V320.0 Z"><title>Woche ab 09.11.: 106 Commits</title></path>
-<path class="s1" d="M729.8,320.0 V268.7 Q729.8,264.7 733.8,264.7 H757.2 Q761.2,264.7 761.2,268.7 V320.0 Z"><title>Woche ab 16.11.: 74 Commits</title></path>
-<path class="s1" d="M763.2,320.0 V196.3 Q763.2,192.3 767.2,192.3 H790.7 Q794.7,192.3 794.7,196.3 V320.0 Z"><title>Woche ab 23.11.: 171 Commits</title></path>
-<path class="s1" d="M796.7,320.0 V176.9 Q796.7,172.9 800.7,172.9 H824.1 Q828.1,172.9 828.1,176.9 V320.0 Z"><title>Woche ab 30.11.: 197 Commits</title></path>
-<path class="s1" d="M830.1,320.0 V258.3 Q830.1,254.3 834.1,254.3 H857.6 Q861.6,254.3 861.6,258.3 V320.0 Z"><title>Woche ab 07.12.: 88 Commits</title></path>
-<text class="t2" x="829.1" y="338" font-size="12">Dez</text>
-<path class="s1" d="M863.6,320.0 V320.0 Q863.6,316.3 867.3,316.3 H891.3 Q895.0,316.3 895.0,320.0 V320.0 Z"><title>Woche ab 14.12.: 5 Commits</title></path>
-<line class="rel" x1="251.1" x2="251.1" y1="344" y2="356" stroke-width="1.5"><title>v0.1-alpha (08.08.2026)</title></line>
-<line class="rel" x1="251.1" x2="251.1" y1="356" y2="361" stroke-width="1"/>
-<text class="t1" x="251.1" y="372" font-size="12" text-anchor="middle">erste Alpha</text>
-<line class="rel" x1="542.5" x2="542.5" y1="344" y2="356" stroke-width="1.5"><title>v0.1-beta (08.10.2026)</title></line>
-<line class="rel" x1="542.5" x2="542.5" y1="356" y2="361" stroke-width="1"/>
-<text class="t1" x="542.5" y="372" font-size="12" text-anchor="middle">erste Beta</text>
-<line class="rel" x1="556.8" x2="556.8" y1="344" y2="356" stroke-width="1.5"><title>v0.1.1 (11.10.2026)</title></line>
-<line class="rel" x1="556.8" x2="556.8" y1="344" y2="356" stroke-width="1.5"><title>v0.1.2 (11.10.2026)</title></line>
-<line class="rel" x1="561.6" x2="561.6" y1="344" y2="356" stroke-width="1.5"><title>v0.1.3 (12.10.2026)</title></line>
-<line class="rel" x1="585.5" x2="585.5" y1="344" y2="356" stroke-width="1.5"><title>v0.1.4 (17.10.2026)</title></line>
-<line class="rel" x1="590.3" x2="590.3" y1="344" y2="356" stroke-width="1.5"><title>v0.1.5 (18.10.2026)</title></line>
-<line class="rel" x1="595.0" x2="595.0" y1="344" y2="356" stroke-width="1.5"><title>v0.1.6 (19.10.2026)</title></line>
-<line class="rel" x1="618.9" x2="618.9" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7 (24.10.2026)</title></line>
-<line class="rel" x1="623.7" x2="623.7" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7.1 (25.10.2026)</title></line>
-<line class="rel" x1="623.7" x2="623.7" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7.2 (25.10.2026)</title></line>
-<line class="rel" x1="652.4" x2="652.4" y1="344" y2="356" stroke-width="1.5"><title>v0.1.7.3 (31.10.2026)</title></line>
-<line class="rel" x1="690.6" x2="690.6" y1="344" y2="356" stroke-width="1.5"><title>v0.1.8 (08.11.2026)</title></line>
-<line class="rel" x1="738.4" x2="738.4" y1="344" y2="356" stroke-width="1.5"><title>port-beta3b (18.11.2026)</title></line>
-<line class="rel" x1="752.7" x2="752.7" y1="344" y2="356" stroke-width="1.5"><title>v0.1.9 (21.11.2026)</title></line>
-<line class="rel" x1="771.8" x2="771.8" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0-beta.2 (25.11.2026)</title></line>
-<line class="rel" x1="771.8" x2="771.8" y1="344" y2="356" stroke-width="1.5"><title>v1.0.0 (25.11.2026)</title></line>
-<line class="rel" x1="771.8" x2="771.8" y1="356" y2="361" stroke-width="1"/>
-<text class="t1" x="775.8" y="372" font-size="12" text-anchor="end">Version 1.0</text>
-<line class="rel" x1="776.6" x2="776.6" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0-beta.3 (26.11.2026)</title></line>
-<line class="rel" x1="795.7" x2="795.7" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0-rc.1 (30.11.2026)</title></line>
-<line class="rel" x1="795.7" x2="795.7" y1="344" y2="356" stroke-width="1.5"><title>v1.0.1 (30.11.2026)</title></line>
-<line class="rel" x1="800.5" x2="800.5" y1="344" y2="356" stroke-width="1.5"><title>v1.0.2 (01.12.2026)</title></line>
-<line class="rel" x1="810.0" x2="810.0" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.0 (03.12.2026)</title></line>
-<line class="rel" x1="810.0" x2="810.0" y1="356" y2="377" stroke-width="1"/>
-<text class="t1" x="814.0" y="388" font-size="12" text-anchor="end">Linie 2.x: 2.0</text>
-<line class="rel" x1="810.0" x2="810.0" y1="344" y2="356" stroke-width="1.5"><title>port-v2.0.1 (03.12.2026)</title></line>
-<line class="rel" x1="810.0" x2="810.0" y1="344" y2="356" stroke-width="1.5"><title>v1.0.3 (03.12.2026)</title></line>
-<line class="rel" x1="833.9" x2="833.9" y1="344" y2="356" stroke-width="1.5"><title>port-v2.1.0 (08.12.2026)</title></line>
-<line class="rel" x1="833.9" x2="833.9" y1="344" y2="356" stroke-width="1.5"><title>v1.1.0 (08.12.2026)</title></line>
-<line class="rel" x1="833.9" x2="833.9" y1="356" y2="393" stroke-width="1"/>
-<text class="t1" x="837.9" y="404" font-size="12" text-anchor="end">1.1 + 2.1 final</text>
-<text class="t2" x="60" y="410" font-size="11">Striche unter den Monaten: jede veröffentlichte Version. Quelle: GitHub, Stand 15.12.2026.</text>
+<rect class="rim" x="4" y="0" width="912" height="444"/><rect class="rim" x="0" y="4" width="920" height="436"/><rect class="acc" x="8" y="4" width="904" height="436"/><rect class="acc" x="4" y="8" width="912" height="428"/><rect class="bg" x="12" y="8" width="896" height="428"/><rect class="bg" x="8" y="12" width="904" height="420"/>
+<g aria-hidden="true"><path class="sh" d="M622 18h3v3h-3zM628 18h3v3h-3zM619 21h12v3h-12zM31 24h3v3h-3zM43 24h3v3h-3zM109 24h3v3h-3zM214 24h3v3h-3zM283 24h3v3h-3zM292 24h3v3h-3zM319 24h3v3h-3zM367 24h3v3h-3zM385 24h3v3h-3zM493 24h3v3h-3zM535 24h3v3h-3zM547 24h3v3h-3zM619 24h3v3h-3zM631 24h3v3h-3zM637 24h3v3h-3zM727 24h3v3h-3zM31 27h3v3h-3zM43 27h3v3h-3zM109 27h3v3h-3zM214 27h3v3h-3zM274 27h9v3h-9zM286 27h3v3h-3zM292 27h3v3h-3zM319 27h3v3h-3zM367 27h3v3h-3zM382 27h6v3h-6zM487 27h9v3h-9zM535 27h3v3h-3zM544 27h6v3h-6zM619 27h3v3h-3zM631 27h3v3h-3zM637 27h3v3h-3zM727 27h3v3h-3zM31 30h3v3h-3zM43 30h3v3h-3zM58 30h3v3h-3zM76 30h3v3h-3zM109 30h3v3h-3zM124 30h3v3h-3zM133 30h3v3h-3zM142 30h3v3h-3zM169 30h3v3h-3zM178 30h3v3h-3zM187 30h3v3h-3zM205 30h3v3h-3zM220 30h3v3h-3zM235 30h3v3h-3zM253 30h3v3h-3zM274 30h3v3h-3zM286 30h3v3h-3zM292 30h3v3h-3zM310 30h3v3h-3zM328 30h3v3h-3zM346 30h3v3h-3zM376 30h3v3h-3zM385 30h3v3h-3zM403 30h3v3h-3zM433 30h3v3h-3zM439 30h3v3h-3zM451 30h3v3h-3zM457 30h3v3h-3zM466 30h3v3h-3zM493 30h3v3h-3zM508 30h3v3h-3zM517 30h3v3h-3zM526 30h3v3h-3zM541 30h3v3h-3zM547 30h3v3h-3zM565 30h3v3h-3zM580 30h3v3h-3zM598 30h3v3h-3zM619 30h3v3h-3zM631 30h3v3h-3zM646 30h3v3h-3zM664 30h3v3h-3zM673 30h3v3h-3zM682 30h3v3h-3zM700 30h3v3h-3zM715 30h3v3h-3zM733 30h3v3h-3zM751 30h3v3h-3zM757 30h3v3h-3zM769 30h3v3h-3zM784 30h3v3h-3zM805 30h3v3h-3zM31 33h3v3h-3zM43 33h3v3h-3zM49 33h9v3h-9zM61 33h3v3h-3zM67 33h9v3h-9zM79 33h3v3h-3zM97 33h9v3h-9zM109 33h3v3h-3zM115 33h9v3h-9zM127 33h3v3h-3zM136 33h9v3h-9zM160 33h9v3h-9zM172 33h3v3h-3zM181 33h9v3h-9zM193 33h18v3h-18zM214 33h9v3h-9zM226 33h9v3h-9zM238 33h3v3h-3zM244 33h9v3h-9zM256 33h3v3h-3zM286 33h3v3h-3zM292 33h3v3h-3zM301 33h9v3h-9zM313 33h3v3h-3zM319 33h9v3h-9zM331 33h3v3h-3zM337 33h9v3h-9zM349 33h3v3h-3zM367 33h9v3h-9zM379 33h3v3h-3zM385 33h3v3h-3zM391 33h15v3h-15zM418 33h9v3h-9zM430 33h6v3h-6zM439 33h3v3h-3zM451 33h3v3h-3zM460 33h9v3h-9zM481 33h3v3h-3zM487 33h9v3h-9zM499 33h9v3h-9zM511 33h3v3h-3zM520 33h12v3h-12zM535 33h9v3h-9zM547 33h3v3h-3zM553 33h9v3h-9zM565 33h3v3h-3zM571 33h9v3h-9zM583 33h3v3h-3zM589 33h9v3h-9zM601 33h3v3h-3zM619 33h3v3h-3zM631 33h3v3h-3zM637 33h9v3h-9zM649 33h3v3h-3zM655 33h9v3h-9zM667 33h3v3h-3zM676 33h9v3h-9zM688 33h15v3h-15zM706 33h9v3h-9zM718 33h6v3h-6zM727 33h18v3h-18zM748 33h6v3h-6zM757 33h3v3h-3zM769 33h3v3h-3zM775 33h9v3h-9zM787 33h3v3h-3zM793 33h9v3h-9zM805 33h3v3h-3zM28 36h3v3h-3zM34 36h3v3h-3zM40 36h6v3h-6zM49 36h3v3h-3zM61 36h3v3h-3zM67 36h3v3h-3zM79 36h3v3h-3zM97 36h3v3h-3zM109 36h3v3h-3zM127 36h3v3h-3zM133 36h6v3h-6zM172 36h3v3h-3zM178 36h6v3h-6zM190 36h3v3h-3zM202 36h3v3h-3zM214 36h3v3h-3zM238 36h3v3h-3zM244 36h3v3h-3zM256 36h3v3h-3zM274 36h9v3h-9zM286 36h3v3h-3zM292 36h3v3h-3zM301 36h3v3h-3zM313 36h3v3h-3zM319 36h3v3h-3zM331 36h3v3h-3zM349 36h3v3h-3zM367 36h3v3h-3zM379 36h3v3h-3zM385 36h6v3h-6zM400 36h3v3h-3zM427 36h6v3h-6zM439 36h3v3h-3zM451 36h3v3h-3zM457 36h6v3h-6zM487 36h3v3h-3zM511 36h3v3h-3zM517 36h6v3h-6zM535 36h3v3h-3zM547 36h3v3h-3zM553 36h3v3h-3zM565 36h3v3h-3zM583 36h3v3h-3zM589 36h3v3h-3zM601 36h3v3h-3zM619 36h3v3h-3zM631 36h3v3h-3zM637 36h3v3h-3zM649 36h3v3h-3zM667 36h3v3h-3zM673 36h6v3h-6zM685 36h3v3h-3zM697 36h3v3h-3zM718 36h3v3h-3zM727 36h3v3h-3zM745 36h6v3h-6zM757 36h3v3h-3zM769 36h3v3h-3zM775 36h3v3h-3zM787 36h3v3h-3zM793 36h3v3h-3zM805 36h3v3h-3zM34 39h3v3h-3zM40 39h3v3h-3zM49 39h3v3h-3zM61 39h3v3h-3zM67 39h3v3h-3zM79 39h3v3h-3zM97 39h3v3h-3zM109 39h3v3h-3zM115 39h15v3h-15zM133 39h3v3h-3zM160 39h15v3h-15zM178 39h3v3h-3zM193 39h9v3h-9zM205 39h3v3h-3zM214 39h3v3h-3zM226 39h15v3h-15zM244 39h3v3h-3zM256 39h3v3h-3zM274 39h3v3h-3zM286 39h3v3h-3zM292 39h3v3h-3zM301 39h3v3h-3zM313 39h3v3h-3zM319 39h3v3h-3zM331 39h3v3h-3zM337 39h9v3h-9zM349 39h3v3h-3zM367 39h3v3h-3zM379 39h3v3h-3zM385 39h3v3h-3zM391 39h9v3h-9zM403 39h3v3h-3zM424 39h6v3h-6zM439 39h3v3h-3zM451 39h3v3h-3zM457 39h3v3h-3zM487 39h3v3h-3zM499 39h15v3h-15zM517 39h3v3h-3zM535 39h3v3h-3zM547 39h3v3h-3zM553 39h3v3h-3zM565 39h3v3h-3zM571 39h15v3h-15zM589 39h3v3h-3zM601 39h3v3h-3zM619 39h3v3h-3zM631 39h3v3h-3zM637 39h3v3h-3zM649 39h3v3h-3zM655 39h15v3h-15zM673 39h3v3h-3zM688 39h9v3h-9zM700 39h3v3h-3zM706 39h15v3h-15zM727 39h3v3h-3zM742 39h6v3h-6zM757 39h3v3h-3zM769 39h3v3h-3zM775 39h3v3h-3zM787 39h3v3h-3zM793 39h3v3h-3zM805 39h3v3h-3zM31 42h3v3h-3zM37 42h6v3h-6zM46 42h3v3h-3zM58 42h6v3h-6zM67 42h3v3h-3zM79 42h3v3h-3zM94 42h3v3h-3zM109 42h6v3h-6zM124 42h3v3h-3zM133 42h3v3h-3zM157 42h3v3h-3zM169 42h3v3h-3zM178 42h3v3h-3zM202 42h6v3h-6zM211 42h3v3h-3zM220 42h6v3h-6zM235 42h3v3h-3zM244 42h3v3h-3zM256 42h3v3h-3zM274 42h3v3h-3zM286 42h6v3h-6zM295 42h3v3h-3zM310 42h6v3h-6zM319 42h3v3h-3zM331 42h6v3h-6zM349 42h3v3h-3zM376 42h6v3h-6zM385 42h3v3h-3zM400 42h6v3h-6zM433 42h6v3h-6zM451 42h3v3h-3zM457 42h3v3h-3zM487 42h3v3h-3zM496 42h3v3h-3zM508 42h3v3h-3zM517 42h3v3h-3zM532 42h3v3h-3zM541 42h3v3h-3zM547 42h6v3h-6zM565 42h6v3h-6zM580 42h3v3h-3zM589 42h3v3h-3zM601 42h3v3h-3zM616 42h3v3h-3zM628 42h6v3h-6zM646 42h9v3h-9zM664 42h3v3h-3zM673 42h3v3h-3zM697 42h9v3h-9zM715 42h3v3h-3zM724 42h3v3h-3zM733 42h3v3h-3zM751 42h6v3h-6zM769 42h3v3h-3zM775 42h3v3h-3zM787 42h6v3h-6zM805 42h3v3h-3zM34 45h6v3h-6zM49 45h12v3h-12zM64 45h6v3h-6zM76 45h6v3h-6zM97 45h15v3h-15zM115 45h12v3h-12zM130 45h6v3h-6zM160 45h12v3h-12zM175 45h6v3h-6zM190 45h15v3h-15zM214 45h9v3h-9zM226 45h12v3h-12zM241 45h6v3h-6zM253 45h6v3h-6zM271 45h6v3h-6zM283 45h6v3h-6zM292 45h6v3h-6zM301 45h12v3h-12zM316 45h6v3h-6zM328 45h6v3h-6zM337 45h15v3h-15zM364 45h15v3h-15zM382 45h21v3h-21zM418 45h18v3h-18zM439 45h21v3h-21zM484 45h6v3h-6zM499 45h12v3h-12zM514 45h6v3h-6zM535 45h15v3h-15zM553 45h9v3h-9zM565 45h3v3h-3zM571 45h12v3h-12zM586 45h6v3h-6zM598 45h6v3h-6zM619 45h12v3h-12zM634 45h15v3h-15zM655 45h12v3h-12zM670 45h6v3h-6zM685 45h15v3h-15zM706 45h12v3h-12zM727 45h27v3h-27zM757 45h21v3h-21zM784 45h6v3h-6zM793 45h9v3h-9zM805 45h3v3h-3zM301 48h3v3h-3zM562 48h6v3h-6zM802 48h6v3h-6zM298 51h6v3h-6zM553 51h12v3h-12zM793 51h12v3h-12z"/><path class="t1" d="M619 18h3v3h-3zM625 18h3v3h-3zM28 24h3v3h-3zM40 24h3v3h-3zM106 24h3v3h-3zM211 24h3v3h-3zM274 24h9v3h-9zM289 24h3v3h-3zM316 24h3v3h-3zM364 24h3v3h-3zM382 24h3v3h-3zM487 24h6v3h-6zM532 24h3v3h-3zM544 24h3v3h-3zM616 24h3v3h-3zM628 24h3v3h-3zM634 24h3v3h-3zM724 24h3v3h-3zM28 27h3v3h-3zM40 27h3v3h-3zM106 27h3v3h-3zM211 27h3v3h-3zM271 27h3v3h-3zM283 27h3v3h-3zM289 27h3v3h-3zM316 27h3v3h-3zM364 27h3v3h-3zM484 27h3v3h-3zM532 27h3v3h-3zM616 27h3v3h-3zM628 27h3v3h-3zM634 27h3v3h-3zM724 27h3v3h-3zM28 30h3v3h-3zM40 30h3v3h-3zM49 30h9v3h-9zM64 30h12v3h-12zM97 30h12v3h-12zM115 30h9v3h-9zM130 30h3v3h-3zM136 30h6v3h-6zM160 30h9v3h-9zM175 30h3v3h-3zM181 30h6v3h-6zM193 30h12v3h-12zM208 30h12v3h-12zM226 30h9v3h-9zM241 30h12v3h-12zM271 30h3v3h-3zM283 30h3v3h-3zM289 30h3v3h-3zM298 30h12v3h-12zM316 30h12v3h-12zM337 30h9v3h-9zM364 30h12v3h-12zM382 30h3v3h-3zM391 30h12v3h-12zM418 30h15v3h-15zM436 30h3v3h-3zM448 30h3v3h-3zM454 30h3v3h-3zM460 30h6v3h-6zM481 30h12v3h-12zM499 30h9v3h-9zM514 30h3v3h-3zM520 30h6v3h-6zM529 30h12v3h-12zM544 30h3v3h-3zM553 30h12v3h-12zM571 30h9v3h-9zM586 30h12v3h-12zM616 30h3v3h-3zM628 30h3v3h-3zM634 30h12v3h-12zM655 30h9v3h-9zM670 30h3v3h-3zM676 30h6v3h-6zM688 30h12v3h-12zM706 30h9v3h-9zM721 30h12v3h-12zM736 30h15v3h-15zM754 30h3v3h-3zM766 30h3v3h-3zM772 30h12v3h-12zM793 30h12v3h-12zM28 33h3v3h-3zM40 33h3v3h-3zM46 33h3v3h-3zM58 33h3v3h-3zM64 33h3v3h-3zM76 33h3v3h-3zM94 33h3v3h-3zM106 33h3v3h-3zM112 33h3v3h-3zM124 33h3v3h-3zM130 33h6v3h-6zM157 33h3v3h-3zM169 33h3v3h-3zM175 33h6v3h-6zM190 33h3v3h-3zM211 33h3v3h-3zM223 33h3v3h-3zM235 33h3v3h-3zM241 33h3v3h-3zM253 33h3v3h-3zM271 33h15v3h-15zM289 33h3v3h-3zM298 33h3v3h-3zM310 33h3v3h-3zM316 33h3v3h-3zM328 33h3v3h-3zM346 33h3v3h-3zM364 33h3v3h-3zM376 33h3v3h-3zM382 33h3v3h-3zM388 33h3v3h-3zM427 33h3v3h-3zM436 33h3v3h-3zM448 33h3v3h-3zM454 33h6v3h-6zM484 33h3v3h-3zM496 33h3v3h-3zM508 33h3v3h-3zM514 33h6v3h-6zM532 33h3v3h-3zM544 33h3v3h-3zM550 33h3v3h-3zM562 33h3v3h-3zM568 33h3v3h-3zM580 33h3v3h-3zM586 33h3v3h-3zM598 33h3v3h-3zM616 33h3v3h-3zM628 33h3v3h-3zM634 33h3v3h-3zM646 33h3v3h-3zM652 33h3v3h-3zM664 33h3v3h-3zM670 33h6v3h-6zM685 33h3v3h-3zM703 33h3v3h-3zM715 33h3v3h-3zM724 33h3v3h-3zM745 33h3v3h-3zM754 33h3v3h-3zM766 33h3v3h-3zM772 33h3v3h-3zM784 33h3v3h-3zM790 33h3v3h-3zM802 33h3v3h-3zM31 36h3v3h-3zM37 36h3v3h-3zM46 36h3v3h-3zM58 36h3v3h-3zM64 36h3v3h-3zM76 36h3v3h-3zM94 36h3v3h-3zM106 36h3v3h-3zM112 36h15v3h-15zM130 36h3v3h-3zM157 36h15v3h-15zM175 36h3v3h-3zM193 36h9v3h-9zM211 36h3v3h-3zM223 36h15v3h-15zM241 36h3v3h-3zM253 36h3v3h-3zM271 36h3v3h-3zM283 36h3v3h-3zM289 36h3v3h-3zM298 36h3v3h-3zM310 36h3v3h-3zM316 36h3v3h-3zM328 36h3v3h-3zM337 36h12v3h-12zM364 36h3v3h-3zM376 36h3v3h-3zM382 36h3v3h-3zM391 36h9v3h-9zM424 36h3v3h-3zM436 36h3v3h-3zM448 36h3v3h-3zM454 36h3v3h-3zM484 36h3v3h-3zM496 36h15v3h-15zM514 36h3v3h-3zM532 36h3v3h-3zM544 36h3v3h-3zM550 36h3v3h-3zM562 36h3v3h-3zM568 36h15v3h-15zM586 36h3v3h-3zM598 36h3v3h-3zM616 36h3v3h-3zM628 36h3v3h-3zM634 36h3v3h-3zM646 36h3v3h-3zM652 36h15v3h-15zM670 36h3v3h-3zM688 36h9v3h-9zM703 36h15v3h-15zM724 36h3v3h-3zM742 36h3v3h-3zM754 36h3v3h-3zM766 36h3v3h-3zM772 36h3v3h-3zM784 36h3v3h-3zM790 36h3v3h-3zM802 36h3v3h-3zM31 39h3v3h-3zM37 39h3v3h-3zM46 39h3v3h-3zM58 39h3v3h-3zM64 39h3v3h-3zM76 39h3v3h-3zM94 39h3v3h-3zM106 39h3v3h-3zM112 39h3v3h-3zM130 39h3v3h-3zM157 39h3v3h-3zM175 39h3v3h-3zM202 39h3v3h-3zM211 39h3v3h-3zM223 39h3v3h-3zM241 39h3v3h-3zM253 39h3v3h-3zM271 39h3v3h-3zM283 39h3v3h-3zM289 39h3v3h-3zM298 39h3v3h-3zM310 39h3v3h-3zM316 39h3v3h-3zM328 39h3v3h-3zM334 39h3v3h-3zM346 39h3v3h-3zM364 39h3v3h-3zM376 39h3v3h-3zM382 39h3v3h-3zM400 39h3v3h-3zM421 39h3v3h-3zM436 39h3v3h-3zM448 39h3v3h-3zM454 39h3v3h-3zM484 39h3v3h-3zM496 39h3v3h-3zM514 39h3v3h-3zM532 39h3v3h-3zM544 39h3v3h-3zM550 39h3v3h-3zM562 39h3v3h-3zM568 39h3v3h-3zM586 39h3v3h-3zM598 39h3v3h-3zM616 39h3v3h-3zM628 39h3v3h-3zM634 39h3v3h-3zM646 39h3v3h-3zM652 39h3v3h-3zM670 39h3v3h-3zM697 39h3v3h-3zM703 39h3v3h-3zM724 39h3v3h-3zM739 39h3v3h-3zM754 39h3v3h-3zM766 39h3v3h-3zM772 39h3v3h-3zM784 39h3v3h-3zM790 39h3v3h-3zM802 39h3v3h-3zM34 42h3v3h-3zM49 42h9v3h-9zM64 42h3v3h-3zM76 42h3v3h-3zM97 42h12v3h-12zM115 42h9v3h-9zM130 42h3v3h-3zM160 42h9v3h-9zM175 42h3v3h-3zM190 42h12v3h-12zM214 42h6v3h-6zM226 42h9v3h-9zM241 42h3v3h-3zM253 42h3v3h-3zM271 42h3v3h-3zM283 42h3v3h-3zM292 42h3v3h-3zM298 42h12v3h-12zM316 42h3v3h-3zM328 42h3v3h-3zM337 42h12v3h-12zM364 42h12v3h-12zM382 42h3v3h-3zM388 42h12v3h-12zM418 42h15v3h-15zM439 42h12v3h-12zM454 42h3v3h-3zM484 42h3v3h-3zM499 42h9v3h-9zM514 42h3v3h-3zM535 42h6v3h-6zM544 42h3v3h-3zM553 42h12v3h-12zM571 42h9v3h-9zM586 42h3v3h-3zM598 42h3v3h-3zM619 42h9v3h-9zM634 42h12v3h-12zM655 42h9v3h-9zM670 42h3v3h-3zM685 42h12v3h-12zM706 42h9v3h-9zM727 42h6v3h-6zM736 42h15v3h-15zM757 42h12v3h-12zM772 42h3v3h-3zM784 42h3v3h-3zM793 42h12v3h-12zM298 45h3v3h-3zM562 45h3v3h-3zM802 45h3v3h-3zM298 48h3v3h-3zM553 48h9v3h-9zM793 48h9v3h-9z"/></g><text class="t2" x="28" y="74" font-size="13">1.434 Commits in 25 Wochen, 26 veröffentlichte Versionen. Im September ruhte GitHub, ab Oktober ging es fast täglich weiter.</text>
+<rect class="grid" x="60" y="330" width="836" height="1"/>
+<text class="t2" x="52" y="334" font-size="11" text-anchor="end">0</text>
+<rect class="grid" x="60" y="274" width="836" height="1"/>
+<text class="t2" x="52" y="278" font-size="11" text-anchor="end">75</text>
+<rect class="grid" x="60" y="218" width="836" height="1"/>
+<text class="t2" x="52" y="222" font-size="11" text-anchor="end">150</text>
+<rect class="grid" x="60" y="162" width="836" height="1"/>
+<text class="t2" x="52" y="166" font-size="11" text-anchor="end">225</text>
+<rect class="grid" x="60" y="106" width="836" height="1"/>
+<text class="t2" x="52" y="110" font-size="11" text-anchor="end">300</text>
+<rect class="s1" x="61" y="328" width="31" height="2"><title>Woche ab 29.06.: 1 Commits</title></rect>
+<rect class="s1" x="228" y="307.6" width="32" height="22.4"><title>Woche ab 03.08.: 30 Commits</title></rect><rect class="hi" x="228" y="307.6" width="32" height="2"/>
+<rect class="s1" x="262" y="198.59" width="31" height="131.41"><title>Woche ab 10.08.: 176 Commits</title></rect><rect class="hi" x="262" y="198.59" width="31" height="2"/>
+<rect class="s1" x="295" y="131.39" width="31" height="198.61"><title>Woche ab 17.08.: 266 Commits</title></rect><rect class="hi" x="295" y="131.39" width="31" height="2"/>
+<rect class="s1" x="328" y="324.77" width="32" height="5.23"><title>Woche ab 24.08.: 7 Commits</title></rect>
+<rect class="s1" x="496" y="291.92" width="31" height="38.08"><title>Woche ab 28.09.: 51 Commits</title></rect><rect class="hi" x="496" y="291.92" width="31" height="2"/>
+<rect class="s1" x="529" y="304.61" width="32" height="25.39"><title>Woche ab 05.10.: 34 Commits</title></rect><rect class="hi" x="529" y="304.61" width="32" height="2"/>
+<rect class="s1" x="563" y="235.92" width="31" height="94.08"><title>Woche ab 12.10.: 126 Commits</title></rect><rect class="hi" x="563" y="235.92" width="31" height="2"/>
+<rect class="s1" x="596" y="309.09" width="32" height="20.91"><title>Woche ab 19.10.: 28 Commits</title></rect><rect class="hi" x="596" y="309.09" width="32" height="2"/>
+<rect class="s1" x="630" y="306.11" width="31" height="23.89"><title>Woche ab 26.10.: 32 Commits</title></rect><rect class="hi" x="630" y="306.11" width="31" height="2"/>
+<rect class="s1" x="663" y="298.64" width="31" height="31.36"><title>Woche ab 02.11.: 42 Commits</title></rect><rect class="hi" x="663" y="298.64" width="31" height="2"/>
+<rect class="s1" x="696" y="250.85" width="32" height="79.15"><title>Woche ab 09.11.: 106 Commits</title></rect><rect class="hi" x="696" y="250.85" width="32" height="2"/>
+<rect class="s1" x="730" y="274.75" width="31" height="55.25"><title>Woche ab 16.11.: 74 Commits</title></rect><rect class="hi" x="730" y="274.75" width="31" height="2"/>
+<rect class="s1" x="763" y="202.32" width="32" height="127.68"><title>Woche ab 23.11.: 171 Commits</title></rect><rect class="hi" x="763" y="202.32" width="32" height="2"/>
+<rect class="s1" x="797" y="182.91" width="31" height="147.09"><title>Woche ab 30.11.: 197 Commits</title></rect><rect class="hi" x="797" y="182.91" width="31" height="2"/>
+<rect class="s1" x="830" y="264.29" width="32" height="65.71"><title>Woche ab 07.12.: 88 Commits</title></rect><rect class="hi" x="830" y="264.29" width="32" height="2"/>
+<rect class="s1" x="864" y="326.27" width="31" height="3.73"><title>Woche ab 14.12.: 5 Commits</title></rect>
+<rect class="rim" x="60" y="330" width="836" height="2"/>
+<text class="t2" x="60" y="348" font-size="12">Jun</text>
+<text class="t2" x="93.4" y="348" font-size="12">Jul</text>
+<text class="t2" x="227.2" y="348" font-size="12">Aug</text>
+<text class="t2" x="394.4" y="348" font-size="12">Sep</text>
+<text class="t2" x="528.2" y="348" font-size="12">Okt</text>
+<text class="t2" x="661.9" y="348" font-size="12">Nov</text>
+<text class="t2" x="829.1" y="348" font-size="12">Dez</text>
+<rect class="tick" x="250" y="354" width="2" height="12"><title>v0.1-alpha (08.08.2026)</title></rect>
+<rect class="tick" x="541" y="354" width="2" height="12"><title>v0.1-beta (08.10.2026)</title></rect>
+<rect class="tick" x="556" y="354" width="2" height="12"><title>v0.1.1 (11.10.2026)</title></rect>
+<rect class="tick" x="556" y="354" width="2" height="12"><title>v0.1.2 (11.10.2026)</title></rect>
+<rect class="tick" x="561" y="354" width="2" height="12"><title>v0.1.3 (12.10.2026)</title></rect>
+<rect class="tick" x="585" y="354" width="2" height="12"><title>v0.1.4 (17.10.2026)</title></rect>
+<rect class="tick" x="589" y="354" width="2" height="12"><title>v0.1.5 (18.10.2026)</title></rect>
+<rect class="tick" x="594" y="354" width="2" height="12"><title>v0.1.6 (19.10.2026)</title></rect>
+<rect class="tick" x="618" y="354" width="2" height="12"><title>v0.1.7 (24.10.2026)</title></rect>
+<rect class="tick" x="623" y="354" width="2" height="12"><title>v0.1.7.1 (25.10.2026)</title></rect>
+<rect class="tick" x="623" y="354" width="2" height="12"><title>v0.1.7.2 (25.10.2026)</title></rect>
+<rect class="tick" x="651" y="354" width="2" height="12"><title>v0.1.7.3 (31.10.2026)</title></rect>
+<rect class="tick" x="690" y="354" width="2" height="12"><title>v0.1.8 (08.11.2026)</title></rect>
+<rect class="tick" x="737" y="354" width="2" height="12"><title>port-beta3b (18.11.2026)</title></rect>
+<rect class="tick" x="752" y="354" width="2" height="12"><title>v0.1.9 (21.11.2026)</title></rect>
+<rect class="tick" x="771" y="354" width="2" height="12"><title>port-v2.0.0-beta.2 (25.11.2026)</title></rect>
+<rect class="tick" x="771" y="354" width="2" height="12"><title>v1.0.0 (25.11.2026)</title></rect>
+<rect class="tick" x="776" y="354" width="2" height="12"><title>port-v2.0.0-beta.3 (26.11.2026)</title></rect>
+<rect class="tick" x="795" y="354" width="2" height="12"><title>port-v2.0.0-rc.1 (30.11.2026)</title></rect>
+<rect class="tick" x="795" y="354" width="2" height="12"><title>v1.0.1 (30.11.2026)</title></rect>
+<rect class="tick" x="799" y="354" width="2" height="12"><title>v1.0.2 (01.12.2026)</title></rect>
+<rect class="tick" x="809" y="354" width="2" height="12"><title>port-v2.0.0 (03.12.2026)</title></rect>
+<rect class="tick" x="809" y="354" width="2" height="12"><title>port-v2.0.1 (03.12.2026)</title></rect>
+<rect class="tick" x="809" y="354" width="2" height="12"><title>v1.0.3 (03.12.2026)</title></rect>
+<rect class="tick" x="833" y="354" width="2" height="12"><title>port-v2.1.0 (08.12.2026)</title></rect>
+<rect class="tick" x="833" y="354" width="2" height="12"><title>v1.1.0 (08.12.2026)</title></rect>
+<rect class="tick" x="251" y="366" width="1" height="5"/>
+<rect class="tick" x="249" y="369" width="4" height="4"/>
+<text class="t1" x="251.1" y="384" font-size="12" text-anchor="middle" font-weight="600">erste Alpha</text>
+<rect class="tick" x="542" y="366" width="1" height="5"/>
+<rect class="tick" x="540" y="369" width="4" height="4"/>
+<text class="t1" x="542.5" y="384" font-size="12" text-anchor="middle" font-weight="600">erste Beta</text>
+<rect class="tick" x="772" y="366" width="1" height="5"/>
+<rect class="tick" x="770" y="369" width="4" height="4"/>
+<text class="t1" x="769.8" y="384" font-size="12" text-anchor="end" font-weight="600">Version 1.0</text>
+<rect class="tick" x="810" y="366" width="1" height="21"/>
+<rect class="tick" x="808" y="385" width="4" height="4"/>
+<text class="t1" x="808" y="400" font-size="12" text-anchor="end" font-weight="600">Linie 2.x: 2.0</text>
+<rect class="tick" x="834" y="366" width="1" height="37"/>
+<rect class="tick" x="832" y="401" width="4" height="4"/>
+<text class="t1" x="831.9" y="416" font-size="12" text-anchor="end" font-weight="600">1.1 + 2.1 final</text>
+<text class="t2" x="28" y="428" font-size="11">Striche unter den Monaten: jede veröffentlichte Version. Quelle: GitHub, Stand 15.12.2026.</text>
 </svg>

@@ -1,55 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" class="f" role="img" aria-label="Wer hat die Fehler gefunden?">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" class="f" role="img" aria-label="Wer hat die Fehler gefunden?" shape-rendering="crispEdges">
+<title>Wer hat die Fehler gefunden?</title>
 <style>
-.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e6e6e6}
-.s1{fill:#257de0}.s2{fill:#f47230}.s3{fill:#00b894}.rel{stroke:#666666}.gap{stroke:#ffffff}
-.kachel{fill:#f6f6f6;stroke:#e2e2e2}.pfeil{stroke:#9c9c9c}
-@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#333333}
-.s1{fill:#338ced}.s2{fill:#e76624}.s3{fill:#00a888}.rel{stroke:#9c9c9c}.gap{stroke:#191919}
-.kachel{fill:#202020;stroke:#333333}.pfeil{stroke:#666666}}
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff}.rim{fill:#283048}.acc{fill:#8fb0e0}
+.t1{fill:#283048}.t2{fill:#5a6278}.sh{fill:#cfd6e4}
+.grid{fill:#e3e7ef}.gs{stroke:#e3e7ef}.tick{fill:#5a6278}
+.s1{fill:#2d6fd2}.s2{fill:#e86a2a}.s3{fill:#0f8a6e}
+.hi{fill:#ffffff;fill-opacity:.35}.gap{fill:#ffffff}
+.tile{fill:#f3f5f9}.trim{fill:#c3cde0}.weg{fill:#c3cde0}.zahl{fill:#ffffff}.zs{fill:#283048;fill-opacity:.35}
+@media (prefers-color-scheme: dark){
+.bg{fill:#1d2233}.rim{fill:#0b0e1a}.acc{fill:#3f5f96}
+.t1{fill:#eceff6}.t2{fill:#a3abbf}.sh{fill:#0b0e1a}
+.grid{fill:#333a52}.gs{stroke:#333a52}.tick{fill:#a3abbf}
+.s1{fill:#4a8ef0}.s2{fill:#ec7a3c}.s3{fill:#1fa996}
+.hi{fill:#ffffff;fill-opacity:.22}.gap{fill:#1d2233}
+.tile{fill:#262c40}.trim{fill:#3a4360}.weg{fill:#3a4360}.zahl{fill:#ffffff}.zs{fill:#0b0e1a;fill-opacity:.5}
+}
 </style>
-<rect class="bg" width="920" height="400" rx="12"/>
-<text class="t1" x="28" y="38" font-size="19" font-weight="600">Wer hat die Fehler gefunden?</text>
-<text class="t2" x="28" y="60" font-size="13">94 behobene Fehler: 41 % aus der Community, 36 % von Nevio beim Spielen, 22 % von unseren eigenen Prüfungen.</text>
-<line class="grid" x1="60" x2="630" y1="340.0" y2="340.0" stroke-width="1"/>
-<text class="t2" x="52" y="344.0" font-size="11" text-anchor="end">0</text>
-<line class="grid" x1="60" x2="630" y1="279.0" y2="279.0" stroke-width="1"/>
-<text class="t2" x="52" y="283.0" font-size="11" text-anchor="end">25</text>
-<line class="grid" x1="60" x2="630" y1="218.0" y2="218.0" stroke-width="1"/>
-<text class="t2" x="52" y="222.0" font-size="11" text-anchor="end">50</text>
-<line class="grid" x1="60" x2="630" y1="157.0" y2="157.0" stroke-width="1"/>
-<text class="t2" x="52" y="161.0" font-size="11" text-anchor="end">75</text>
-<line class="grid" x1="60" x2="630" y1="96.0" y2="96.0" stroke-width="1"/>
-<text class="t2" x="52" y="100.0" font-size="11" text-anchor="end">100</text>
-<path class="s1" d="M98.0,340.0 V247.3 Q98.0,247.3 98.0,247.3 H212.0 Q212.0,247.3 212.0,247.3 V340.0 Z"><title>Okt: 38 × Community</title></path>
-<line class="gap" x1="98.0" x2="212.0" y1="247.3" y2="247.3" stroke-width="2"/>
-<path class="s2" d="M98.0,247.3 V188.7 Q98.0,188.7 98.0,188.7 H212.0 Q212.0,188.7 212.0,188.7 V247.3 Z"><title>Okt: 24 × Nevio-Test</title></path>
-<line class="gap" x1="98.0" x2="212.0" y1="188.7" y2="188.7" stroke-width="2"/>
-<path class="s3" d="M98.0,188.7 V153.7 Q98.0,149.7 102.0,149.7 H208.0 Q212.0,149.7 212.0,153.7 V188.7 Z"><title>Okt: 16 × Prüfkette</title></path>
-<line class="gap" x1="98.0" x2="212.0" y1="149.7" y2="149.7" stroke-width="2"/>
-<text class="t2" x="155.0" y="360" font-size="13" text-anchor="middle">Okt</text>
-<text class="t1" x="155.0" y="141.7" font-size="13" font-weight="600" text-anchor="middle">78</text>
-<path class="s1" d="M288.0,340.0 V337.6 Q288.0,337.6 288.0,337.6 H402.0 Q402.0,337.6 402.0,337.6 V340.0 Z"><title>Nov: 1 × Community</title></path>
-<line class="gap" x1="288.0" x2="402.0" y1="337.6" y2="337.6" stroke-width="2"/>
-<path class="s2" d="M288.0,337.6 V335.1 Q288.0,335.1 288.0,335.1 H402.0 Q402.0,335.1 402.0,335.1 V337.6 Z"><title>Nov: 1 × Nevio-Test</title></path>
-<line class="gap" x1="288.0" x2="402.0" y1="335.1" y2="335.1" stroke-width="2"/>
-<path class="s3" d="M288.0,335.1 V329.4 Q288.0,325.4 292.0,325.4 H398.0 Q402.0,325.4 402.0,329.4 V335.1 Z"><title>Nov: 4 × Prüfkette</title></path>
-<line class="gap" x1="288.0" x2="402.0" y1="325.4" y2="325.4" stroke-width="2"/>
-<text class="t2" x="345.0" y="360" font-size="13" text-anchor="middle">Nov</text>
-<text class="t1" x="345.0" y="317.4" font-size="13" font-weight="600" text-anchor="middle">6</text>
-<path class="s2" d="M478.0,340.0 V320.5 Q478.0,320.5 478.0,320.5 H592.0 Q592.0,320.5 592.0,320.5 V340.0 Z"><title>Dez: 8 × Nevio-Test</title></path>
-<line class="gap" x1="478.0" x2="592.0" y1="320.5" y2="320.5" stroke-width="2"/>
-<path class="s3" d="M478.0,320.5 V320.5 Q478.0,318.0 480.4,318.0 H589.6 Q592.0,318.0 592.0,320.5 V320.5 Z"><title>Dez: 1 × Prüfkette</title></path>
-<line class="gap" x1="478.0" x2="592.0" y1="318.0" y2="318.0" stroke-width="2"/>
-<text class="t2" x="535.0" y="360" font-size="13" text-anchor="middle">Dez</text>
-<text class="t1" x="535.0" y="310.0" font-size="13" font-weight="600" text-anchor="middle">9</text>
-<rect class="s1" x="660" y="106" width="14" height="14" rx="3"/>
-<text class="t1" x="682" y="118" font-size="14" font-weight="600">39</text>
-<text class="t2" x="682" y="136" font-size="12">Gemeldet aus der Community</text>
-<rect class="s2" x="660" y="162" width="14" height="14" rx="3"/>
-<text class="t1" x="682" y="174" font-size="14" font-weight="600">34</text>
-<text class="t2" x="682" y="192" font-size="12">Von Nevio beim Spielen gefunden</text>
-<rect class="s3" x="660" y="218" width="14" height="14" rx="3"/>
-<text class="t1" x="682" y="230" font-size="14" font-weight="600">21</text>
-<text class="t2" x="682" y="248" font-size="12">Gefunden von unserer Prüfkette</text>
-<text class="t2" x="60" y="392" font-size="11">Ohne die Fehler des aktuellen Hotfixes (eigener Changelog). Quelle: Fehlerliste des Projekts.</text>
+<rect class="rim" x="4" y="0" width="912" height="410"/><rect class="rim" x="0" y="4" width="920" height="402"/><rect class="acc" x="8" y="4" width="904" height="402"/><rect class="acc" x="4" y="8" width="912" height="394"/><rect class="bg" x="12" y="8" width="896" height="394"/><rect class="bg" x="8" y="12" width="904" height="386"/>
+<g aria-hidden="true"><path class="sh" d="M31 24h3v3h-3zM43 24h3v3h-3zM94 24h3v3h-3zM133 24h3v3h-3zM169 24h3v3h-3zM175 24h3v3h-3zM223 24h3v3h-3zM247 24h3v3h-3zM265 24h3v3h-3zM364 24h3v3h-3zM418 24h3v3h-3zM469 24h3v3h-3zM31 27h3v3h-3zM43 27h3v3h-3zM94 27h3v3h-3zM133 27h3v3h-3zM169 27h9v3h-9zM211 27h15v3h-15zM247 27h3v3h-3zM265 27h3v3h-3zM358 27h9v3h-9zM418 27h3v3h-3zM460 27h9v3h-9zM472 27h3v3h-3zM31 30h3v3h-3zM43 30h3v3h-3zM58 30h3v3h-3zM67 30h3v3h-3zM76 30h3v3h-3zM103 30h3v3h-3zM121 30h3v3h-3zM139 30h3v3h-3zM169 30h3v3h-3zM175 30h3v3h-3zM190 30h3v3h-3zM211 30h3v3h-3zM238 30h3v3h-3zM256 30h3v3h-3zM265 30h3v3h-3zM283 30h3v3h-3zM292 30h3v3h-3zM301 30h3v3h-3zM331 30h3v3h-3zM346 30h3v3h-3zM364 30h3v3h-3zM370 30h3v3h-3zM382 30h3v3h-3zM397 30h3v3h-3zM418 30h3v3h-3zM433 30h3v3h-3zM451 30h3v3h-3zM457 30h6v3h-6zM472 30h3v3h-3zM31 33h3v3h-3zM37 33h3v3h-3zM43 33h3v3h-3zM49 33h9v3h-9zM61 33h3v3h-3zM70 33h9v3h-9zM94 33h9v3h-9zM106 33h3v3h-3zM112 33h9v3h-9zM124 33h6v3h-6zM133 33h9v3h-9zM157 33h9v3h-9zM169 33h3v3h-3zM175 33h3v3h-3zM181 33h9v3h-9zM193 33h3v3h-3zM220 33h3v3h-3zM229 33h9v3h-9zM241 33h3v3h-3zM247 33h9v3h-9zM259 33h3v3h-3zM265 33h3v3h-3zM274 33h9v3h-9zM286 33h3v3h-3zM295 33h9v3h-9zM319 33h9v3h-9zM331 33h3v3h-3zM337 33h9v3h-9zM349 33h6v3h-6zM358 33h9v3h-9zM370 33h3v3h-3zM382 33h3v3h-3zM388 33h9v3h-9zM400 33h3v3h-3zM406 33h9v3h-9zM418 33h3v3h-3zM424 33h9v3h-9zM436 33h3v3h-3zM442 33h9v3h-9zM454 33h3v3h-3zM469 33h6v3h-6zM31 36h3v3h-3zM37 36h3v3h-3zM43 36h3v3h-3zM61 36h3v3h-3zM67 36h6v3h-6zM94 36h3v3h-3zM106 36h3v3h-3zM124 36h3v3h-3zM133 36h3v3h-3zM157 36h3v3h-3zM169 36h3v3h-3zM175 36h3v3h-3zM193 36h3v3h-3zM211 36h12v3h-12zM241 36h3v3h-3zM247 36h3v3h-3zM259 36h3v3h-3zM265 36h3v3h-3zM286 36h3v3h-3zM292 36h6v3h-6zM319 36h3v3h-3zM331 36h3v3h-3zM349 36h3v3h-3zM358 36h3v3h-3zM370 36h3v3h-3zM382 36h3v3h-3zM388 36h3v3h-3zM400 36h3v3h-3zM406 36h3v3h-3zM418 36h3v3h-3zM436 36h3v3h-3zM442 36h3v3h-3zM454 36h3v3h-3zM466 36h6v3h-6zM34 39h3v3h-3zM43 39h3v3h-3zM49 39h15v3h-15zM67 39h3v3h-3zM94 39h3v3h-3zM106 39h3v3h-3zM112 39h9v3h-9zM124 39h3v3h-3zM133 39h3v3h-3zM157 39h3v3h-3zM169 39h3v3h-3zM175 39h3v3h-3zM181 39h15v3h-15zM211 39h3v3h-3zM229 39h15v3h-15zM247 39h3v3h-3zM259 39h3v3h-3zM265 39h3v3h-3zM274 39h15v3h-15zM292 39h3v3h-3zM319 39h3v3h-3zM331 39h3v3h-3zM337 39h15v3h-15zM358 39h3v3h-3zM370 39h3v3h-3zM382 39h3v3h-3zM388 39h3v3h-3zM400 39h3v3h-3zM406 39h3v3h-3zM418 39h3v3h-3zM424 39h15v3h-15zM442 39h3v3h-3zM454 39h3v3h-3zM463 39h6v3h-6zM31 42h9v3h-9zM43 42h6v3h-6zM58 42h3v3h-3zM67 42h3v3h-3zM94 42h3v3h-3zM106 42h6v3h-6zM124 42h3v3h-3zM130 42h3v3h-3zM139 42h3v3h-3zM154 42h3v3h-3zM169 42h3v3h-3zM175 42h6v3h-6zM190 42h3v3h-3zM211 42h3v3h-3zM226 42h3v3h-3zM238 42h3v3h-3zM247 42h3v3h-3zM259 42h6v3h-6zM268 42h6v3h-6zM283 42h3v3h-3zM292 42h3v3h-3zM316 42h3v3h-3zM331 42h6v3h-6zM346 42h3v3h-3zM358 42h3v3h-3zM367 42h3v3h-3zM382 42h3v3h-3zM388 42h3v3h-3zM400 42h6v3h-6zM418 42h6v3h-6zM433 42h3v3h-3zM442 42h3v3h-3zM454 42h3v3h-3zM466 42h3v3h-3zM28 45h6v3h-6zM40 45h6v3h-6zM49 45h12v3h-12zM64 45h6v3h-6zM91 45h6v3h-6zM103 45h6v3h-6zM112 45h15v3h-15zM133 45h9v3h-9zM157 45h21v3h-21zM181 45h12v3h-12zM208 45h6v3h-6zM229 45h12v3h-12zM244 45h6v3h-6zM256 45h6v3h-6zM265 45h6v3h-6zM274 45h12v3h-12zM289 45h6v3h-6zM319 45h9v3h-9zM331 45h3v3h-3zM337 45h12v3h-12zM355 45h6v3h-6zM370 45h21v3h-21zM397 45h6v3h-6zM406 45h15v3h-15zM424 45h12v3h-12zM439 45h6v3h-6zM451 45h6v3h-6zM463 45h6v3h-6zM328 48h6v3h-6zM319 51h12v3h-12z"/><path class="t1" d="M28 24h3v3h-3zM40 24h3v3h-3zM91 24h3v3h-3zM130 24h3v3h-3zM166 24h3v3h-3zM172 24h3v3h-3zM208 24h15v3h-15zM244 24h3v3h-3zM262 24h3v3h-3zM358 24h6v3h-6zM415 24h3v3h-3zM460 24h9v3h-9zM28 27h3v3h-3zM40 27h3v3h-3zM91 27h3v3h-3zM130 27h3v3h-3zM166 27h3v3h-3zM208 27h3v3h-3zM244 27h3v3h-3zM262 27h3v3h-3zM355 27h3v3h-3zM415 27h3v3h-3zM457 27h3v3h-3zM469 27h3v3h-3zM28 30h3v3h-3zM40 30h3v3h-3zM49 30h9v3h-9zM64 30h3v3h-3zM70 30h6v3h-6zM91 30h12v3h-12zM112 30h9v3h-9zM127 30h12v3h-12zM157 30h12v3h-12zM172 30h3v3h-3zM181 30h9v3h-9zM208 30h3v3h-3zM229 30h9v3h-9zM244 30h12v3h-12zM262 30h3v3h-3zM274 30h9v3h-9zM289 30h3v3h-3zM295 30h6v3h-6zM319 30h12v3h-12zM337 30h9v3h-9zM352 30h12v3h-12zM367 30h3v3h-3zM379 30h3v3h-3zM385 30h12v3h-12zM406 30h12v3h-12zM424 30h9v3h-9zM439 30h12v3h-12zM469 30h3v3h-3zM28 33h3v3h-3zM34 33h3v3h-3zM40 33h3v3h-3zM46 33h3v3h-3zM58 33h3v3h-3zM64 33h6v3h-6zM91 33h3v3h-3zM103 33h3v3h-3zM121 33h3v3h-3zM130 33h3v3h-3zM154 33h3v3h-3zM166 33h3v3h-3zM172 33h3v3h-3zM178 33h3v3h-3zM190 33h3v3h-3zM208 33h12v3h-12zM226 33h3v3h-3zM238 33h3v3h-3zM244 33h3v3h-3zM256 33h3v3h-3zM262 33h3v3h-3zM271 33h3v3h-3zM283 33h3v3h-3zM289 33h6v3h-6zM316 33h3v3h-3zM328 33h3v3h-3zM334 33h3v3h-3zM346 33h3v3h-3zM355 33h3v3h-3zM367 33h3v3h-3zM379 33h3v3h-3zM385 33h3v3h-3zM397 33h3v3h-3zM403 33h3v3h-3zM415 33h3v3h-3zM421 33h3v3h-3zM433 33h3v3h-3zM439 33h3v3h-3zM451 33h3v3h-3zM466 33h3v3h-3zM28 36h3v3h-3zM34 36h3v3h-3zM40 36h3v3h-3zM46 36h15v3h-15zM64 36h3v3h-3zM91 36h3v3h-3zM103 36h3v3h-3zM112 36h12v3h-12zM130 36h3v3h-3zM154 36h3v3h-3zM166 36h3v3h-3zM172 36h3v3h-3zM178 36h15v3h-15zM208 36h3v3h-3zM226 36h15v3h-15zM244 36h3v3h-3zM256 36h3v3h-3zM262 36h3v3h-3zM271 36h15v3h-15zM289 36h3v3h-3zM316 36h3v3h-3zM328 36h3v3h-3zM334 36h15v3h-15zM355 36h3v3h-3zM367 36h3v3h-3zM379 36h3v3h-3zM385 36h3v3h-3zM397 36h3v3h-3zM403 36h3v3h-3zM415 36h3v3h-3zM421 36h15v3h-15zM439 36h3v3h-3zM451 36h3v3h-3zM463 36h3v3h-3zM28 39h6v3h-6zM37 39h6v3h-6zM46 39h3v3h-3zM64 39h3v3h-3zM91 39h3v3h-3zM103 39h3v3h-3zM109 39h3v3h-3zM121 39h3v3h-3zM130 39h3v3h-3zM154 39h3v3h-3zM166 39h3v3h-3zM172 39h3v3h-3zM178 39h3v3h-3zM208 39h3v3h-3zM226 39h3v3h-3zM244 39h3v3h-3zM256 39h3v3h-3zM262 39h3v3h-3zM271 39h3v3h-3zM289 39h3v3h-3zM316 39h3v3h-3zM328 39h3v3h-3zM334 39h3v3h-3zM355 39h3v3h-3zM367 39h3v3h-3zM379 39h3v3h-3zM385 39h3v3h-3zM397 39h3v3h-3zM403 39h3v3h-3zM415 39h3v3h-3zM421 39h3v3h-3zM439 39h3v3h-3zM451 39h3v3h-3zM28 42h3v3h-3zM40 42h3v3h-3zM49 42h9v3h-9zM64 42h3v3h-3zM91 42h3v3h-3zM103 42h3v3h-3zM112 42h12v3h-12zM133 42h6v3h-6zM157 42h12v3h-12zM172 42h3v3h-3zM181 42h9v3h-9zM208 42h3v3h-3zM229 42h9v3h-9zM244 42h3v3h-3zM256 42h3v3h-3zM265 42h3v3h-3zM274 42h9v3h-9zM289 42h3v3h-3zM319 42h12v3h-12zM337 42h9v3h-9zM355 42h3v3h-3zM370 42h12v3h-12zM385 42h3v3h-3zM397 42h3v3h-3zM406 42h12v3h-12zM424 42h9v3h-9zM439 42h3v3h-3zM451 42h3v3h-3zM463 42h3v3h-3zM328 45h3v3h-3zM319 48h9v3h-9z"/></g><text class="t2" x="28" y="74" font-size="13">94 behobene Fehler: 41 % aus der Community, 36 % von Nevio beim Spielen, 22 % von unseren eigenen Prüfungen.</text>
+<rect class="grid" x="60" y="350" width="570" height="1"/>
+<text class="t2" x="52" y="354" font-size="11" text-anchor="end">0</text>
+<rect class="grid" x="60" y="289" width="570" height="1"/>
+<text class="t2" x="52" y="293" font-size="11" text-anchor="end">25</text>
+<rect class="grid" x="60" y="228" width="570" height="1"/>
+<text class="t2" x="52" y="232" font-size="11" text-anchor="end">50</text>
+<rect class="grid" x="60" y="167" width="570" height="1"/>
+<text class="t2" x="52" y="171" font-size="11" text-anchor="end">75</text>
+<rect class="grid" x="60" y="106" width="570" height="1"/>
+<text class="t2" x="52" y="110" font-size="11" text-anchor="end">100</text>
+<rect class="s1" x="98" y="257.28" width="114" height="92.72"><title>Okt: 38 × Community</title></rect>
+<rect class="gap" x="98" y="256.28" width="114" height="2"/>
+<rect class="s2" x="98" y="198.72" width="114" height="58.56"><title>Okt: 24 × Nevio-Test</title></rect>
+<rect class="gap" x="98" y="197.72" width="114" height="2"/>
+<rect class="s3" x="98" y="159.68" width="114" height="39.04"><title>Okt: 16 × Prüfkette</title></rect>
+<rect class="hi" x="98" y="159.68" width="114" height="2"/>
+<rect class="gap" x="98" y="158.68" width="114" height="2"/>
+<text class="t2" x="155" y="370" font-size="13" text-anchor="middle">Okt</text>
+<g aria-hidden="true"><path class="sh" d="M153.5 129.68h3v3h-3zM168.5 129.68h3v3h-3zM138.5 132.68h12v3h-12zM153.5 132.68h3v3h-3zM159.5 132.68h9v3h-9zM171.5 132.68h3v3h-3zM150.5 135.68h6v3h-6zM159.5 135.68h3v3h-3zM171.5 135.68h3v3h-3zM147.5 138.68h6v3h-6zM156.5 138.68h3v3h-3zM168.5 138.68h6v3h-6zM144.5 141.68h6v3h-6zM159.5 141.68h9v3h-9zM171.5 141.68h3v3h-3zM144.5 144.68h3v3h-3zM159.5 144.68h3v3h-3zM171.5 144.68h3v3h-3zM144.5 147.68h3v3h-3zM156.5 147.68h3v3h-3zM168.5 147.68h6v3h-6zM141.5 150.68h6v3h-6zM159.5 150.68h12v3h-12z"/><path class="t1" d="M138.5 129.68h15v3h-15zM159.5 129.68h9v3h-9zM150.5 132.68h3v3h-3zM156.5 132.68h3v3h-3zM168.5 132.68h3v3h-3zM147.5 135.68h3v3h-3zM156.5 135.68h3v3h-3zM168.5 135.68h3v3h-3zM144.5 138.68h3v3h-3zM159.5 138.68h9v3h-9zM141.5 141.68h3v3h-3zM156.5 141.68h3v3h-3zM168.5 141.68h3v3h-3zM141.5 144.68h3v3h-3zM156.5 144.68h3v3h-3zM168.5 144.68h3v3h-3zM141.5 147.68h3v3h-3zM159.5 147.68h9v3h-9z"/></g>
+<rect class="s1" x="288" y="347.56" width="114" height="2.44"><title>Nov: 1 × Community</title></rect>
+<rect class="gap" x="288" y="346.56" width="114" height="2"/>
+<rect class="s2" x="288" y="345.12" width="114" height="2.44"><title>Nov: 1 × Nevio-Test</title></rect>
+<rect class="gap" x="288" y="344.12" width="114" height="2"/>
+<rect class="s3" x="288" y="335.36" width="114" height="9.76"><title>Nov: 4 × Prüfkette</title></rect>
+<rect class="hi" x="288" y="335.36" width="114" height="2"/>
+<rect class="gap" x="288" y="334.36" width="114" height="2"/>
+<text class="t2" x="345" y="370" font-size="13" text-anchor="middle">Nov</text>
+<g aria-hidden="true"><path class="sh" d="M349.5 305.36h3v3h-3zM343.5 308.36h9v3h-9zM340.5 311.36h6v3h-6zM349.5 314.36h3v3h-3zM340.5 317.36h9v3h-9zM352.5 317.36h3v3h-3zM340.5 320.36h3v3h-3zM352.5 320.36h3v3h-3zM337.5 323.36h3v3h-3zM349.5 323.36h6v3h-6zM340.5 326.36h12v3h-12z"/><path class="t1" d="M343.5 305.36h6v3h-6zM340.5 308.36h3v3h-3zM337.5 311.36h3v3h-3zM337.5 314.36h12v3h-12zM337.5 317.36h3v3h-3zM349.5 317.36h3v3h-3zM337.5 320.36h3v3h-3zM349.5 320.36h3v3h-3zM340.5 323.36h9v3h-9z"/></g>
+<rect class="s2" x="478" y="330.48" width="114" height="19.52"><title>Dez: 8 × Nevio-Test</title></rect>
+<rect class="gap" x="478" y="329.48" width="114" height="2"/>
+<rect class="s3" x="478" y="328.04" width="114" height="2.44"><title>Dez: 1 × Prüfkette</title></rect>
+<rect class="gap" x="478" y="327.04" width="114" height="2"/>
+<text class="t2" x="535" y="370" font-size="13" text-anchor="middle">Dez</text>
+<g aria-hidden="true"><path class="sh" d="M539.5 298.04h3v3h-3zM530.5 301.04h9v3h-9zM542.5 301.04h3v3h-3zM530.5 304.04h3v3h-3zM542.5 304.04h3v3h-3zM527.5 307.04h3v3h-3zM542.5 307.04h3v3h-3zM530.5 310.04h9v3h-9zM542.5 310.04h3v3h-3zM539.5 313.04h6v3h-6zM536.5 316.04h6v3h-6zM530.5 319.04h9v3h-9z"/><path class="t1" d="M530.5 298.04h9v3h-9zM527.5 301.04h3v3h-3zM539.5 301.04h3v3h-3zM527.5 304.04h3v3h-3zM539.5 304.04h3v3h-3zM530.5 307.04h12v3h-12zM539.5 310.04h3v3h-3zM536.5 313.04h3v3h-3zM530.5 316.04h6v3h-6z"/></g>
+<rect class="rim" x="60" y="350" width="570" height="2"/>
+<rect class="trim" x="654" y="100" width="240" height="178"/><rect class="trim" x="652" y="102" width="244" height="174"/><rect class="tile" x="656" y="102" width="236" height="174"/><rect class="tile" x="654" y="104" width="240" height="170"/>
+<rect class="s1" x="670" y="118" width="12" height="16"/><rect class="s1" x="668" y="120" width="16" height="12"/>
+<g aria-hidden="true"><path class="sh" d="M711 118h3v3h-3zM726 118h3v3h-3zM696 121h9v3h-9zM708 121h6v3h-6zM717 121h9v3h-9zM729 121h3v3h-3zM705 124h6v3h-6zM717 124h3v3h-3zM729 124h3v3h-3zM702 127h3v3h-3zM708 127h3v3h-3zM714 127h3v3h-3zM729 127h3v3h-3zM705 130h3v3h-3zM711 130h3v3h-3zM717 130h9v3h-9zM729 130h3v3h-3zM699 133h3v3h-3zM711 133h3v3h-3zM726 133h6v3h-6zM696 136h3v3h-3zM708 136h6v3h-6zM723 136h6v3h-6zM699 139h12v3h-12zM717 139h9v3h-9z"/><path class="t1" d="M696 118h15v3h-15zM717 118h9v3h-9zM705 121h3v3h-3zM714 121h3v3h-3zM726 121h3v3h-3zM702 124h3v3h-3zM714 124h3v3h-3zM726 124h3v3h-3zM705 127h3v3h-3zM717 127h12v3h-12zM708 130h3v3h-3zM726 130h3v3h-3zM696 133h3v3h-3zM708 133h3v3h-3zM723 133h3v3h-3zM699 136h9v3h-9zM717 136h6v3h-6z"/></g>
+<text class="t2" x="696" y="154" font-size="12">Gemeldet aus der Community</text>
+<rect class="s2" x="670" y="172" width="12" height="16"/><rect class="s2" x="668" y="174" width="16" height="12"/>
+<g aria-hidden="true"><path class="sh" d="M711 172h3v3h-3zM726 172h3v3h-3zM696 175h9v3h-9zM708 175h6v3h-6zM726 175h3v3h-3zM705 178h6v3h-6zM720 178h3v3h-3zM726 178h3v3h-3zM702 181h3v3h-3zM708 181h3v3h-3zM717 181h6v3h-6zM726 181h3v3h-3zM705 184h3v3h-3zM711 184h3v3h-3zM729 184h3v3h-3zM699 187h3v3h-3zM711 187h12v3h-12zM726 187h6v3h-6zM696 190h3v3h-3zM708 190h6v3h-6zM726 190h3v3h-3zM699 193h12v3h-12zM723 193h6v3h-6z"/><path class="t1" d="M696 172h15v3h-15zM723 172h3v3h-3zM705 175h3v3h-3zM720 175h6v3h-6zM702 178h3v3h-3zM717 178h3v3h-3zM723 178h3v3h-3zM705 181h3v3h-3zM714 181h3v3h-3zM723 181h3v3h-3zM708 184h3v3h-3zM714 184h15v3h-15zM696 187h3v3h-3zM708 187h3v3h-3zM723 187h3v3h-3zM699 190h9v3h-9zM723 190h3v3h-3z"/></g>
+<text class="t2" x="696" y="208" font-size="12">Von Nevio beim Spielen gefunden</text>
+<rect class="s3" x="670" y="226" width="12" height="16"/><rect class="s3" x="668" y="228" width="16" height="12"/>
+<g aria-hidden="true"><path class="sh" d="M708 226h3v3h-3zM723 226h3v3h-3zM699 229h9v3h-9zM711 229h3v3h-3zM723 229h3v3h-3zM696 232h6v3h-6zM711 232h3v3h-3zM717 232h3v3h-3zM723 232h3v3h-3zM708 235h6v3h-6zM723 235h3v3h-3zM705 238h6v3h-6zM723 238h3v3h-3zM702 241h6v3h-6zM723 241h3v3h-3zM711 244h3v3h-3zM726 244h3v3h-3zM696 247h18v3h-18zM717 247h12v3h-12z"/><path class="t1" d="M699 226h9v3h-9zM720 226h3v3h-3zM696 229h3v3h-3zM708 229h3v3h-3zM717 229h6v3h-6zM708 232h3v3h-3zM720 232h3v3h-3zM705 235h3v3h-3zM720 235h3v3h-3zM702 238h3v3h-3zM720 238h3v3h-3zM699 241h3v3h-3zM720 241h3v3h-3zM696 244h15v3h-15zM717 244h9v3h-9z"/></g>
+<text class="t2" x="696" y="262" font-size="12">Gefunden von unserer Prüfkette</text>
+<text class="t2" x="28" y="398" font-size="11">Ohne die Fehler des aktuellen Hotfixes (eigener Changelog). Quelle: Fehlerliste des Projekts.</text>
 </svg>
