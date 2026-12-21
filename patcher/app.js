@@ -24,8 +24,8 @@ const ui = {
   libFehler: document.getElementById('rom-patcher-row-error-message')
 };
 const HILFE_ADRESSE = 'neviocore@pokemonunboundde.studio';
-const GITHUB_FRIST_MS = 5000;   // Frist für den GitHub-Abgleich beim Start (I5 28.11.)
-// Gründe ohne exakte Prüfsumme: dafür nur Größenklasse und Spielcode-Familie zählen, keine Prüfsumme (I3 25.11.: keine fremden Hashes)
+const GITHUB_FRIST_MS = 5000;   // Frist für den GitHub-Abgleich beim Start (28.11.)
+// Gründe ohne exakte Prüfsumme: dafür nur Größenklasse und Spielcode-Familie zählen, keine Prüfsumme (25.11.: keine fremden Hashes)
 const LERN_GRUENDE = ['unbekannt', 'keine_gba', 'anderes_spiel', 'firered_veraendert', 'firered_sprache', 'unbound2x', 'kopf_kaputt'];
 
 function setStatus(message, kind = 'idle') {
@@ -69,7 +69,7 @@ function hilfeZeigen(info) {
   ui.hilfeAktion.hidden = true;                  // nur fehlerZeigen blendet den Knopf bei Bedarf ein
   ui.hilfePruefsumme.hidden = true;
   ui.hilfe.hidden = false;
-  // Unsere Erklärung ersetzt die technische Bibliothekszeile („Prüfsumme der Input-ROM stimmt nicht überein“), I8 27.11.
+  // Unsere Erklärung ersetzt die technische Bibliothekszeile („Prüfsumme der Input-ROM stimmt nicht überein“), 27.11.
   ui.libFehler.hidden = true;
 }
 
@@ -92,8 +92,8 @@ async function start() {
     ui.releaseLink.href = release.releaseUrl;
     // Abgleich mit GitHub nur als Wache gegen einen neueren Release. Ist die API nicht erreichbar (Rate-Limit 60/h je IP,
     // Schul-/Firmennetz, Blocker), läuft der Patcher mit release.json weiter: Das Ergebnis prüft onpatch ohnehin per MD5.
-    // Nur ein belegt anderer Tag sperrt (I8 27.11., Spieler-Prüfung: vorher sperrte jeder API-Fehler die ganze Seite).
-    // Frist (I5 28.11.): Ein hängender Request oder Antwortkörper darf den Start nicht aufhalten. Der AbortController
+    // Nur ein belegt anderer Tag sperrt (27.11., Spieler-Prüfung: vorher sperrte jeder API-Fehler die ganze Seite).
+    // Frist (28.11.): Ein hängender Request oder Antwortkörper darf den Start nicht aufhalten. Der AbortController
     // bricht fetch und json() gemeinsam nach GITHUB_FRIST_MS ab; dann gilt wie bei jedem API-Fehler release.json.
     let latest = null;
     const abbruch = new AbortController();
@@ -134,31 +134,31 @@ async function start() {
       // gleiche Tag-Regel wie sync_release.py (PORT_TAG ohne port-beta), sonst fiele z. B. port-v2.0.0-hotfix hier still heraus
       if (/^port-v\d+(?:\.\d+){2,3}(?:-[A-Za-z0-9._]+)*$/.test(weitere.tag || '') && typeof weitere.label === 'string'
           && RomErkennung.portBereit({ port: variante })) portVarianten.push(variante);
-      else console.warn(`Patch-Seite: Port-Version ${weitere.tag || '?'} unvollständig, nicht angeboten`);
+      else console.warn(`Patch-Seite: Version für 2.x ${weitere.tag || '?'} unvollständig, nicht angeboten`);
     }
     let port = portVarianten[0] || null;
-    // Basis-Satz nennt die gewählte Port-Version (sonst stand bei v2.0.0 „passend: … v2.0.1“)
+    // Basis-Satz nennt die gewählte Version für 2.x (sonst stand bei v2.0.0 „passend: … v2.0.1“)
     const mitGewaehltemPort = () => port ? Object.assign({}, release, { port }) : release;
     function portPatchesFuer(p) {
       const portName = `Pokemon_Unbound_2.1.1.1_DE_Port-${p.version}`;
       return {
         port_firered: {
           file: `${p.fireredPatch}?sha=${p.fireredPatchSha256.slice(0, 12)}`,
-          name: `Pokémon Unbound DE Port ${p.version} (von FireRed USA Rev 0)`,
+          name: `Pokémon Unbound DE v${p.version} (von FireRed USA Rev 0)`,
           inputMd5: release.baseMd5,
           inputCrc32: parseInt(release.baseCrc32, 16),
           outputName: portName
         },
         port_unbound: {
           file: `${p.unboundPatch}?sha=${p.unboundPatchSha256.slice(0, 12)}`,
-          name: `Pokémon Unbound DE Port ${p.version} (von Unbound EN 2.1.1.1)`,
+          name: `Pokémon Unbound DE v${p.version} (von Unbound EN 2.1.1.1)`,
           inputMd5: p.baseMd5,
           inputCrc32: parseInt(p.baseCrc32, 16),
           outputName: portName
         }
       };
     }
-    // EN-Speicherfix (I3 28.11. 12:58 P3): Unbound EN bleibt englisch, bekommt nur den Speicherfix. Feature-Flag, Standard AUS.
+    // EN-Speicherfix (28.11. 12:58 P3): Unbound EN bleibt englisch, bekommt nur den Speicherfix. Feature-Flag, Standard AUS.
     const savefix = RomErkennung.enSavefixBereit(release) ? release.enSavefix : null;
     const SAVEFIX_EN = { unbound101: '1.0.1', port: '2.1.1.1' };
     const savefixPatch = w => savefix ? {
@@ -178,15 +178,15 @@ async function start() {
     const istPort = m => m === 'port_firered' || m === 'port_unbound';
     const istSavefix = m => m === 'savefix_101' || m === 'savefix_port';
     const savefixWegVon = m => m === 'savefix_port' ? 'port' : 'unbound101';
-    let lauf = null;   // Port-Version beim Klick auf „Erstellen“, gilt bis zum Ende des Laufs (Review #85)
-    const versionVon = m => istSavefix(m) ? `Speicherfix ${savefix.tag}` : istPort(m) ? `Port ${lauf ? lauf.version : port.version}` : release.version;
-    // Zählname = Release-Tag (I8 25.11.): statistik.py sucht „patch-erfolg-<tag_name>“; „Port-2.0.0-beta.2“ fand es nie (Port-Erfolge = 0)
+    let lauf = null;   // Version für 2.x beim Klick auf „Erstellen“, gilt bis zum Ende des Laufs (Review #85)
+    const versionVon = m => istSavefix(m) ? `Speicherfix ${savefix.tag}` : istPort(m) ? `v${lauf ? lauf.version : port.version}` : release.version;
+    // Zählname = Release-Tag. statistik.py sucht „patch-erfolg-<tag_name>“.
     const portTagVon = p => p && /^port-[A-Za-z0-9._-]+$/.test(p.tag || '') ? p.tag : (p ? `port-v${p.version}` : '');
     let portTag = portTagVon(port);
     const tagVon = m => istSavefix(m) ? savefix.tag : istPort(m) ? (lauf ? lauf.tag : portTag) : release.version;
-    // P161 (I3 30.11.): Fehler, bevor eine Linie gewählt oder erkannt ist, zählen als „ohne_linie“ (nicht mehr als Stable)
+    // P161 (30.11.): Fehler, bevor eine Linie gewählt oder erkannt ist, zählen als „ohne_linie“ (nicht mehr als Stable)
     const zielTag = () => ziel === null ? 'ohne_linie' : ziel === 'ensave' && savefix ? savefix.tag : (ziel === 'port' && port ? portTag : release.version);
-    // Ein Weg für alle Fehler (Basis und Ergebnis, Review I5 25.11.): Grund allein (kompatibel) und Grund + aktiver Release-Tag.
+    // Ein Weg für alle Fehler (Basis und Ergebnis, Review 25.11.): Grund allein (kompatibel) und Grund + aktiver Release-Tag.
     // Form „fehler-<grund>-<tag>“: der Grund hat kein „-“, der Rest ist genau der tag_name (statistik.py ordnet je Release zu).
     function fehlerZaehlen(grund, tag) {
       trackEvent('patch-fehler', grund);
@@ -208,7 +208,7 @@ async function start() {
       ui.ziel.hidden = false;
       ui.portHinweis.hidden = true;
       ui.feldHinweis.textContent = '.gba · FireRed USA Rev 0, Unbound EN 1.0.1 oder 2.1.1.1';
-      ui.basisHinweis.textContent = 'Du benötigst eine eigene legale Sicherung: FireRed (USA) Rev 0 oder Pokémon Unbound (EN) 1.0.1. Für den Port passt auch Pokémon Unbound (EN) 2.1.1.1 (genau diese Version). Nicht passend: FireRed Rev 1, die deutsche Feuerrote Edition, BlattGrün, andere Unbound-2.x-Versionen oder eine schon gepatchte deutsche ROM.';
+      ui.basisHinweis.textContent = 'Du brauchst eine eigene legale Sicherung. FireRed (USA) Rev 0 passt für beide Linien. Unbound EN 1.0.1 passt für 1.x und Unbound EN 2.1.1.1 für 2.x. FireRed Rev 1, Feuerrote Edition, BlattGrün und bereits gepatchte deutsche ROMs passen nicht.';
     } else {
       ui.portHinweis.textContent = 'Der Patch für Unbound EN 2.1.1.1 ist hier noch nicht verfügbar. Die passende Basis wird bereits erkannt. Infos zum Start gibt es auf Discord.';
       ui.portHinweis.hidden = false;
@@ -239,7 +239,7 @@ async function start() {
       return null;
     }
 
-    // Linie verwechselt (I3 25.11.): der Satz nennt, was die ROM ist und welche Version dazu passt
+    // Linie verwechselt (25.11.): der Satz nennt, was die ROM ist und welche Version dazu passt
     function falscheBasis() {
       if (ziel === 'ensave' && romGrund === 'firered') {
         return { grund: 'savefix_falsche_basis', satz: RomErkennung.basisSatz({ grund: 'firered' }, release),
@@ -259,7 +259,7 @@ async function start() {
       return null;
     }
 
-    // GOLD-Liste I5 Nr. 1: erwartete Quell-CRC32 aus dem BPS neben der CRC32 der gewählten Datei (nur Anzeige, nichts wird gesendet).
+    // GOLD-Liste Nr. 1: erwartete Quell-CRC32 aus dem BPS neben der CRC32 der gewählten Datei (nur Anzeige, nichts wird gesendet).
     // Der gerade geladene Patch wird aus dem Browser-Cache gelesen (Rom Patcher hat ihn eben geholt), seine Fußzeile ist die Quelle.
     // Die übrigen Wege kommen aus release.json; der Deploy (sync_release.py, verify_bps) bricht ab, wenn sie nicht zur BPS-Fußzeile passen.
     const WEG_VON_MODUS = { firered: 'firered', port_firered: 'firered', unbound: 'unbound', port_unbound: 'port',
@@ -314,28 +314,52 @@ async function start() {
       bpsBeschriften();
     }
 
-    // I8 27.11. (Spieler-Prüfung): Der Direkt-Download nennt, für welche Basis der BPS ist (vorher immer nur „BPS-Patch“,
+    // 27.11. (Spieler-Prüfung): Der Direkt-Download nennt, für welche Basis der BPS ist (vorher immer nur „BPS-Patch“,
     // Unbound-1.0.1-Nutzer luden den FireRed-Patch und er schlug im Emulator fehl).
     function bpsBeschriften() {
-      directPatch.textContent = `Nur BPS-Patch direkt herunterladen (für ${WEG_NAME[WEG_VON_MODUS[modus]]}${istPort(modus) ? ', Port' : ''})`;
+      // Ohne eindeutige Linie oder bei unpassender ROM keinen veralteten Direktlink zeigen.
+      directPatch.hidden = ziel === null || (ziel === 'port') !== istPort(modus)
+        || (ziel === 'ensave') !== istSavefix(modus);
+      directPatch.textContent = `Nur BPS-Patch direkt herunterladen (für ${WEG_NAME[WEG_VON_MODUS[modus]]}${istPort(modus) ? ', v' + port.version : istSavefix(modus) ? '' : ', ' + release.version})`;
     }
     bpsBeschriften();
 
+    // Kopfzeile und Release-Link folgen auch der automatischen Auswahl und einem abgelehnten Wechsel.
+    function kopfAktualisieren() {
+      const beide = ziel === null && port;
+      const zweite = ziel === 'port' && port;
+      const releases = 'https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases';
+      ui.version.textContent = beide ? release.version + ' / v' + port.version
+        : zweite ? 'v' + port.version : release.version;
+      ui.unboundVersion.textContent = beide ? release.unboundVersion + ' oder 2.1.1.1'
+        : zweite ? '2.1.1.1' : release.unboundVersion;
+      ui.releaseLink.href = beide ? releases : zweite ? releases + '/tag/' + encodeURIComponent(portTag) : release.releaseUrl;
+      if (port && ziel !== 'ensave') {
+        const basis = 'FireRed USA Rev 0 oder Unbound EN ' + ui.unboundVersion.textContent;
+        ui.feldHinweis.textContent = '.gba · ' + basis;
+        if (!romGeladen) ui.fileSubtitle.textContent = basis;
+      }
+      bpsBeschriften();
+    }
+    kopfAktualisieren();
+
     function zielSetzen(neu) {
       ziel = neu;
+      kopfAktualisieren();
       for (const radio of ui.ziel.querySelectorAll('input[name=ziel]')) radio.checked = radio.value === neu;
       // Untertitel im Dateifeld folgt der Auswahl, solange noch keine ROM gewählt ist (vorher blieb „… Unbound EN 1.0.1“ beim Port stehen)
       if (!romGeladen) {
-        ui.fileSubtitle.textContent = neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1'
+        ui.fileSubtitle.textContent = neu === null ? 'FireRed USA Rev 0 oder Unbound EN ' + ui.unboundVersion.textContent
+          : neu === 'port' ? 'FireRed (USA) Rev 0 oder Unbound EN 2.1.1.1'
           : neu === 'ensave' ? 'Unbound EN 1.0.1 oder Unbound EN 2.1.1.1'   // Speicherfix nur für die englischen ROMs
           : 'FireRed (USA) Rev 0 oder Unbound EN 1.0.1';
       }
-      const versionWahl = neu === 'port' && portVarianten.length > 1;   // Port-Version nur zeigen, wenn der Port gewählt ist
+      const versionWahl = neu === 'port' && portVarianten.length > 1;   // Version für 2.x nur zeigen, wenn der Port gewählt ist
       ui.portVersion.hidden = !versionWahl;
       ui.portVersionHinweis.hidden = !versionWahl;
     }
 
-    // Port-Version umschalten: Patch (beide Wege) und Ziel-MD5 folgen der Wahl. Ist schon ein Port-Patch geladen, wird er
+    // Version für 2.x umschalten: Patch (beide Wege) und Ziel-MD5 folgen der Wahl. Ist schon ein Port-Patch geladen, wird er
     // wie beim Linienwechsel neu geladen; die Bibliothek prüft die ROM dann erneut, erst danach ist der Knopf frei.
     // Während ein Patch läuft, gilt die Version vom Klick (Review #85): Ergebnisprüfung und Zählung nutzen diesen Stand,
     // die Versionswahl ist so lange gesperrt. Die Bibliothek gibt den Knopf nach dem Lauf (oder Fehler) wieder frei.
@@ -354,6 +378,7 @@ async function start() {
       const vorher = port;
       port = neu;
       portTag = portTagVon(port);
+      kopfAktualisieren();
       Object.assign(PATCHES, portPatchesFuer(port));
       if (!istPort(modus)) return;
       hilfeVerbergen();
@@ -362,9 +387,10 @@ async function start() {
       } catch (_) {
         port = vorher;
         portTag = portTagVon(port);
+        kopfAktualisieren();
         Object.assign(PATCHES, portPatchesFuer(port));
         for (const radio of ui.portVersion.querySelectorAll('input')) radio.checked = portVarianten[+radio.value] === port;
-        setStatus('Der Patch lädt noch – bitte kurz warten und dann erneut wählen.', 'bad');
+        setStatus('Der Patch lädt noch. Bitte kurz warten und dann erneut wählen.', 'bad');
       }
     }
 
@@ -396,7 +422,7 @@ async function start() {
       } catch (_) {
         zielSetzen(vorher);
         zielAuto = vorherAuto;
-        setStatus('Der Patch lädt noch – bitte kurz warten und dann erneut wählen.', 'bad');
+        setStatus('Der Patch lädt noch. Bitte kurz warten und dann erneut wählen.', 'bad');
       }
     }
 
@@ -418,7 +444,7 @@ async function start() {
         radio.addEventListener('change', () => portVersionGeaendert(index));
         const zusatz = document.createElement('small');
         zusatz.textContent = `(${variante.label})`;
-        label.append(radio, ` Port v${variante.version} `, zusatz);
+        label.append(radio, ` v${variante.version} `, zusatz);
         ui.portVersion.append(label);
       });
       if (portVarianten.length > 1) {
@@ -469,7 +495,7 @@ async function start() {
             zielAuto = true;
           }
           const satz = RomErkennung.basisSatz({ grund: romGrund }, mitGewaehltemPort());
-          setStatus(`${satz} ${istPort(modus) ? `Bereit für Port v${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
+          setStatus(`${satz} ${istPort(modus) ? `Bereit für v${port.version}.` : `Bereit zum Patchen (${release.version}).`}`, 'good');
           return;
         }
         const md5 = romFile.hashMD5().toLowerCase();
@@ -516,14 +542,14 @@ async function start() {
       },
       ondownloadstart() {
         trackEvent('patch-erfolg', tagVon(modus));             // Linie folgt aus dem Tag (port-v… = Port)
-        // Basis-ROM je Erfolg (I8 26.11.): „erfolg-basis-<firered|unbound101|port>-<tag>“. Nur die Art der Basis, keine
+        // Basis-ROM je Erfolg (26.11.): „erfolg-basis-<firered|unbound101|port>-<tag>“. Nur die Art der Basis, keine
         // Prüfsumme; der Name beginnt nicht mit „patch-erfolg“, damit statistik.py Erfolge nicht doppelt zählt.
         trackEvent('erfolg-basis', `${BASIS_VON_MODUS[modus]}-${tagVon(modus)}`);
         const vorher = fehlerAbholen();
         if (vorher) trackEvent('patch-erfolg-nach-fehler', vorher);
       }
     }, patchFireRed);
-    // I8 27.11. (Spieler-Prüfung): Ein ZIP, das sich nicht entpacken lässt, ruft keinen unserer Haken auf. Die Bibliothek
+    // 27.11. (Spieler-Prüfung): Ein ZIP, das sich nicht entpacken lässt, ruft keinen unserer Haken auf. Die Bibliothek
     // schrieb nur „Fehler beim Entpacken“ und gab den Knopf frei; ein Klick zeigte englisch „Invalid input ROM checksum“.
     new MutationObserver(() => {
       if (/Entpacken|unzip/i.test(document.getElementById('rom-patcher-error-message').textContent)) {
@@ -540,7 +566,7 @@ async function start() {
       // Knopf wieder frei = Lauf beendet (enableAll nach Ergebnis oder Fehler; Beobachter laufen nach onpatch/ondownloadstart)
       if (lauf && !ui.apply.disabled) { lauf = null; portWahlSperren(false); }
     }).observe(ui.apply, { attributes: true, attributeFilter: ['disabled'] });
-    setStatus(port ? 'Bereit. Bitte FireRed (USA) Rev 0, Unbound EN 1.0.1 oder (Port) Unbound EN 2.1.1.1 wählen.'
+    setStatus(port ? 'Bereit. Bitte die passende .gba-Datei auswählen.'
       : 'Bereit. Bitte FireRed (USA) Rev 0 oder Unbound EN 1.0.1 wählen.');
   } catch (error) {
     setStatus(`Patcher nicht bereit: ${error.message}`, 'bad');
