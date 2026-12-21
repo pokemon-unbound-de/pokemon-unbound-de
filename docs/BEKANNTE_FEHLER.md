@@ -1,6 +1,6 @@
 # Bekannte Fehler – Pokémon Unbound auf Deutsch
 
-Automatisch erzeugt aus unserer Fehlerliste (Stand 17.12.2026). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus unserer Fehlerliste (Stand 21.12.2026). Nicht von Hand bearbeiten.
 Neue Fehler bitte mit Ort + Screenshot auf Discord in `#stable-bugs` melden, mit Unbound-Version (1.0.1 oder 2.1.1.1) und deutscher Versionsnummer.
 
 | Nr. | Problem | Status |
