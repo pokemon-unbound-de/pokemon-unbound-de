@@ -1,6 +1,6 @@
 # Praxisbericht: Was wir beim Übersetzen und Portieren von Pokémon Unbound gelernt haben
 
-*GBA ROM translation – lessons learned* (Flaschenhälse und Lösungen beim Übersetzen und Portieren eines GBA-ROM-Hacks)
+*GBA ROM translation: lessons learned* (Flaschenhälse und Lösungen beim Übersetzen und Portieren eines GBA-ROM-Hacks)
 
 > **In short (EN):** Lessons from translating a large CFRU/FireRed-based ROM hack (Pokémon Unbound) into German as a binary patch. A German text is ~12 % longer than the English one, the ROM has no free space to spare, and pointers into the middle of strings lurk everywhere. This page lists the bottlenecks we hit, what fixed them and the numbers, so other ROM hackers can skip the detours. No ROM data, no game text. Entwurf, Stand 08.11.2026.
 

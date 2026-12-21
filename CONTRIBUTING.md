@@ -1,4 +1,4 @@
-# Mitmachen – Helfer-Kit (Tester, Lektor, Übersetzer, Grafik, Entwickler)
+# Mitmachen: Helfer-Kit (Tester, Lektor, Übersetzer, Grafik, Entwickler)
 
 > **In short (EN):** We welcome help with the German localization of Pokémon Unbound. Pick a role (tester, proofreader, translator, graphics, developer), use the ready-made prompt for your own AI assistant, run the local check script `helfer/pruefe_texte.py`, and send your result as a pull request (or a Discord DM for private text packs). Rules in one line: official names only from our canon list, dialog lines ≤ 208 px, keep every control code and placeholder untouched, never post ROMs, saves or game text publicly.
 
