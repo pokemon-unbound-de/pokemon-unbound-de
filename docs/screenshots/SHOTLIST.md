@@ -46,7 +46,7 @@
 | **Battle** | Kampf-HUD, Attacken, höchste Spieler-Sichtbarkeit |
 | **Bag** | Item-Nutzung, 375 Items übersetzt |
 | **Party** | Pokémon-Team-Übersicht |
-| **Pokémon Center** | Heilen, PC — jeder Spieler sieht das |
+| **Pokémon Center** | Heilen, PC: jeder Spieler sieht das |
 | **Poké Mart** | Einkaufsmenü |
 | **Mission/Quest Log** | Story-Fortschritt, Quests |
 | **Town Map** | Deutsche Ortsnamen |

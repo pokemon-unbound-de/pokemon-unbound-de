@@ -8,7 +8,7 @@ Unbound-Basis: 1.0.1 · Dein 1.0.1-Spielstand bleibt gültig. **Sichere ihn trot
 
 Mit diesem Release schließen wir unsere planmäßigen Updates für **Pokémon Unbound DE** ab und veröffentlichen gleichzeitig **Glyphwerk v1.0.0** als offenes Werkzeugpaket. Künftig gibt es für Unbound nur noch gezielte Fixes, falls echte Fehler gemeldet werden.
 
-### Neu in Stable v1.1.0 (gilt ebenso für Port v2.1.0)
+### Neu in Linie 1.x v1.1.0 (gilt ebenso für Linie 2.x v2.1.0)
 
 ### Originalnamen (Legacy-Einstellung)
 - Am Spielanfang kannst du wählen, ob Orte und Story-Figuren ihre englischen Originalnamen tragen sollen (z. B. Marlon statt Lothar). Standard und Empfehlung bleibt „Nein“.
@@ -20,7 +20,7 @@ Mit diesem Release schließen wir unsere planmäßigen Updates für **Pokémon U
 - Alte Formatfehler der Quelle (fehlende Leerzeichen, Trennstriche, durchgehende Großschreibung) sind bereinigt.
 
 ### Menschlichere Dialoge (Mensch plus KI)
-- Vorbild sind Nevios 348 Bearbeitungen aus der Dialogwerkstatt. 217 davon sind in die Stable übernommen, dazu überarbeitete Story-Abschnitte.
+- Vorbild sind Nevios 348 Bearbeitungen aus der Dialogwerkstatt. 217 davon sind in die Linie 1.x übernommen, dazu überarbeitete Story-Abschnitte.
 - Jeder angepasste Text muss feste Prüfungen bestehen (Pixelbreite, Zeilenanzahl, Steuercodes, Kanon-Sperrliste, Bytebudget), sonst bleibt die bisherige Fassung. Eine Blind-Stichprobe von 60 Texten wurde unabhängig bewertet: Echte Fehler sind korrigiert, bei reinen Geschmacksfragen bleibt Nevios Fassung.
 
 ### Sprache, Abkürzungen und sichtbare Verbesserungen
@@ -86,7 +86,7 @@ Thanks to everyone in the community and the dialogue workshop, especially Maria,
 
 Unbound-Basis: 1.0.1 · Dein 1.0.1-Spielstand bleibt gültig. **Sichere ihn trotzdem vor dem Update.**
 
-### Neu in Stable v1.0.3
+### Neu in Linie 1.x v1.0.3
 - **Grafiken und Statusanzeigen:** Die Status-Kürzel `GIF`, `PAR`, `SLF`, `GFR` und `BRT` erscheinen jetzt auf allen vier Kampfplätzen (Einzel- und Doppelkampf), dazu eine einheitliche `Ü`-Darstellung in allen vier Schriftbänken.
 - **Sprache, Dialoge und englische Skript-Reste:** 370 überarbeitete Texte aus der Borrius-Dialogwerkstatt und der Sprachprüfung, darunter die drei noch offenen englischen Skript-Texte (Darkrai, Mega-Ring und Schwarzeber-Gebiet) sowie „WAHL“ und „ENDE“ statt englischer Reste.
 - **Prüfstand:** 98,48 % der Katalogzeiger wurden im Spiel nativ bestätigt (16.510 von 16.765 Zeigern aus Feld- und Kampfproben).
@@ -219,42 +219,42 @@ Discord: https://discord.gg/fSkhHppgcv · Fehlerliste: [docs/BEKANNTE_FEHLER.md]
 Pokémon Unbound ist das Originalprojekt von Skeli und Team. KI-Werkzeuge unterstützten das Übersetzungs- und Prüfteam.
 
 ### Team
-- **Nevio** – Hauptlokalisator und Entwickler der Edition
-- **Maria** – Prüftools und Kanonliste entwickelt
-- **Vegetarox** – Dialogwerkstatt entwickelt und Oberfläche gestaltet
+- **Nevio**: Hauptlokalisator und Entwickler der Edition
+- **Maria**: Prüftools und Kanonliste entwickelt
+- **Vegetarox**: Dialogwerkstatt entwickelt und Oberfläche gestaltet
 
 ### Tests und Meldungen
-- **Amirez** – Rivalenton und Grafikfehler gemeldet
-- **Aritel** – Postgame-Spielstand zum Nachtesten bereitgestellt
-- **BaneJoker (Felix)** – Englische Passagen nach Kampf gemeldet
-- **koterbrechen** – Kampfansagen und Siegprämien lektoriert
-- **DMkiller** – Spielstände geliefert und Portfehler gemeldet
-- **Eneru** – Spielstände und Kampftextvorschläge geliefert
-- **erwaxfizzle** – Englische Level-up-Werte mit Bild gemeldet
-- **Exilsaarländer** – Werkstattkarten geprüft und verbessert
-- **Fletcher Mops** – Menüs, Grafiken und Dialoge getestet
-- **Katsuno221** – Kompatibilität auf K40 Max geprüft
-- **Luca** – Lesefluss und Wortwahl geprüft
-- **ScalyOH** – Gemischte Kampftexte und Ei-Texte gemeldet
-- **Zottel // xILuucky** – Speicherstandproblem auf Pizza Boy gemeldet
-- **Zwiebeleis** – Deutsche Beta auf Anbernic getestet
+- **Amirez**: Rivalenton und Grafikfehler gemeldet
+- **Aritel**: Postgame-Spielstand zum Nachtesten bereitgestellt
+- **BaneJoker (Felix)**: Englische Passagen nach Kampf gemeldet
+- **koterbrechen**: Kampfansagen und Siegprämien lektoriert
+- **DMkiller**: Spielstände geliefert und Portfehler gemeldet
+- **Eneru**: Spielstände und Kampftextvorschläge geliefert
+- **erwaxfizzle**: Englische Level-up-Werte mit Bild gemeldet
+- **Exilsaarländer**: Werkstattkarten geprüft und verbessert
+- **Fletcher Mops**: Menüs, Grafiken und Dialoge getestet
+- **Katsuno221**: Kompatibilität auf K40 Max geprüft
+- **Luca**: Lesefluss und Wortwahl geprüft
+- **ScalyOH**: Gemischte Kampftexte und Ei-Texte gemeldet
+- **Zottel // xILuucky**: Speicherstandproblem auf Pizza Boy gemeldet
+- **Zwiebeleis**: Deutsche Beta auf Anbernic getestet
 
 ### Grafik
-- **𝕃𝕖𝕚𝕥𝕡𝕝𝕒𝕟𝕜𝕖** – Deutsche Grafiken und Tilemaps geliefert
-- **Misa** – NSE-Grafikbearbeitung und Zusammenarbeit angeregt
+- **𝕃𝕖𝕚𝕥𝕡𝕝𝕒𝕟𝕜𝕖**: Deutsche Grafiken und Tilemaps geliefert
+- **Misa**: NSE-Grafikbearbeitung und Zusammenarbeit angeregt
 
 ### Werkzeuge
-- **Complete FireRed Upgrade (CFRU)** – FireRed-Engine und Kampfsystem bereitgestellt
-- **pret/pokefirered** – FireRed-Dekompilierung als technische Referenz
-- **Floating IPS (Flips)** – BPS-Patches erzeugt und geprüft
-- **Marc Robledo (Rom Patcher JS)** – BPS-Patcher für den Browser
-- **mGBA-Team** – Emulator für automatisierte Laufzeitprüfungen
+- **Complete FireRed Upgrade (CFRU)**: FireRed-Engine und Kampfsystem bereitgestellt
+- **pret/pokefirered**: FireRed-Dekompilierung als technische Referenz
+- **Floating IPS (Flips)**: BPS-Patches erzeugt und geprüft
+- **Marc Robledo (Rom Patcher JS)**: BPS-Patcher für den Browser
+- **mGBA-Team**: Emulator für automatisierte Laufzeitprüfungen
 
 ### Dank
-- **Skeli und Team** – Originalspiel Pokémon Unbound entwickelt
-- **PokéWiki** – Deutsche Pokémon-Terminologie als Referenz
-- **Bulbapedia** – Pokémon-Begriffe und Mechaniken nachgeschlagen
-- **Temu Joker** – Cheat-Liste für das Projekt vorgeschlagen
+- **Skeli und Team**: Originalspiel Pokémon Unbound entwickelt
+- **PokéWiki**: Deutsche Pokémon-Terminologie als Referenz
+- **Bulbapedia**: Pokémon-Begriffe und Mechaniken nachgeschlagen
+- **Temu Joker**: Cheat-Liste für das Projekt vorgeschlagen
 
 Danke an alle Tester und die ganze Community.
 
@@ -293,7 +293,7 @@ Unbound-Basis: 1.0.1 · Dein Spielstand bleibt gültig.
 
 Danke: **Nevio**, **DMkiller**, **Maria**, **Fabian**, alle Tester und die ganze Community.
 
-Testphase und Stable-Kriterien wie in v0.1.7: Stable v1.0.0 nach 14 Tagen ohne Pflichtfehler.
+Testphase und Stable-Kriterien wie in v0.1.7: Linie 1.x v1.0.0 nach 14 Tagen ohne Pflichtfehler.
 
 ## v0.1.7.3 (2026-10-31)
 
@@ -303,7 +303,7 @@ Unbound-Basis: 1.0.1 · Dein Spielstand bleibt gültig.
 
 ### Behoben
 - **Unsichtbare dritte Zeile:** In 26 Dialogboxen stand eine dritte Zeile, die das Spiel nicht anzeigt. Jetzt beginnt
-  dort eine neue Box – du liest alles.
+  dort eine neue Box: du liest alles.
 - **Englische Reste:** 21 Texte übersetzt, darunter Story-Szenen mit Lothar, ein Missionsziel, Kampfmeldungen
   (Luftballon, Fähigkeiten), der Uhr-Prüfbildschirm und zwei Rollen im Abspann.
 - **Offizielle Namen:** Schw. Flöte, Hackattack, Seegesang, Umwandlung 2 · Menüpunkt „Szenen-Skip“.
@@ -314,7 +314,7 @@ Unbound-Basis: 1.0.1 · Dein Spielstand bleibt gültig.
 
 Danke: **Nevio**, **DMkiller**, **Maria**, **Fabian**, alle Tester und die ganze Community.
 
-Testphase und Stable-Kriterien wie in v0.1.7: Stable v1.0.0 nach 14 Tagen ohne Pflichtfehler.
+Testphase und Stable-Kriterien wie in v0.1.7: Linie 1.x v1.0.0 nach 14 Tagen ohne Pflichtfehler.
 
 ## v0.1.7.2 (2026-10-25)
 
@@ -325,7 +325,7 @@ Unbound-Basis: 1.0.1
 ### Behoben
 - **Ruhmeshalle / Schwierigkeitsgrad:** Nach dem Postgame stand „Niveau: LeichtNiveau: Nach Story“ (Fehler aus v0.1.7.1).
   Jetzt einzeilig „Niveau: Leicht (Nach Story)“, vor dem Postgame „Niveau: Leicht“.
-- **Champ-Karte in der Ruhmeshalle:** „ZEIT“ statt „TIME“. v0.1.7.1 hatte eine andere Stelle erwischt – diesmal im Spiel
+- **Champ-Karte in der Ruhmeshalle:** „ZEIT“ statt „TIME“. v0.1.7.1 hatte eine andere Stelle erwischt, diesmal im Spiel
   geprüft.
 
 ### Neu im Test
@@ -334,7 +334,7 @@ Unbound-Basis: 1.0.1
 
 Danke: **DMkiller**, **Nevio**, **Leitplanke**, alle Tester und die ganze Community.
 
-Testphase und Stable-Kriterien wie in v0.1.7: Stable v1.0.0 nach 14 Tagen ohne Pflichtfehler.
+Testphase und Stable-Kriterien wie in v0.1.7: Linie 1.x v1.0.0 nach 14 Tagen ohne Pflichtfehler.
 
 ## v0.1.7.1 (2026-10-25)
 
@@ -349,11 +349,11 @@ Unbound-Basis: 1.0.1
 
 ### Bestätigt
 - **Quiz-Haus funktioniert mit deutschen Antworten** (klein, ohne Umlaute, z. B. „rocara“, „gruen“). Die Fragen kommen
-  zufällig – im Test-Bot nimmt das Spiel die deutsche Antwort an und lehnt die alte englische ab.
+  zufällig: im Test-Bot nimmt das Spiel die deutsche Antwort an und lehnt die alte englische ab.
 
 Danke: **DMkiller**, **Nevio**, **Leitplanke**, alle Tester und die ganze Community.
 
-Testphase und Stable-Kriterien wie in v0.1.7: Stable v1.0.0 nach 14 Tagen ohne Pflichtfehler.
+Testphase und Stable-Kriterien wie in v0.1.7: Linie 1.x v1.0.0 nach 14 Tagen ohne Pflichtfehler.
 
 ## v0.1.7 (2026-10-24)
 
@@ -362,7 +362,7 @@ Testphase und Stable-Kriterien wie in v0.1.7: Stable v1.0.0 nach 14 Tagen ohne P
 Unbound-Basis: 1.0.1
 
 Danke: **DMkiller**, **Leitplanke** (Quiz-Methode, Grafiken KP/ERF), **Fabian (Vegetarox)**, **Maria**, **luxaxy**, **fletchermops**, alle Tester –
-**scalyoh**, **amirez** und viele mehr – und die ganze Community.
+**scalyoh**, **amirez** und viele mehr: und die ganze Community.
 
 ### Behoben
 - **Kampftexte brechen nicht mehr direkt nach Namen um** („Fuegro / erhält …“, „Angriff von / Krawell“). Ursache:
@@ -375,23 +375,23 @@ Danke: **DMkiller**, **Leitplanke** (Quiz-Methode, Grafiken KP/ERF), **Fabian (V
 - **Werte-Menü** „KP“ / „ERF“ statt „HP“ / „EXP“, PC-Box „TEAM-POKÉMON“.
 - **Fähigkeits-Einblendung** ohne englisches Apostroph („Garados“ statt „Garados'“).
 - **Starterauswahl** mit deutschen Namen (Bauz, Flamiau, Robball …), Trainer „Schläger“ statt „Goon“.
-- **Quiz-Haus übersetzt**, Antworten auf Deutsch (ohne Umlaute, z. B. „gruen“) – bitte meldet, ob die Eingabe klappt.
+- **Quiz-Haus übersetzt**, Antworten auf Deutsch (ohne Umlaute, z. B. „gruen“): bitte meldet, ob die Eingabe klappt.
 - **Missionsbuch:** Status passt in die Spalte (Fertig / Offen / Neu), Beschreibungen passen in zwei Zeilen.
 - **Safari-Leiste** passt („Ende / Weiter / Skippen“); Ruhmeshalle „ZEIT“.
 - **Dialoge:** Gedankenstriche durch Punkt, Komma oder Doppelpunkt ersetzt, wo das Deutsche keinen braucht.
 
 ### Testphase
-- Bis zu **4 Wochen**. **Stable v1.0.0** kommt, sobald **14 Tage lang kein Pflichtfehler** gemeldet wurde.
+- Bis zu **4 Wochen**. **Linie 1.x v1.0.0** kommt, sobald **14 Tage lang kein Pflichtfehler** gemeldet wurde.
 - **Pflichtfehler:** englische Reste, Text läuft aus dem Fenster, Grammatik/Umlaute, Grafikfehler, Absturz/Speicherproblem.
-- **Erlaubt (kein Blocker):** Stil- und Begriffswünsche – die sammeln wir weiter.
+- **Erlaubt (kein Blocker):** Stil- und Begriffswünsche, die sammeln wir weiter.
 
 ### Neue automatische Prüfungen
-- **Laufzeit-Textlog:** Der Test-Bot schreibt jeden tatsächlich angezeigten Text mit – englische Wörter und Texte,
+- **Laufzeit-Textlog:** Der Test-Bot schreibt jeden tatsächlich angezeigten Text mit, englische Wörter und Texte,
   die aus dem Fenster laufen, werden gemeldet.
 - Umbruch an Namen, englische Artnamen in Auswahllisten, leere Textstellen.
 
 ### Noch offen (eigener Track)
-- **Pokédex-Einträge** im offiziellen Wortlaut der jeweiligen Edition (#117) – läuft als eigener Track, kein Fehler im Spielablauf.
+- **Pokédex-Einträge** im offiziellen Wortlaut der jeweiligen Edition (#117): läuft als eigener Track, kein Fehler im Spielablauf.
 
 ## v0.1.6 (2026-10-19)
 
@@ -400,11 +400,11 @@ Danke: **DMkiller**, **Leitplanke** (Quiz-Methode, Grafiken KP/ERF), **Fabian (V
 Unbound-Basis: 1.0.1
 
 Danke: **DMkiller** (Lesefluss, Eingrenzung), **Leitplanke** (Statuskürzel, Größe in m), **Fabian (Vegetarox)**,
-alle Tester – **luxaxy**, **fletchermops**, **scalyoh**, **amirez** und viele mehr – und die ganze Community.
+alle Tester: **luxaxy**, **fletchermops**, **scalyoh**, **amirez** und viele mehr, und die ganze Community.
 
 ### Highlights
 - **Liga-Grafikfehler endgültig behoben (Ursache gefunden):** Beim Einbau der deutschen Texte wurden in den
-  komprimierten Kampfhintergründen einzelne Bytes verändert, die zufällig wie Textverweise aussahen – daher das
+  komprimierten Kampfhintergründen einzelne Bytes verändert, die zufällig wie Textverweise aussahen: daher das
   Pixeln beim Einblenden der Top Vier. Grafikdaten werden jetzt nie mehr angefasst; Bild für Bild geprüft gegen
   das englische Original.
 - **Kampftexte in der Gegenwart** wie in den offiziellen Spielen („setzt … ein“, „ist besiegt“).
@@ -430,8 +430,8 @@ alle Tester – **luxaxy**, **fletchermops**, **scalyoh**, **amirez** und viele 
   englische Reste auch in Skript-Texten, Satzende/Textbox, Fähigkeitsnamen offiziell, Gegenwart in Kampftexten.
 
 ### Bekannt / noch offen
-- Stockwerk-Anzeigen (B2F, 1F …), Abspann-Schild „DAS ENDE“, Markt-Schild – Grafik, folgt mit dem Port.
-- „Arenaleiterin“ im Kampf-Intro, Datum im deutschen Format – braucht Code, folgt mit dem Port.
+- Stockwerk-Anzeigen (B2F, 1F …), Abspann-Schild „DAS ENDE“, Markt-Schild: Grafik, folgt mit dem Port.
+- „Arenaleiterin“ im Kampf-Intro, Datum im deutschen Format: braucht Code, folgt mit dem Port.
 
 ## v0.1.5 (2026-10-18)
 
@@ -442,21 +442,21 @@ Unbound-Basis: 1.0.1
 Danke: Grafikfehler von **Nevio** gefunden, von **DMkiller** eingegrenzt.
 
 ### Hotfix: Entschuldigung, Grafikfehler Top Vier jetzt vollständig behoben
-- **Kampfhintergründe Top Vier / Champ:** v0.1.4 hielt betroffene Grafikbereiche nur zum Teil frei – große
+- **Kampfhintergründe Top Vier / Champ:** v0.1.4 hielt betroffene Grafikbereiche nur zum Teil frei, große
   Kampfgrafiken wurden dahinter trotzdem von Text überschrieben. Jetzt bleibt jeder Bereich, auf den das Spiel
   zeigt, komplett frei, auch Einträge in Grafiktabellen. Geprüft in Kämpfen gegen alle Top Vier, den Champ und drei
   weitere Kampfhintergründe (Arena, Wald, Höhle): Hintergründe wie im englischen Original.
 - **TM-Box:** alle Beschreibungen von TM01–TM120 und VM01–08 passen in den Kasten; „HM01–08“ heißt jetzt
   „VM01–08“.
-- **Statuswerte deutsch:** KP, Angr., Vert., Init., SpAng, SpVert – Level-up-Box, Statusseite, Vitamine.
+- **Statuswerte deutsch:** KP, Angr., Vert., Init., SpAng, SpVert, Level-up-Box, Statusseite, Vitamine.
 - **Optionen:** Musiktitel laufen nicht mehr aus dem Feld (z. B. „Galar-Wildkampf“ statt „Kampf! Galar-Wild-P…“).
 - **DexNav:** „Wasser“; Tastenzeile „Merken / Zurück“ passt in die Zeile.
 
 ### Kampftexte
-- Gegnerische Pokémon heißen jetzt „Gegner Libelldra“ (wilde: „Wild-Pikachu“) – grammatisch überall richtig
+- Gegnerische Pokémon heißen jetzt „Gegner Libelldra“ (wilde: „Wild-Pikachu“), grammatisch überall richtig
   („Angriff von Gegner Libelldra sinkt“ statt „von Gegnerisches …“), und lange Sätze laufen nicht mehr aus der Box.
 - Kampftexte **teilweise** in der Gegenwart wie in den offiziellen Spielen („Maulwurf schickt Stalobor in den
-  Kampf!“, „setzt … ein“, „ruft … zurück“) – der Rest folgt in v0.1.6.
+  Kampf!“, „setzt … ein“, „ruft … zurück“): der Rest folgt in v0.1.6.
 - „erhält spezielle … E.-Punkte“ (offizieller Wortlaut), „reagiert auf den Mega-Armreif von …“.
 
 ### Außerdem
@@ -479,16 +479,16 @@ Danke: Grafikfehler von **Nevio** gefunden, von **DMkiller** eingegrenzt.
 
 ## v0.1.4 (17.10.2026)
 Danke an **DMkiller** (Hinweis zu den Liga-Grafikfehlern) und **Leitplanke** (Pokédex-Code für Kilogramm)!
-- **Grafikfehler im Kampf bei Siegesstraße / Top Vier behoben** – als Fehlerklasse: 36 Speicherstellen, die das Spiel
+- **Grafikfehler im Kampf bei Siegesstraße / Top Vier behoben**: als Fehlerklasse: 36 Speicherstellen, die das Spiel
   für Kampfhintergründe liest, werden freigehalten; neue automatische Prüfung.
 - **Pokédex-Gewicht in Kilogramm** („11,0 kg“).
-- **Namen:** Moloch (statt „Big Mo“), Arabella, Wissenschafts-Syndikat, Mühlensippe – überall einheitlich.
+- **Namen:** Moloch (statt „Big Mo“), Arabella, Wissenschafts-Syndikat, Mühlensippe, überall einheitlich.
 - **Wetter offiziell** (Regen, Sandsturm); Attackenseite und TM-Kasten mit demselben Text; „Moment …“ statt „Warte …“.
 - **Lesefluss:** neuer Satz nach Satzende beginnt eine neue Textbox (60 Texte).
 Details: [Release v0.1.4](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v0.1.4).
 
 ## v0.1.3 (12.10.2026)
-- **Lesefluss:** neue Textbox nur noch dort, wo das Original eine beginnt – kein Neustart mitten im Satz mehr
+- **Lesefluss:** neue Textbox nur noch dort, wo das Original eine beginnt, kein Neustart mitten im Satz mehr
   (rund 270 Texte, vor allem späte Story).
 - **Shops/Preislisten deutsch** (fast 100 Zeilen: Spielhalle, BP-Tausch, Attacken-Lehrer, TM-Listen, Café), **Münzen**
   statt „Coins“; Level-up-Fenster **Max. KP**.
@@ -497,7 +497,7 @@ Details: [Release v0.1.4](https://github.com/pokemon-unbound-de/pokemon-unbound-
 - **Storyfiguren:** Maulwurf, Stachel, Lilli, Timo.
 Details: [Release v0.1.3](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v0.1.3).
 
-## v0.1.2 – Hotfix (11.10.2026)
+## v0.1.2: Hotfix (11.10.2026)
 - **PC-Menü** wieder komplett deutsch (Regression aus v0.1.1): Pokémon nehmen / ablegen / bewegen, Items bewegen, Tschüss!
 - **Mengen:** kein englisches Plural-„s“ mehr („2× Traumnebel erhalten!“); Fundmeldungen für mehrere Items deutsch
   („Lila hat 2× Äther gefunden!“).
@@ -505,7 +505,7 @@ Details: [Release v0.1.3](https://github.com/pokemon-unbound-de/pokemon-unbound-
 - Neue Prüfungen: Mengen-Vorlagen, alte Namensvarianten, Regressions-Prüfung gegen das letzte Release.
 Details: [Release v0.1.2](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v0.1.2).
 
-## v0.1.1 – Fix-Update (11.10.2026)
+## v0.1.1: Fix-Update (11.10.2026)
 Behebt die gemeldeten Fehler als **Fehlerklassen** (überall im Spiel, mit neuer automatischer Prüfung je Klasse):
 - **Namen:** Wermut, Wega, Alice, Frida einheitlich; Artnamen gegen PokéWiki geprüft (z. B. Krawell, Krarmor,
   Lauchzelot, Porenta); Trainer auf Routen tragen deutsche und internationale Namen.
@@ -518,9 +518,9 @@ Behebt die gemeldeten Fehler als **Fehlerklassen** (überall im Spiel, mit neuer
 - **Offizielle Begriffe:** Kampfmeldungen und Trainerklassen nach dem offiziellen deutschen Wortlaut; „3× Trank“.
 Details: [Release v0.1.1](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v0.1.1).
 
-## v0.1 – Public Beta (08.10.2026)
+## v0.1: Public Beta (08.10.2026)
 Erste öffentliche Beta: Story, Dialoge, Kämpfe, Menüs, Items, Attacken, Fähigkeiten und Missionsbuch auf Deutsch,
 deutscher Titelbildschirm und Menügrafiken. Basis Unbound v1.0.1. Details: [Release v0.1-beta](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v0.1-beta).
 
 ## v0.1-alpha-de (August 2026)
-Erste öffentliche Dokumentation und Screenshots – kein Patch, keine ROM.
+Erste öffentliche Dokumentation und Screenshots: kein Patch, keine ROM.

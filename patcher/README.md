@@ -1,4 +1,4 @@
-# Patch-Seite – Pokémon Unbound auf Deutsch
+# Patch-Seite: Pokémon Unbound auf Deutsch
 
 Statische Seite für GitHub Pages: patcht die eigene **Pokémon FireRed (USA), Rev 0** direkt im Browser mit dem
 deutschen Patch des neuesten Releases. Die ROM verlässt den Browser nicht; es werden keine ROMs bereitgestellt.
@@ -10,7 +10,7 @@ deutschen Patch des neuesten Releases. Die ROM verlässt den Browser nicht; es w
 - Die Seite prüft vor dem Download die MD5 der erzeugten ROM gegen `release.json` (sonst kein Download).
 - Statistik ist aus (`stats_config.json`: `enabled: false`).
 
-## Port-Beta (Unbound 2.1.1.1) – Feature-Flag, Standard AUS
+## Port-Beta (Unbound 2.1.1.1): Feature-Flag, Standard AUS
 
 `release.json` hat den optionalen Block `port`. Solange `port.enabled` `false` ist (Stand jetzt), liefert die Seite
 keinen Port-Patch aus: eine erkannte Unbound-EN-2.1.1.1-ROM (MD5 `9cad8e77…`) bekommt die Meldung „Port-Beta noch

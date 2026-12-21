@@ -19,6 +19,6 @@ Stand: November 2026. Aktuelle Version: siehe [Releases](https://github.com/poke
 
 ## Dauerhaft
 
-- Nur Patches veröffentlichen – keine ROMs, Spielstände-Archive oder kommerziellen Assets.
+- Nur Patches veröffentlichen, keine ROMs, Spielstände-Archive oder kommerziellen Assets.
 - Patch-Seite (Browser) und Release-Seite zeigen immer die neueste reguläre Version.
 - Mithilfe beim Gegenlesen, bei Begriffen und Screenshots: [CONTRIBUTING.md](CONTRIBUTING.md).

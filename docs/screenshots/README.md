@@ -19,12 +19,12 @@ P1:
 - Poké Mart
 - Mission/Quest Log
 - Town Map
-- ordinary NPC dialogue — ✅ covered (added Aug 2026; more variants welcome)
+- ordinary NPC dialogue: ✅ covered (added Aug 2026; more variants welcome)
 
 P2:
 
 - Save Screen
-- PC access menu — ✅ covered (added Aug 2026)
+- PC access menu: ✅ covered (added Aug 2026)
 - PC Storage (box view)
-- Settings — ✅ covered (added Aug 2026)
+- Settings: ✅ covered (added Aug 2026)
 - additional overworld examples

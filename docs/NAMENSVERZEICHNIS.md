@@ -1,6 +1,6 @@
-# Namensverzeichnis – Pokémon Unbound auf Deutsch
+# Namensverzeichnis: Pokémon Unbound auf Deutsch
 
-Deutsche Namen der Fan-Übersetzung mit dem englischen Original – für Wiki, Guides und Suche. Automatisch erzeugt aus den Namenstabellen des Projekts (Stand 18.10.2026); *vorläufig* = Name noch nicht final entschieden. Pokémon, Attacken, Items und Fähigkeiten folgen den offiziellen deutschen Namen ([PokéWiki](https://www.pokewiki.de/)).
+Deutsche Namen der Fan-Übersetzung mit dem englischen Original, für Wiki, Guides und Suche. Automatisch erzeugt aus den Namenstabellen des Projekts (Stand 18.10.2026); *vorläufig* = Name noch nicht final entschieden. Pokémon, Attacken, Items und Fähigkeiten folgen den offiziellen deutschen Namen ([PokéWiki](https://www.pokewiki.de/)).
 
 ## Figuren (36)
 
