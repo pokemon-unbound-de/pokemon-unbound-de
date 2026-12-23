@@ -62,14 +62,13 @@ Mach einen Thread im Discord-Forum `#stable-bugs` auf oder schreib ein [Issue](h
 <details>
 <summary>Was wir schon kennen</summary>
 
-<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 21.12.2026) -->
+<!-- BEKANNT:START (automatisch aus der Fehlerliste, Stand 23.12.2026) -->
 - Link-Kampf in der Version für Unbound 2.1.1.1 reparieren (FR-Routine beschädigt)
 - Dialogwerkstatt: Spielbegriffe noch änderbar, Vorschau doppelt *(eigener Track)*
-- Weitere Karten mit Map-Skript-Tabelle voller Fremdbytes
 - komplette Liste: angehefteter Beitrag **„📌 Bekannte Fehler“** in [`#bekannte-fehler`](https://discord.com/channels/1536411206691328088/1569384805743992882) auf [Discord](https://discord.gg/fSkhHppgcv).
 <!-- BEKANNT:ENDE -->
 
-<!-- FEHLERLISTE:START (automatisch, Stand 21.12.2026) -->
+<!-- FEHLERLISTE:START (automatisch, Stand 23.12.2026) -->
 ## Fehlerliste für Interessierte und Mitentwickler
 
 Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKANNTE_FEHLER.md)** (automatisch aus unserer Fehlerliste erzeugt).
@@ -102,7 +101,7 @@ Pokémon Unbound ist ein Spiel von **Skeli** und Team. Deutsche Fan-Übersetzung
 <details>
 <summary>Meilensteine und Mitmachen</summary>
 
-<!-- MEILENSTEINE:START (automatisch, Stand 21.12.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 23.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
