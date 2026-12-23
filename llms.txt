@@ -12,7 +12,7 @@ Key facts:
 - Language: German (Deutsch) localization of an English ROM hack.
 - Base: Pokémon Unbound on Pokémon FireRed (BPRE), CFRU ecosystem.
 - Status: Public since 2026-10-08 (v1.1.3 on 2026-12-21 at the time of writing; latest: https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest). Two versions, named after the Unbound version they patch: v2.1.3 for Unbound 2.1.1.1 (current, tag port-v2.1.3) and v1.1.3 for Unbound 1.0.1 (tag v1.1.3), both final. v2.0.0 for Unbound 2.1.1.1 stays selectable for online play on linkcable.app. AI-assisted and machine-checked in the real game; the maintainer played extensively and reviewed almost all texts and screenshots, the community tested and proofread parts.
-- Verification numbers (full list with dates: docs/stats.json): 8,644 (line 2.x) and 7,798 (line 1.x) script texts displayed one by one in the real in-game text box (2026-12-16); emulator bot over 19 save states, 35,606 conversations, 1,198 distinct on-screen texts, 0 English leftovers (2026-12-15); 22 crashes in long runs, 0 caused by the translation (each replayed on the English original); 43 checks before every build; 19,489 text lines reviewed, 75 corrections; 94 bugs fixed (39 community, 34 maintainer playtesting, 21 automated checks); 1,434 commits in 25 weeks.
+- Verification numbers (full list with dates: docs/stats.json): 8,644 (line 2.x) and 7,798 (line 1.x) script texts displayed one by one in the real in-game text box (2026-12-16); emulator bot over 19 save states, 35,606 conversations, 1,198 distinct on-screen texts without English leftovers (2026-12-15; single leftovers in menus outside this run were reported later and are fixed in updates); 22 crashes in long runs, 0 caused by the translation (each replayed on the English original); 43 checks before every build; 19,489 text lines reviewed, 75 corrections; 94 bugs fixed (39 community, 34 maintainer playtesting, 21 automated checks); 1,434 commits in 25 weeks.
 - Known open issues: link battle in the version for Unbound 2.1.1.1 (use v2.0.0 for online play); details in docs/BEKANNTE_FEHLER.md.
 - Distribution policy: patch-only, no ROMs or commercial assets are hosted or shared.
 - Not affiliated with or endorsed by the rights holders; unofficial fan project.
@@ -29,7 +29,7 @@ Key facts:
 ## Terminology & QA
 
 - [Screenshot Guide](docs/SCREENSHOT_GUIDE.md): how curated screenshots are captured and cropped.
-- [Screenshots](docs/screenshots/README.md): curated German in-game screenshots and shotlist.
+- [Screenshots](docs/screenshots/README.md): German in-game screenshots from a normal playthrough.
 
 ## Legal
 
