@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['patcher/**', '.github/workflows/patcher-pages.yml']
+    paths: ['patcher/**', 'website/**', '.github/workflows/patcher-pages.yml']
 permissions:
   contents: read
   pages: write
@@ -40,7 +40,7 @@ jobs:
         run: python patcher/sync_release.py --check --expect-version "${{ github.event.release.tag_name }}"
       - name: Package site without ROMs or QA files
         run: |
-          if find patcher -type f \( -iname '*.gba' -o -iname '*.sav' -o -iname '*.ss0' \) | grep -q .; then
+          if find patcher website -type f \( -iname '*.gba' -o -iname '*.sav' -o -iname '*.ss0' \) | grep -q .; then
             echo 'STOP: ROM/save found in patcher source'; exit 1
           fi
           mkdir -p "$RUNNER_TEMP/patcher-site"
@@ -48,6 +48,7 @@ jobs:
           cp -R patcher/rom-patcher-js patcher/patches "$RUNNER_TEMP/patcher-site/"
           mkdir -p "$RUNNER_TEMP/patcher-site/assets"
           cp patcher/assets/aklove_cutout.png "$RUNNER_TEMP/patcher-site/assets/"
+          cp -R website "$RUNNER_TEMP/patcher-site/spiel"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
