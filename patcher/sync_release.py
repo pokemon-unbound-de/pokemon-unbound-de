@@ -23,7 +23,12 @@ UNBOUND_CRC32 = 0x95EA47FC
 
 def fetch(url, binary=True):
     accept = "application/octet-stream" if binary else "application/vnd.github+json"
-    request = Request(url, headers={"User-Agent": "unbound-de-patcher-sync", "Accept": accept})
+    headers = {"User-Agent": "unbound-de-patcher-sync", "Accept": accept}
+    # Ohne Anmeldung gilt das Limit je IP, das sich fremde Actions-Läufe teilen (23.12.: 403 beim Ausliefern)
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = "Bearer " + token
+    request = Request(url, headers=headers)
     with urlopen(request, timeout=60) as response:
         return response.read()
 

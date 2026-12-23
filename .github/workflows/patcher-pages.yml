@@ -30,6 +30,8 @@ jobs:
         with:
           python-version: '3.13'
       - name: Sync latest public release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           for attempt in 1 2 3 4 5 6; do
             if python patcher/sync_release.py --expect-version "${{ github.event.release.tag_name }}"; then exit 0; fi
@@ -37,6 +39,8 @@ jobs:
           done
           exit 1
       - name: Verify latest public release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python patcher/sync_release.py --check --expect-version "${{ github.event.release.tag_name }}"
       - name: Package site without ROMs or QA files
         run: |
