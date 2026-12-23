@@ -1,0 +1,86 @@
+/* Farben aus dem Spiel: Nachthimmel und Gold vom Titelbild, Violett vom Kampffenster, Weiß/Gold vom Dialogfenster */
+@font-face{font-family:Borrius;src:url(schrift/borrius.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(schrift/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--nacht:#0d0a1c;--tief:#171130;--violett:#6b4a9c;--flieder:#b9a4dc;--gold:#f0b03c;--papier:#f8f8f8;--tinte:#4e4a5c;--blau:#3a55c0;--text:#ece7f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nacht);color:var(--text);font:400 1.0625rem/1.6 "DM Sans",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+a{color:var(--gold);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.sprung{position:absolute;left:-999px}.sprung:focus{left:1rem;top:1rem;z-index:9}
+section,footer{max-width:1180px;margin:0 auto;padding:clamp(3.5rem,8vw,6.5rem) clamp(1rem,4vw,2.5rem)}
+/* Pixelschrift nur in Vielfachen von 16 px, sonst werden die Punkte ungleich */
+.menue a,.liste button,.knopf,.dialog p,figcaption{font-family:Borrius,monospace;font-weight:400;-webkit-font-smoothing:none}
+h1,h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;font-weight:800;letter-spacing:-.025em;margin:0 0 1rem;color:#fff;text-wrap:balance}
+h3{font-size:1.5rem;line-height:1.25;font-weight:700;margin:0 0 1rem;color:#2c2740}
+.vor{max-width:62ch;margin:0 0 2rem;color:var(--flieder)}
+.klein{font-size:.9rem}
+
+.titel{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,960px) minmax(300px,400px);justify-content:center;gap:clamp(1.5rem,3.5vw,3.5rem);align-items:center;max-width:none;min-height:min(100vh,900px);padding-block:3rem}
+.titel::before{content:"";position:absolute;inset:-80px;z-index:-1;background:url(bilder/titel.png) center/cover;filter:blur(64px) brightness(.32) saturate(1.7)}
+.titel::after{content:"";position:absolute;inset:auto 0 0;height:30%;z-index:-1;background:linear-gradient(transparent,var(--nacht))}
+.schirm img{width:100%;box-shadow:0 0 0 4px #000,0 24px 80px #000a}
+.start h1{font-size:clamp(2rem,3.4vw,3rem)}
+.start p{margin:0 0 1.75rem;color:var(--text)}
+.menue{background:var(--papier);border:4px solid var(--violett);outline:4px solid #2a1c4a;padding:12px 16px;display:grid}
+.menue a{font-size:32px;line-height:44px;color:var(--tinte);text-decoration:none;padding-left:32px;position:relative}
+.menue a:first-child::before,.menue a:hover::before,.menue a:focus-visible::before{content:"";position:absolute;left:4px;top:10px;border:solid transparent;border-width:12px 0 12px 14px;border-left-color:var(--tinte)}
+.menue:hover a:first-child:not(:hover)::before{content:none}
+.menue a:hover,.menue a:focus-visible{color:var(--blau)}
+
+.reise{max-width:1400px}
+.betrachter{display:grid;grid-template-columns:minmax(0,960px) minmax(230px,1fr);gap:0;align-items:start}
+.betrachter figure{margin:0;background:var(--violett);border-bottom:4px solid var(--gold)}
+.betrachter img{width:100%}
+.betrachter figcaption{padding:14px 20px 16px;font-size:32px;line-height:36px;min-height:104px;color:#fff;border-top:4px solid var(--gold)}
+.liste{display:grid;background:var(--tief)}
+.liste button{font-size:32px;line-height:36px;text-align:left;background:none;border:0;border-bottom:2px solid #2a2150;color:var(--flieder);padding:11px 16px 11px 40px;cursor:pointer;position:relative}
+.liste button:hover{color:#fff}
+.liste button[aria-pressed=true]{background:#2a2150;color:#fff}
+.liste button[aria-pressed=true]::before{content:"";position:absolute;left:14px;top:17px;border:solid transparent;border-width:12px 0 12px 14px;border-left-color:var(--gold)}
+
+.version{max-width:none;background:#ebe5f4;color:#2c2740}.version>*{max-width:1100px;margin-inline:auto}.version h2{color:#2c2740}
+.staende{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-block:2rem 2.5rem}
+.staende article{background:var(--papier);color:var(--tinte);padding:24px 28px;border:solid var(--gold);border-width:0 12px;display:flex;flex-direction:column}
+.staende dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1.5rem;margin:auto 0 1.5rem;font-weight:500}
+.staende dt{color:#6d6880}.staende dd{margin:0}
+.staende p{margin:0 0 .5rem}.staende .klein a{color:var(--blau)}
+.knopf{display:block;text-align:center;font-size:32px;line-height:36px;padding:10px 16px 12px;background:var(--violett);color:#fff;text-decoration:none;box-shadow:inset 0 -4px #4b3172}
+.knopf:hover{background:#7d59b3}
+.knopf:active{box-shadow:inset 0 4px #4b3172}
+.schritte{padding-left:1.4rem}.schritte li{margin:.5rem 0;padding-left:.4rem}.schritte li::marker{color:var(--violett);font-weight:700}
+
+.werkstatt>.vor{max-width:68ch}
+.probe{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:.5rem 2rem;align-items:start}
+.probe label,.probe #urteil{grid-column:1}.probe .dialog{grid-column:2;grid-row:1/4}
+.probe label{font-weight:600}
+textarea{font:inherit;width:100%;background:var(--tief);color:#fff;border:2px solid var(--violett);padding:.75rem 1rem;resize:none}
+.dialog{--px:3px;width:calc(240*var(--px));max-width:100%;background:var(--papier);border:solid var(--gold);border-width:0 calc(4*var(--px));box-shadow:0 0 0 var(--px) #34303f;height:calc(44*var(--px));padding:calc(5*var(--px)) 0 0 calc(12*var(--px));overflow:hidden;margin:var(--px) 0}
+.dialog p{margin:0;white-space:pre;font-size:calc(16*var(--px));line-height:calc(16*var(--px));height:calc(16*var(--px));color:var(--blau)}
+.dialog p.zu{color:#c8283c}
+#urteil{margin:0;min-height:1.6em;color:var(--gold);font-weight:600}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.5rem;margin:3.5rem 0 1.5rem}
+.paar figure{margin:0}.paar figcaption{font-size:32px;line-height:40px;color:var(--flieder)}
+.paar>p{grid-column:1/-1;margin:0;max-width:62ch}
+
+details{border-bottom:2px solid #2a2150}
+summary{font-size:1.25rem;font-weight:600;line-height:1.4;padding:16px 0;cursor:pointer;color:#fff}
+summary::marker{color:var(--gold)}
+details p{max-width:62ch;margin:0 0 1.25rem}
+
+footer{border-top:4px solid var(--violett);padding-block:3rem;max-width:none}
+footer p{max-width:1100px;margin:0 auto 1rem}footer p:nth-child(2){display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+.dank{font-size:1.2rem}footer .klein{color:var(--flieder)}
+
+@media (min-width:761px) and (max-width:1120px){.probe{grid-template-columns:minmax(0,1fr)}.probe .dialog{grid-column:1;grid-row:auto}}
+@media (max-width:980px){
+.titel,.betrachter{grid-template-columns:minmax(0,1fr);min-height:0}
+.titel{padding-top:0}.schirm{margin:0 calc(-1*clamp(1rem,4vw,2.5rem))}
+.liste{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+.staende{grid-template-columns:1fr}.probe{grid-template-columns:minmax(0,1fr)}.probe .dialog{grid-column:1;grid-row:auto}.dialog{--px:calc((100vw - 2rem)/240)}
+.betrachter figcaption{font-size:16px;line-height:24px;min-height:84px;font-family:"DM Sans",sans-serif}
+.liste button{font-size:16px;line-height:24px;padding:10px 8px 10px 26px;font-family:"DM Sans",sans-serif}.liste button[aria-pressed=true]::before{left:10px;top:14px;border-width:8px 0 8px 9px}
+.reise .betrachter{margin:0 -1rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
