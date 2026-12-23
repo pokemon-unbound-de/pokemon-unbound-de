@@ -1,5 +1,229 @@
 # Pokémon Unbound auf Deutsch: Änderungsprotokoll
 
+## v2.1.4 / v1.1.4 (2026-12-23)
+
+Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.
+
+| Linie | Unbound-Version | Neue deutsche Version | Für wen |
+|---|---|---|---|
+| 2.x | 2.1.1.1 | **v2.1.4** | empfohlen für neue Spielstände |
+| 1.x | 1.0.1 | **v1.1.4** | für bestehende 1.0.1-Spielstände |
+
+Deine Spielstände bleiben gültig. **Sichere sie trotzdem vor dem Update.** Welche Version du spielst, steht unten rechts im Titelbild.
+
+Danke an Maria, DMkiller, Leitplanke und Fabian sowie an alle, die uns Fehler und Screenshots geschickt haben.
+
+### v2.1.4 (Linie 2.x, Unbound 2.1.1.1)
+
+- **Anrede:** In mehr als 150 Texten richtet sich die Anrede jetzt danach, ob du als Junge oder als Mädchen spielst, zum Beispiel „wahre Wächterin von Borrius“ oder „die Erobererin“. Bisher stand dort fast immer die männliche Form.
+- **Meistertitel:** Der Glückwunsch nach dem Titelkampf passt jetzt für beide Spielfiguren: „Meistertitel der Ozeane“.
+- **Fähigkeiten-Fenster im Kampf:** Große Umlaute und lange Namen sind nicht mehr abgeschnitten.
+- **Item-Namen:** Viele Abkürzungen sind ausgeschrieben, zum Beispiel „Silberkronkorken“ statt „Silberkronk.“.
+- **Neue Mission:** Zu lange Beschreibungen passen jetzt in das Fenster.
+- **Farbige Wörter:** Farben heben jetzt das richtige Wort hervor, zum Beispiel den Buchstaben im Passwort-Hinweis.
+- **Kürzel ausgeschrieben:** In mehr als 110 Texten zu Attacken, Fähigkeiten und Items stehen ganze Wörter statt „Sp.-Ang.“, „Vert.“ oder „evtl.“.
+- **Statuswerte im Kampf:** „Sp.-Verteidigung“ statt „SpVert“ und „Spezial-Angriff“ statt „SpAng“. Auch „drastischgestiegen“ und der Satz an der Saftbar sind berichtigt.
+- **Kampftexte:** Rund 30 Meldungen stimmen jetzt grammatisch, zum Beispiel „Wildes Taubsi verliert seinen Traum!“ statt „Wildes Taubsis Traum wurde gefressen!“.
+- **Schlohkraut:** Die Meldung im Kampf sagt jetzt, dass gesenkte Werte zurückgesetzt werden, nicht der Status.
+- **Antisia:** Molochs Scherz nach dem Arenakampf passt jetzt zu seinem deutschen Namen: „Ab heute gehörst du zum Moloch“, und die Motorräder machen „BRUMM“ statt „VROOM“.
+- **Englische Storynamen:** Moloch und Maulwurf heißen mit dieser Einstellung jetzt Big Mo und Moleman, und die kleine Namensbox zeigt auch Barbs statt Stachel.
+- **Sprüche:** Der Schwarzhändler sagt „Kumpel“ statt „Funke“, und am Inverskampf-Haus steht „Hier kämpft man verkehrt herum!“.
+- **Route 13:** Osean nennt sich „Meister der Ozeane“, damit das Wortspiel mit seinem Namen aufgeht.
+- **Pionskora:** Ein Rüpel ruft das richtige Pokémon statt „Skorgla“.
+- **Pokédex:** Mehr als 20 Einträge sind berichtigt.
+- **Geburtstag:** In der Umfrage in Bellinburg startet der Auswahlpfeil beim Tag statt beim Jahr.
+- **Titelbild:** „DRÜCKE START“ blinkt wieder: weiß an, dann ganz weg.
+- **Würfel:** Der Hinweis „START Sortieren“ steht nur noch da, wo sich der Würfel sortieren lässt. Im Kampf, beim Ablegen am PC, beim Verkaufen und beim Geben ist er weg.
+- **Schattenbasis:** Rüpel siezen dich als Lothar jetzt durchgehend.
+- **Kampfstätte:** Drei Sätze richtig gebeugt („zur Kampfstätte“, „in der Kampfstätte“), ein englischer Rest übersetzt, „sein tägliches Juwel“ statt „seinen täglichen Juwel“.
+- **Kampftexte (Vorsorge):** Drei lange Meldungen passen jetzt auch mit langen Namen ganz ins Fenster.
+- **Ring-Herausforderung (Vorsorge):** Die Meldung bei gesperrten Attacken ist jetzt ganz deutsch.
+- **Kampfzone:** Die Frage zum Endboss einer Mission wird nicht mehr abgeschnitten.
+- **Eishöhle:** Der Satz zum Braille-Konverter ist vollständig und passt in das Textfenster.
+- **Route 9:** Das Wegschild nennt den Autl-Wald wie die Karte.
+- **Blizzardia:** „Tafelwasser“ heißt im Gespräch jetzt wie das Item.
+- **Frosthöhen:** Aus der falschen „Spieluhr“ wurde die eigene Uhr des Spiels, und eine Figur freut sich über die deutsche Fassung.
+- **Knopf-Symbole:** A, B, L, R, START und SELECT sehen in Texten jetzt aus wie richtige Tasten.
+- **Menüs:** „Wähle ein Pokémon.“ statt „Wähle Pokémon.“, „Zurück“ statt „Abbr.“ und „Zur.“, „Registrieren“ statt „Registr.“. Im Bericht steht „Fundort: Route 7, Lv. 23.“ statt „Getroffen in Route 7 auf Lv. 23.“. In den Optionen ist der Pfeil neben der Navi-Suche wieder ganz zu sehen.
+- **Einstellungen:** Das Spiel friert nicht mehr ein, wenn du den „R-Tastenmodus“ verstellst. Der Fehler kam aus unserer Version.
+- **Einheitliche Namen:** Das „Maulwurfsvolk“ ist überall gleich geschrieben, und im Pokémon-Center heißt es durchgehend „Pokémon-Kabel-Klub“.
+- **Englische Reste:** Im Safari-Spiel steht „Nächstes“ statt „Skip“. Die Startschrift „Bereit..“ war schon deutsch und passt jetzt auch im Aussehen zu „Start!“. In den Einstellungen heißt es „Szenen auslassen“ statt „Szenen-Skip“.
+- **Deine eigene Bande:** Im Kampf in Antisia steht jetzt „Schwarze“ statt „Schwarz“ vor deinem Namen, passend zu den anderen Banden. Moloch sagt „die Schwarzen“ statt „die Black“.
+- **Angler und Wegschild:** Zur Superangel heißt es jetzt „Dann soll sie dir gehören.“. Am Ausgang nach Tehldorf steht „O“ für Osten statt „E“.
+- **Missionslog:** „Schlechte Babysitterin“ nennt jetzt Route 8, wo der ausgerissene Junge steckt.
+- **Kampf:** Endet Lichtschild oder Reflektor, sagt das Spiel jetzt, welches Team nicht mehr geschützt ist.
+- **Auswahllisten:** In Listen mit vier Einträgen ist die letzte Zeile nicht mehr unten abgeschnitten. Der Fehler steckt schon im Original.
+- **Agent Wega:** Heißt jetzt auch im Kampf so, nicht mehr „Véga“.
+- **Maxima:** Die Rückfrage passt jetzt zu jedem Mega-Item: „Mega-Ring? Ist das deine Wahl?“
+- **Spielhalle:** In der Preisliste steht „Fähigk.-Kapsel“ statt „Fähigk.-Pille“, und die Preise haben mehr Abstand.
+- **Wer beginnt:** Kampfregeln und Kampfzonen-Parcours sagen klar, dass du wählst, wer den Kampf beginnt. Auch die Gegner-Vorschau bei Teamgröße 6:6 fragt jetzt danach statt nach einem „Anführer“. Der Angler spricht vom „ersten Pokémon“.
+- **Kleinigkeiten:** Ein Satz zu geschenkten Pokémon ist vollständig, ein Rüpel heißt durchgehend Ronny, und alle Schilder sagen „Trainer-Tipps!“.
+- **Kampf, Beeren:** „Knarksel tankt Kraft mit Lansatbeere!“ ersetzt einen Satz mit falschem Artikel vor dem Beerennamen.
+- **Sprache:** Rund 700 Texte klingen natürlicher oder sind grammatisch berichtigt, zum Beispiel „Viel Spaß im Konnex-Klub!“.
+- **Verbindungskampf:** Das Ergebnis heißt „Remis“ und „Niederlage“ statt „Rem“ und „Nied“.
+- **Pokédex-Navi:** Heißt jetzt auch in den letzten Gesprächen so, mit richtigem Artikel.
+- **Schilder und Gespräche:** Aus „Sandbox-Modus“ wurde überall „Freier Modus“, der Tipp zur Team-Liste sagt „zum ersten im Team“, und der Satz im Magnolien-Café ist berichtigt.
+
+### v1.1.4 (Linie 1.x, Unbound 1.0.1)
+
+- **Anrede:** In mehr als 150 Texten richtet sich die Anrede jetzt danach, ob du als Junge oder als Mädchen spielst, zum Beispiel „wahre Wächterin von Borrius“ oder „die Erobererin“. Bisher stand dort fast immer die männliche Form.
+- **Meistertitel:** Der Glückwunsch nach dem Titelkampf passt jetzt für beide Spielfiguren: „Meistertitel der Ozeane“.
+- **Fähigkeiten-Fenster im Kampf:** Große Umlaute und lange Namen sind nicht mehr abgeschnitten.
+- **Item-Namen:** Viele Abkürzungen sind ausgeschrieben, zum Beispiel „Silberkronkorken“ statt „Silberkronk.“. Lange Namen laufen im Laden nicht mehr ineinander.
+- **Farbige Wörter:** Farben heben jetzt das richtige Wort hervor, zum Beispiel den Buchstaben im Passwort-Hinweis.
+- **Kürzel ausgeschrieben:** In mehr als 110 Texten zu Attacken, Fähigkeiten und Items stehen ganze Wörter statt „Sp.-Ang.“, „Vert.“ oder „evtl.“.
+- **Statuswerte im Kampf:** „Sp.-Verteidigung“ statt „Sp.-Vert.“ und „Spezial-Angriff“ statt „Sp.-Ang.“.
+- **Kampftexte:** Rund 30 Meldungen stimmen jetzt grammatisch, zum Beispiel „Wildes Taubsi verliert seinen Traum!“ statt „Wildes Taubsis Traum wurde gefressen!“.
+- **Schlohkraut:** Die Meldung im Kampf sagt jetzt, dass gesenkte Werte zurückgesetzt werden, nicht der Status.
+- **Antisia:** Molochs Scherz nach dem Arenakampf passt jetzt zu seinem deutschen Namen: „Ab heute gehörst du zum Moloch“, und die Motorräder machen „BRUMM“ statt „VROOM“.
+- **Englische Storynamen:** Moloch und Maulwurf heißen mit dieser Einstellung jetzt Big Mo und Moleman, und die kleine Namensbox zeigt auch Barbs statt Stachel.
+- **Sprüche:** Der Schwarzhändler sagt „Kumpel“ statt „Funke“, und am Inverskampf-Haus steht „Hier kämpft man verkehrt herum!“.
+- **Route 13:** Osean nennt sich „Meister der Ozeane“, damit das Wortspiel mit seinem Namen aufgeht.
+- **Top Vier:** Arabella heißt jetzt auch im Kampf so, nicht mehr „Anabelle“.
+- **Pionskora:** Ein Rüpel ruft das richtige Pokémon statt „Skorgla“.
+- **Pokédex:** Mehr als 20 Einträge sind berichtigt.
+- **Pokémon:** Das alte Kürzel PKMN ist in 16 Texten ausgeschrieben.
+- **Geburtstag:** In der Umfrage in Bellinburg startet der Auswahlpfeil beim Tag statt beim Jahr.
+- **Kampftexte (Vorsorge):** Drei lange Meldungen passen jetzt auch mit langen Namen ganz ins Fenster.
+- **Route 9:** Das Wegschild nennt den Autl-Wald wie die Karte.
+- **Blizzardia und Fallhafen:** „Tafelwasser“ heißt im Gespräch jetzt wie das Item.
+- **Frosthöhen:** Aus der falschen „Spieluhr“ wurde die eigene Uhr des Spiels, und eine Figur freut sich über die deutsche Fassung.
+- **Knopf-Symbole:** A, B, L, R, START und SELECT sehen in Texten jetzt aus wie richtige Tasten.
+- **Menüs:** „Wähle ein Pokémon.“ statt „Wähle Pokémon.“, „Zurück“ statt „Abbr.“ und „Zur.“, „Registrieren“ statt „Registr.“. Im Bericht steht „Fundort: Route 7, Lv. 23.“ statt „Getroffen in Route 7 auf Lv. 23.“. In den Optionen heißt es „Ändern“ statt „Tauschen“.
+- **Missionen:** Beim Abschluss steht „Mission erfüllt:“ statt „Mission Complete:“.
+- **Einheitliche Namen:** Das „Maulwurfsvolk“ ist überall gleich geschrieben, und im Pokémon-Center heißt es durchgehend „Pokémon-Kabel-Klub“.
+- **Englische Reste:** Im Safari-Spiel steht „Nächstes“ statt „Skippen“. Am Anfang steht „Bereit..“ statt „Ready..“. In den Einstellungen heißt es „Szenen auslassen“ statt „Szenen-Skip“.
+- **Deine eigene Bande:** Im Kampf in Antisia steht jetzt „Schwarze“ statt „Schwarz“ vor deinem Namen, passend zu den anderen Banden.
+- **Wegschild:** Am Ausgang nach Tehldorf steht „O“ für Osten statt „E“.
+- **Missionslog:** „Schlechte Babysitterin“ nennt jetzt Route 8, wo der ausgerissene Junge steckt.
+- **Kampf:** Endet Lichtschild oder Reflektor, sagt das Spiel jetzt, welches Team nicht mehr geschützt ist.
+- **Auswahllisten:** In Listen mit vier Einträgen ist die letzte Zeile nicht mehr unten abgeschnitten. Der Fehler steckt schon im Original.
+- **Angler:** Der Tipp zu Saugnapf und Klebekörper spricht jetzt vom „ersten Pokémon“.
+- **Schilder:** Alle Tippschilder sagen „Trainer-Tipps!“.
+- **Kampf, Beeren:** „Knarksel tankt Kraft mit Lansatbeere!“ ersetzt einen Satz mit falschem Artikel vor dem Beerennamen.
+- **Sprache:** Rund 700 Texte klingen natürlicher oder sind grammatisch berichtigt.
+- **Verbindungskampf:** Das Ergebnis heißt „Remis“ und „Niederlage“ statt „Rem“ und „Nied“.
+- **Pokédex-Navi:** Heißt jetzt auch in den letzten Gesprächen so. Im Startmenü steht aus Platzgründen „Dex-Navi“.
+- **Rivale:** „… hat mir von dir erzählt“ ersetzt einen holprigen Satz mit doppeltem „von“.
+- **Vorsorge:** Ein englischer Rest in einer Fluchtmeldung ist übersetzt. In normalen Kämpfen erscheint sie nicht.
+- **Vorsorge:** Zwei Farbnamen und die Ballanzeige für Safari-Kämpfe sind jetzt auch deutsch. Im Safari-Spiel bei Polderdorf erscheint sie nicht.
+
+### Vorher & Nachher im Spiel
+
+Alle Bilder stammen aus dem laufenden Spiel.
+
+- **Angler-Tipp: „erstes Pokémon“ statt „Führungs-Pokémon“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3ANGLER_1.png)
+- **Anrede: passt jetzt zu deiner Spielfigur** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3ANREDE_1.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_2.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_3.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_4.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_5.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_6.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_7.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_8.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_9.png) ![](docs/releases/v2.1.4/bilder/H3ANREDE_10.png)
+- **Top Vier: Arabella heißt jetzt auch im Kampf so** (Linie 1.x)
+  ![](docs/releases/v2.1.4/bilder/H3ARABELLA_1.png)
+- **Antisia: Name deiner eigenen Bande berichtigt** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3BANDE_1.png) ![](docs/releases/v2.1.4/bilder/H3BANDE_2.png) ![](docs/releases/v2.1.4/bilder/H3BANDE_3.png)
+- **Kampf: Beerentext ohne falschen Artikel** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3BEERE_1.png) ![](docs/releases/v2.1.4/bilder/H3BEERE_2.png)
+- **Kampfregeln: klar gesagt, wer beginnt** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3BEGINN_1.png) ![](docs/releases/v2.1.4/bilder/H3BEGINN_2.png) ![](docs/releases/v2.1.4/bilder/H3BEGINN_3.png)
+- **Gespräche und Schilder: falsche Wörter berichtigt** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3BEZUG_1.png) ![](docs/releases/v2.1.4/bilder/H3BEZUG_2.png)
+- **Titelbild: „DRÜCKE START“ blinkt wieder** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3BLINKEN_1.png)
+- **Eishöhle: Satz zum Braille-Konverter vollständig** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3BRAILLE_1.png)
+- **Antisia: „BRUMM“ statt „VROOM“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3BRUMM_1.png) ![](docs/releases/v2.1.4/bilder/H3BRUMM_2.png)
+- **Pokédex: Einträge berichtigt** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3DEX_1.png) ![](docs/releases/v2.1.4/bilder/H3DEX_2.png)
+- **Einstellungen frieren nicht mehr ein** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3EINSTELLUNGEN_1.png)
+- **Passwort-Hinweis: Die Farbe hebt den richtigen Buchstaben hervor** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3FARBE_1.png) ![](docs/releases/v2.1.4/bilder/H3FARBE_2.png)
+- **Fähigkeiten-Fenster: Umlaute wieder ganz zu sehen** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3FENSTER_1.png) ![](docs/releases/v2.1.4/bilder/H3FENSTER_2.png)
+- **Freier Modus und Team-Tipp** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3FREI_1.png) ![](docs/releases/v2.1.4/bilder/H3FREI_2.png) ![](docs/releases/v2.1.4/bilder/H3FREI_3.png)
+- **Geburtstag: Der Pfeil startet beim Tag** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3GEBURTSTAG_1.png) ![](docs/releases/v2.1.4/bilder/H3GEBURTSTAG_2.png)
+- **Item-Namen ausgeschrieben** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3ITEMS_1.png) ![](docs/releases/v2.1.4/bilder/H3ITEMS_2.png)
+- **Kampfzone und Kampfstätte: Sätze berichtigt** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3KAMPF_1.png) ![](docs/releases/v2.1.4/bilder/H3KAMPF_2.png) ![](docs/releases/v2.1.4/bilder/H3KAMPF_3.png)
+- **Kleine Korrekturen in Gesprächen und auf Schildern** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3KLEIN_1.png) ![](docs/releases/v2.1.4/bilder/H3KLEIN_2.png) ![](docs/releases/v2.1.4/bilder/H3KLEIN_3.png)
+- **Knopf-Symbole sehen aus wie richtige Tasten** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3KNOPF_1.png) ![](docs/releases/v2.1.4/bilder/H3KNOPF_2.png) ![](docs/releases/v2.1.4/bilder/H3KNOPF_3.png) ![](docs/releases/v2.1.4/bilder/H3KNOPF_4.png) ![](docs/releases/v2.1.4/bilder/H3KNOPF_5.png)
+- **Attacken, Fähigkeiten und Items: Kürzel ausgeschrieben** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3KUERZEL_1.png) ![](docs/releases/v2.1.4/bilder/H3KUERZEL_2.png) ![](docs/releases/v2.1.4/bilder/H3KUERZEL_3.png) ![](docs/releases/v2.1.4/bilder/H3KUERZEL_4.png) ![](docs/releases/v2.1.4/bilder/H3KUERZEL_5.png) ![](docs/releases/v2.1.4/bilder/H3KUERZEL_6.png)
+- **Auswahllisten: letzte Zeile nicht mehr abgeschnitten** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3LISTE_1.png)
+- **Schattenbasis: Rüpel siezen Lothar durchgehend** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3LOTHAR_1.png)
+- **Maxima: Rückfrage passt zu jedem Mega-Item** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3MAXIMA_1.png)
+- **Menüs: ganze Wörter statt Abkürzungen** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3MENUE_1.png) ![](docs/releases/v2.1.4/bilder/H3MENUE_2.png) ![](docs/releases/v2.1.4/bilder/H3MENUE_3.png) ![](docs/releases/v2.1.4/bilder/H3MENUE_4.png) ![](docs/releases/v2.1.4/bilder/H3MENUE_5.png)
+- **Antisia: Molochs Scherz nach dem Arenakampf passt jetzt zu seinem Namen** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3MOLOCH_1.png) ![](docs/releases/v2.1.4/bilder/H3MOLOCH_2.png)
+- **Autl-Wald und Tafelwasser heißen überall gleich** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3NAMEN_1.png) ![](docs/releases/v2.1.4/bilder/H3NAMEN_2.png)
+- **Startmenü: „Dex-Navi“ statt „Dexnav“** (Linie 1.x)
+  ![](docs/releases/v2.1.4/bilder/H3NAVI_1.png)
+- **Route 13: „Meister der Ozeane“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3OSEAN_1.png) ![](docs/releases/v2.1.4/bilder/H3OSEAN_2.png)
+- **Rüpel ruft jetzt Pionskora** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3PIONSKORA_1.png) ![](docs/releases/v2.1.4/bilder/H3PIONSKORA_2.png)
+- **„Pokémon“ statt des alten Kürzels PKMN** (Linie 1.x)
+  ![](docs/releases/v2.1.4/bilder/H3PKMN_1.png)
+- **Spielhalle: Preisliste berichtigt** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3PREISE_1.png)
+- **Verbindungskampf: „Remis“ statt „Rem“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3REMIS_1.png) ![](docs/releases/v2.1.4/bilder/H3REMIS_2.png)
+- **Satz mit doppeltem „von“ berichtigt** (Linie 1.x)
+  ![](docs/releases/v2.1.4/bilder/H3RIVALE_1.png)
+- **Missionslog: „Schlechte Babysitterin“ nennt Route 8** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3ROUTE_1.png) ![](docs/releases/v2.1.4/bilder/H3ROUTE_2.png)
+- **Safari-Spiel: „Nächstes“ statt „Skip“, „Bereit..“ statt „Ready..“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3SAFARI_1.png) ![](docs/releases/v2.1.4/bilder/H3SAFARI_2.png) ![](docs/releases/v2.1.4/bilder/H3SAFARI_3.png) ![](docs/releases/v2.1.4/bilder/H3SAFARI_4.png) ![](docs/releases/v2.1.4/bilder/H3SAFARI_5.png)
+- **Kampf: Schlohkraut stellt Werte wieder her** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3SCHLOHKRAUT_1.png) ![](docs/releases/v2.1.4/bilder/H3SCHLOHKRAUT_2.png) ![](docs/releases/v2.1.4/bilder/H3SCHLOHKRAUT_3.png) ![](docs/releases/v2.1.4/bilder/H3SCHLOHKRAUT_4.png)
+- **Kampf: Endet Lichtschild, nennt das Spiel das Team** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3SCHUTZ_1.png) ![](docs/releases/v2.1.4/bilder/H3SCHUTZ_2.png)
+- **Sprache: natürlichere Sätze und berichtigte Grammatik** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3SPRACHE_1.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_2.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_3.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_4.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_5.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_6.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_7.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_8.png) ![](docs/releases/v2.1.4/bilder/H3SPRACHE_9.png)
+- **Englische Storynamen: Moloch, Maulwurf und Stachel wechseln jetzt mit** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3STORYNAMEN_1.png) ![](docs/releases/v2.1.4/bilder/H3STORYNAMEN_2.png) ![](docs/releases/v2.1.4/bilder/H3STORYNAMEN_3.png) ![](docs/releases/v2.1.4/bilder/H3STORYNAMEN_4.png) ![](docs/releases/v2.1.4/bilder/H3STORYNAMEN_5.png) ![](docs/releases/v2.1.4/bilder/H3STORYNAMEN_6.png)
+- **Einstellungen: „Szenen auslassen“ statt „Szenen-Skip“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3SZENEN_1.png) ![](docs/releases/v2.1.4/bilder/H3SZENEN_2.png)
+- **„Gesteins-Attacken“ und weitere berichtigte Texte** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3TYP_1.png) ![](docs/releases/v2.1.4/bilder/H3TYP_2.png) ![](docs/releases/v2.1.4/bilder/H3TYP_3.png) ![](docs/releases/v2.1.4/bilder/H3TYP_4.png) ![](docs/releases/v2.1.4/bilder/H3TYP_5.png) ![](docs/releases/v2.1.4/bilder/H3TYP_6.png)
+- **Frosthöhen: die eigene Uhr statt einer „Spieluhr“** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3UHR_1.png)
+- **Kampf: Meldungen zu wilden Pokémon berichtigt** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3VORSATZ_1.png) ![](docs/releases/v2.1.4/bilder/H3VORSATZ_2.png) ![](docs/releases/v2.1.4/bilder/H3VORSATZ_3.png) ![](docs/releases/v2.1.4/bilder/H3VORSATZ_4.png) ![](docs/releases/v2.1.4/bilder/H3VORSATZ_5.png) ![](docs/releases/v2.1.4/bilder/H3VORSATZ_6.png)
+- **Gegner-Vorschau: klar gesagt, wer beginnt** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3VORSCHAU_1.png) ![](docs/releases/v2.1.4/bilder/H3VORSCHAU_2.png)
+- **Kampf: Statuswerte ausgeschrieben** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3WERTE_1.png) ![](docs/releases/v2.1.4/bilder/H3WERTE_2.png) ![](docs/releases/v2.1.4/bilder/H3WERTE_3.png) ![](docs/releases/v2.1.4/bilder/H3WERTE_4.png) ![](docs/releases/v2.1.4/bilder/H3WERTE_5.png) ![](docs/releases/v2.1.4/bilder/H3WERTE_6.png) ![](docs/releases/v2.1.4/bilder/H3WERTE_7.png)
+- **Sprüche, die auf Deutsch nicht funktionierten** (Beide Linien)
+  ![](docs/releases/v2.1.4/bilder/H3WITZ_1.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_2.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_3.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_4.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_5.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_6.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_7.png) ![](docs/releases/v2.1.4/bilder/H3WITZ_8.png)
+- **Würfel: „START Sortieren“ steht nur noch da, wo es geht** (Linie 2.x)
+  ![](docs/releases/v2.1.4/bilder/H3WUERFEL_1.png) ![](docs/releases/v2.1.4/bilder/H3WUERFEL_2.png)
+
+### English Summary (v2.1.4 / v1.1.4)
+
+Pokémon Unbound is a game by Skeli; this is an unofficial German fan translation. Collected hotfix for both German lines: **2.x for Unbound 2.1.1.1 (v2.1.4, recommended)** and **1.x for Unbound 1.0.1 (v1.1.4, for existing 1.0.1 saves)**. Saves stay valid; back them up first.
+
+- **Both:** characters now address you according to your chosen player character in more than 150 texts per line, the birthday cursor starts on the day, button icons in text look like real buttons, the last row of four-entry lists is no longer cut off, and battle messages name the team whose screen wore off.
+- **2.x:** "Press Start" blinks again on the German title screen, the bag no longer shows the sort hint in battle (sorting does not work there), and several cut-off or wrong lines in the Battle Frontier area are fixed.
+- **Language:** about 700 texts per line read more naturally or are grammatically corrected, and abbreviations in move, ability and item descriptions and in battle stat messages are spelled out.
+
+Thanks to Maria, DMkiller, Leitplanke and Fabian, and to everyone who sent reports and screenshots.
+
+### Prüfsummen (MD5 der fertigen ROMs)
+
+- **Linie 2.x v2.1.4 (Unbound 2.1.1.1):** `438d066cef5b796d60fd9b31f0cdb07f` (SHA-256 `97244ebef899efa834d1bdb2f752b1f2c7ecdbe2cd3ad891d600d719ff3c4503`)
+- **Linie 1.x v1.1.4 (Unbound 1.0.1):** `98696cedd0e870a06b4f676349f46c4f` (SHA-256 `2298b0ecdea279a3d2b0bbcfcd1c2b82f8a2df9820ed181716b817dd8d39b463`)
+
 ## v1.1.3 (2026-12-21)
 
 Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.
