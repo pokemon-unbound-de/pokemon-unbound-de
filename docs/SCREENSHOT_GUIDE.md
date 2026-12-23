@@ -20,8 +20,7 @@ Before commit:
 - Do not upload ROMs, saves, states, BIOS files, or emulator configs.
 - Review each image manually.
 
-## Future Shotlist
+## Which screenshots we want
 
-The canonical, up-to-date list of wanted screenshots (with coverage status) lives in
-[`docs/screenshots/SHOTLIST.md`](screenshots/SHOTLIST.md). Please refer to that file rather than
-duplicating the targets here.
+Screenshots from normal play: the character stands where a player can really stand, and the text belongs to that place.
+Older images are in `archive/2026-12/docs/screenshots/`.

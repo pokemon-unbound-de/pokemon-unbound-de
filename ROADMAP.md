@@ -1,24 +1,11 @@
-# Roadmap
+# Wie es weitergeht
 
-Stand: November 2026. Aktuelle Version: siehe [Releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/latest).
+Stand: Dezember 2026. Die aktuellen Versionen stehen unter [Releases](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases), alle Änderungen im [CHANGELOG](CHANGELOG.md).
 
-## Linie 1.0.1 (Basis Pokémon Unbound v1.0.1)
+- **Linie 2.x** (Unbound 2.1.1.1) und **Linie 1.x** (Unbound 1.0.1) sind von Anfang bis Ende auf Deutsch spielbar.
+- **Als Nächstes** kommt ein gesammeltes Update für beide Linien. Darin stecken eure Meldungen und das, was wir beim eigenen Durchspielen gefunden haben.
+- **Danach** sind keine festen Updates mehr geplant. Meldet ihr einen Fehler, der das Spielen stört, beheben wir ihn trotzdem.
+- **Spielstände** passen nur zu ihrer Unbound-Version. Von 1.0.1 nach 2.1.1.1 lassen sie sich nicht mitnehmen.
+- **Mitmachen:** Fehler am besten mit Bild im [Discord](https://discord.gg/fSkhHppgcv) melden, alles Weitere steht in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-1. **Beta-Updates (v0.1.x)**: gemeldete Fehler wurden als ganze Fehlerklasse behoben, jede mit einer
-   automatischen Prüfung. Was sich geändert hat: [CHANGELOG](CHANGELOG.md).
-2. **Stable (aktuell v1.1.3, bis zum Champ durchspielbar, mit deutschen Credits im Abspann)**: Einzelheiten im
-   [CHANGELOG](CHANGELOG.md).
-3. **Danach:** Fehler, die ihr meldet, beheben wir weiter in Updates der 1.0.x-Linie. Stil- und Begriffswünsche
-   sammeln wir für spätere Versionen.
-
-## Port auf Pokémon Unbound 2.1.1.1
-
-- **Stand:** offene Beta **v2.0.0-beta.3** (Pre-release), Fortschritt im [Issue #37](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/37). Wie der Port gebaut wird: [docs/PORT_BAU.md](docs/PORT_BAU.md).
-- **Als Nächstes:** weitere Betas mit den Fehlern aus euren Meldungen und den letzten englischen Texten, danach eine Stable-Fassung für 2.1.1.1.
-- Spielstände der 1.0.1-Linie passen nicht zu 2.1.1.1 (eigenes Unbound-Spielstandformat).
-
-## Dauerhaft
-
-- Nur Patches veröffentlichen, keine ROMs, Spielstände-Archive oder kommerziellen Assets.
-- Patch-Seite (Browser) und Release-Seite zeigen immer die neueste reguläre Version.
-- Mithilfe beim Gegenlesen, bei Begriffen und Screenshots: [CONTRIBUTING.md](CONTRIBUTING.md).
+Wir veröffentlichen nur Patches, keine ROMs.

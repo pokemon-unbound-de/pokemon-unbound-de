@@ -1,30 +1,12 @@
-# Screenshot Staging
+# Bilder aus dem Spiel
 
-Only curated PNG screenshots belong here.
+`spiel/` zeigt Szenen aus einem normalen Durchlauf. Die Bilder im README kommen von hier.
 
-- Do not upload ROMs, saves, states, BIOS files, emulator configs, or private files.
-- Use short descriptive names such as `battle-dialogue-de.png` or `town-map-de.png`.
-- Avoid spoilers unless the screenshot is intentionally marked for that purpose.
-- Check every screenshot manually before commit for private paths, emulator overlays, and accidental personal information.
-- Keep raw capture folders outside the repository.
+Für neue Bilder gilt:
 
-## Wanted Next
+- Die Figur steht an einem Ort, den man im Spiel erreicht, und der Text gehört zu diesem Ort.
+- Nur das Spielbild, ohne Emulator-Rahmen und ohne private Angaben. Größe 240 × 160 oder ein ganzes Vielfaches davon.
+- Keine großen Story-Überraschungen verraten.
+- Keine ROMs, Spielstände oder BIOS-Dateien hochladen.
 
-P1:
-
-- Battle
-- Bag
-- Party
-- Pokémon Center
-- Poké Mart
-- Mission/Quest Log
-- Town Map
-- ordinary NPC dialogue: ✅ covered (added Aug 2026; more variants welcome)
-
-P2:
-
-- Save Screen
-- PC access menu: ✅ covered (added Aug 2026)
-- PC Storage (box view)
-- Settings: ✅ covered (added Aug 2026)
-- additional overworld examples
+Ältere Bilder liegen in `archive/2026-12/docs/screenshots/`.
