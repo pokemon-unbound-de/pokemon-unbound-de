@@ -216,7 +216,7 @@ Mit den nächsten Spielen. Beim Übersetzen von Unbound ist [Glyphwerk](https://
   </tr>
 </table>
 
-Danach ist Ghost Grey geplant, eine Horrorgeschichte in Kanto. Der Vorschlag kam aus der Community.
+In der Rohübersetzung sind Ghost Grey, eine Horrorgeschichte in Kanto, und Elysium mit neuen Regionen und viel Handlung. Ghost Grey kam als Vorschlag aus der Community.
 
 Alle Hacks und ihr Stand: **[glyphwerk.github.io](https://glyphwerk.github.io/de/)** | [Discord](https://discord.gg/f57UWx5xPc)
 
