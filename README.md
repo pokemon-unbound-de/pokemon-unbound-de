@@ -2,14 +2,14 @@
 
 ![Pokémon Unbound auf Deutsch: Titelbild, Kampf gegen Schattenvogt Lothar und Übergabe des Fallordens](docs/screenshots/spiel/kopf.png)
 
-Die deutsche Fan-Übersetzung von Pokémon Unbound (German translation patch). Story, Kämpfe, Menüs, Items, Attacken, Missionen und Pokédex sind auf Deutsch, mit den offiziellen Pokémon-Begriffen.
+Die deutsche Fan-Übersetzung von Pokémon Unbound (German translation patch). Lothar droht dir auf Deutsch, Prof. Lärch belehrt dich auf Deutsch, und Karpador bekommt im Pokédex auf Deutsch sein Fett weg. Dazu Menüs, Items, Attacken und alle Missionen, mit den offiziellen Pokémon-Begriffen.
 
 ### [➜ Jetzt im Browser patchen](https://patch.pokemonunboundde.studio/patcher/)
 
 | Dein Unbound | Unsere Version | Für wen |
 |---|---|---|
-| **2.1.1.1** (aktuell) | [**v2.1.4**](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.4) | alle, die neu anfangen |
-| **1.0.1** | [**v1.1.4**](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.4) | alle mit einem Spielstand aus 1.0.1 |
+| **2.1.1.1** (aktuell) | [![neueste Version für Unbound 2.1.1.1](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpatch.pokemonunboundde.studio%2Fpatcher%2Frelease.json&query=%24.port.version&label=Deutsch&color=086c62&prefix=v)](https://patch.pokemonunboundde.studio/aktuell/2x/) | alle, die neu anfangen |
+| **1.0.1** | [![neueste Version für Unbound 1.0.1](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpatch.pokemonunboundde.studio%2Fpatcher%2Frelease.json&query=%24.version&label=Deutsch&color=086c62)](https://patch.pokemonunboundde.studio/aktuell/1x/) | alle mit einem Spielstand aus 1.0.1 |
 
 [Webseite](https://patch.pokemonunboundde.studio/) | [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) | [Änderungen](CHANGELOG.md) | [Unbound-Wiki](https://unboundwiki.de) | [Discord](https://discord.gg/fSkhHppgcv) | [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) | [English](#english)
 
@@ -25,26 +25,145 @@ Lieber von Hand? Bei jedem [Release](https://github.com/pokemon-unbound-de/pokem
 
 ## Bilder aus dem Spiel
 
-Alle beim Spielen entstanden, von uns und von unserem Testbot, der sich allein durch Borrius kämpft.
+Die meisten Bilder hat unser Testbot gemacht. Er heißt Francis und schlägt sich allein durch Borrius.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/spiel/frosthoehen.png" alt="Dialog in Frosthöhen auf Deutsch"><br><sub>Frosthöhen: Hier beginnt deine Reise.</sub></td>
-    <td width="50%"><img src="docs/screenshots/spiel/mission.png" alt="Neue Mission auf Deutsch: Heim für einen Obdachlosen"><br><sub>Missionen mit Titel und Ziel auf Deutsch</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/picknick.png" alt="Im Schneetreiben: Picknicks machen überall Spaß, genau wie Pokémon!"><br><b>Route 8</b><br><sub>Bei minus zehn Grad auch?</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/laerch.png" alt="Professor Lärch im Schnee: Und mein Titel lautet Professor, nicht alter Mann!"><br><b>Prof. Lärch</b><br><sub>Darauf legt er Wert.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/bruecke.png" alt="Zwischen Lavaströmen: Hast du das Gefühl, dass die Brücken stabil sind?"><br><b>Aschevulkan</b><br><sub>So etwas fragt man besser vorher.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/spiel/untergrund.png" alt="Schatzsuche im Untergrund auf Deutsch"><br><sub>Schatzsuche im Untergrund</sub></td>
-    <td width="50%"><img src="docs/screenshots/spiel/stimme.png" alt="Ätherische Stimme warnt auf Deutsch"><br><sub>Manche Stimmen klingen auch auf Deutsch bedrohlich.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/kuehlschrank.png" alt="Eine Bewohnerin: Nein! Weg von meinem Kühlschrank!"><br><b>Falsches Haus</b><br><sub>Dabei wollten wir nur mal schauen.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/doppelkampf.png" alt="Doppelkampf: Kaumalat und Staravia gegen Kleinstein und Rotomurf"><br><b>Zu zweit im Kampf</b><br><sub>Jax kämpft an deiner Seite.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/mission.png" alt="Neue Mission: Heim für einen Obdachlosen"><br><b>Missionen</b><br><sub>Ganz Borrius braucht deine Hilfe.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/spiel/pokedex.png" alt="Deutscher Pokédex-Eintrag zu Karpador"><br><sub>Pokédex: Karpador kommt auch bei uns nicht gut weg.</sub></td>
-    <td width="50%"><img src="docs/screenshots/spiel/werte.png" alt="Pokémon-Werte von Serpiroyal auf Deutsch"><br><sub>Werte, Fähigkeiten und ihre Beschreibungen</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/regen.png" alt="Herbstwald im Regen: Hier regnet es immer! Warum regnet es hier immer?"><br><b>Route 10</b><br><sub>Ja, wirklich immer.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/welten.png" alt="In einer Wohnung: Gerettete Welten bisher: 15."><br><b>Bescheidenheit</b><br><sub>Irgendwer muss ja mitzählen.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/pokedex.png" alt="Pokédex-Eintrag zu Karpador"><br><b>Pokédex</b><br><sub>Karpador kommt nicht gut weg.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/spiel/bruecke.png" alt="Dialog im Aschevulkan zwischen Lavaströmen: Hast du das Gefühl, dass die Brücken stabil sind?"><br><sub>Aschevulkan: So etwas fragt man besser vorher.</sub></td>
-    <td width="50%"><img src="docs/screenshots/spiel/blumen.png" alt="Dialog im Blumenfeld über Gracidea-Blumen"><br><sub>Das Blütenparadies trägt seinen Namen zu Recht.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/lothar.png" alt="Kampfbeginn: Schattenvogt Lothar fordert dich heraus!"><br><b>Schattenvogt Lothar</b><br><sub>Mit ihm bekommst du es öfter zu tun.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/blumen.png" alt="Mitten im Blumenfeld: Kennst du eigentlich Gracidea-Blumen?"><br><b>Blütenparadies</b><br><sub>Der Name passt.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/umlaute.png" alt="Namenseingabe mit Ä, Ö, Ü und ß"><br><b>Dein Name</b><br><sub>Jörg, Käthe und Weiß passen jetzt auch.</sub></td>
   </tr>
 </table>
+
+<details>
+<summary><b>Mehr von unterwegs</b> (8 Bilder)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/frosthoehen.png" alt="Verschneites Dorf, ein Bewohner sagt: Technik ist fantastisch!"><br><b>Frosthöhen</b><br><sub>Hier beginnt deine Reise.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/bank.png" alt="Die Figur sitzt im Regen auf einer Bank: Du hast dich auf die Bank gesetzt."><br><b>Siechheim</b><br><sub>Die Bank ist nass. Egal.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/meteorit.png" alt="Im Krater: Ein geheimnisvoller Meteorit, der von den Sternen herabgefallen ist."><br><b>Kraterdorf</b><br><sub>Der Krater kommt nicht von ungefähr.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/statue.png" alt="Statue auf dem Dorfplatz: Es ist eine Statue des legendären Feuer-Pokémon Lavados."><br><b>Drescheim</b><br><sub>Lavados wacht über den Platz.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/maler.png" alt="Ein Maler zwischen Lavaströmen: Die Lava hier ist die Inspiration für all meine größten Werke."><br><b>Kunst am Vulkan</b><br><sub>Andere mieten sich ein Atelier.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/tehldorf.png" alt="Ein Dorfbewohner: Eines Tages bring ich Tehldorf auf die Landkarte."><br><b>Tehldorf</b><br><sub>Viel Glück dabei.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/eishoehle.png" alt="Schild in der Eishöhle, daneben ein Chaneira: Wenn du mit diesem Chaneira sprichst"><br><b>Eishöhle</b><br><sub>Chaneira hat hier Sprechstunde.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/hafenstadt.png" alt="Pokémon-Center in einer Stadt bei Nacht"><br><b>Bei Nacht</b><br><sub>In Borrius wird es abends wirklich dunkel.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Mehr Leute</b> (8 Bilder)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/onix.png" alt="Ein kleines Mädchen: Ich bin klein, nicht dumm. Das ist nicht Onix!"><br><b>Kein Onix</b><br><sub>Einen Versuch war es wert.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/angler.png" alt="Siehst du den Typen da oben? Der angelt da schon seit Tagen."><br><b>Am Wasser</b><br><sub>Geduld ist auch hier eine Tugend.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/streber.png" alt="Auf einer Brücke im Regen: Nur die Streber gehen tatsächlich zur Schule."><br><b>Schule schwänzen</b><br><sub>Steht mitten auf der Brücke und hat Zeit.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/haende.png" alt="Ein Bewohner in Blizzardia: Wo der Wind eiskalt ist, sind es auch meine Hände."><br><b>Kalte Hände</b><br><sub>Wird Poesie, wenn man lange genug friert.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/markt.png" alt="Ein Kunde: Es heißt, manche der hässlichsten Leute kaufen im Poké Markt."><br><b>Im Poké Markt</b><br><sub>Wir kaufen heute mal woanders ein.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/juwelen.png" alt="Im Tunnel: Ich bin die Schwester der Juwelen-Familie, die am besten riecht."><br><b>Schwestern</b><br><sub>Jede ist in irgendwas die Beste.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/schlurp.png" alt="Eine Bewohnerin: Kennst du das Pokémon Schlurp? Diesen großen, süßen rosa Klops?"><br><b>Schlurp</b><br><sub>Über Geschmack lässt sich streiten.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/fernseher.png" alt="In einem Wohnzimmer: Seine Augen kleben am Fernseher."><br><b>Nicht ansprechbar</b><br><sub>Kennt man.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Mehr Kämpfe</b> (9 Bilder)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/vulnona.png" alt="Kampf: Was soll Schneppke tun? Gegenüber steht ein weißes Vulnona."><br><b>Schneeweiß</b><br><sub>Vulnona aus Alola, Level 27.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/fuegro.png" alt="Doppelkampf gegen Fuegro und Pumpdjinn"><br><b>Zwei gegen zwei</b><br><sub>Das wird ein langer Kampf.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/schwach.png" alt="Trainer im Schnee: Schick bloß keine schwachen Pokémon in den Kampf!"><br><b>Klare Ansage</b><br><sub>Wir haben ein Schneppke dabei. Zählt das?</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/prozent.png" alt="In der dunklen Arena: Meinen Berechnungen zufolge ist der Sieg zu 100 Prozent sicher!"><br><b>Hundert Prozent</b><br><sub>Das werden wir ja sehen.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/falkner.png" alt="Auf schmalen Stegen über dem Abgrund: Falkner fürchten solche Höhen nicht!"><br><b>Arena in Blizzardia</b><br><sub>Höhenangst solltest du keine haben.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/farbeagle.png" alt="Doppelkampf gegen zwei Farbeagle"><br><b>Doppelt gemalt</b><br><sub>Was der eine kann, kann der andere auch.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/onixkampf.png" alt="Kampf: Curelei gegen Onix"><br><b>Da ist ja ein Onix</b><br><sub>Curelei freut sich.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/motorrad.png" alt="Biker nach dem Kampf: Hat’s dir gefallen, meine Pokémon anzuschauen?"><br><b>Kampf auf Rädern</b><br><sub>Auch Verlierer haben das letzte Wort.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/fallorden.png" alt="Hier. Ein Fallorden, mit Grüßen von Mel."><br><b>Ein neuer Orden</b><br><sub>Mel macht daraus keine große Sache.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Mehr Geschichte</b> (10 Bilder)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/kai.png" alt="Kai in Frosthöhen: Du hast es endlich rausgeschafft!"><br><b>Kai wartet schon</b><br><sub>Pünktlichkeit ist nicht deine Stärke.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/team.png" alt="Kai: Diese Pokémon sind wohl dankbar und wollen sich uns anschließen!"><br><b>Dein erstes Team</b><br><sub>Drei Pokémon, eine Entscheidung.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/paket.png" alt="Professor Lärch im Labor: Du hast mein Paket mitgebracht!"><br><b>Botengang</b><br><sub>So fangen große Abenteuer an.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/held.png" alt="Missionsziel aktualisiert: Sprich mit Prof. Lärchs Freund in Drescheim!"><br><b>Die Reise eines Helden</b><br><sub>So heißt deine Hauptmission.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/polizei.png" alt="Lothar: Das Letzte, was wir jetzt brauchen, ist die Polizei im Nacken."><br><b>Unauffällig bleiben</b><br><sub>Klappt im roten Umhang nur mäßig.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/halt.png" alt="Jax stellt am Vulkan die Schatten"><br><b>Halt, Schatten!</b><br><sub>Jax redet nicht lange drum herum.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/tuer.png" alt="Jax: Glaubst du, ich lass dich hier einfach rausspazieren!?"><br><b>Jax steht in der Tür</b><br><sub>Und da steht er gut.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/ivoria.png" alt="Ivoria vor einem Höhleneingang: Und nur für den Fall, dass Kai mir folgt"><br><b>Ivoria</b><br><sub>Sie hat an alles gedacht.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/alice_turm.png" alt="Alice vor der Arena: Francis, ich habe vergessen, dir etwas zu zeigen!"><br><b>Alice</b><br><sub>Sie kommt noch mal zurück.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/stimme.png" alt="Ätherische Stimme: Hinfort von diesem Ort, sonst stürzt ihr ins Nichts!"><br><b>Wer spricht da?</b><br><sub>Das finde lieber selbst heraus.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Mehr zum Entdecken</b> (8 Bilder)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/fallschaden.png" alt="Neue Mission: Übe die geheime Kampfkunst des sicheren Sprungs: 555-mal."><br><b>Kein Fallschaden</b><br><sub>Noch 487 Sprünge. Los.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/schweife.png" alt="Neue Mission: Finde den Dieb, der ihr Pokémon stahl."><br><b>Neun Schweife im Schnee</b><br><sub>Der Star tritt ohne sein Pokémon nicht auf.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/untergrund.png" alt="Bestimmt gräbst du einen Schatz aus, bevor die Wand einstürzt."><br><b>Schatzsuche</b><br><sub>Hammer oder Spitzhacke?</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/gelatroppo.png" alt="Pokédex-Eintrag zu Gelatroppo"><br><b>Noch ein Eintrag</b><br><sub>Einfrieren ist auch eine Lösung.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/fliegen.png" alt="In einer verschneiten Stadt: Nach Kraterdorf fliegen?"><br><b>Fliegen</b><br><sub>Schneller als zu Fuß durch den Regen.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/angel.png" alt="Profiangel erhalten! Eine gute, neuwertige Angel."><br><b>Profiangel</b><br><sub>Damit beißt schon mehr an als Karpador.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/startmenue.png" alt="Startmenü mit dem Hinweis: Folge dem KBT-Schnellweg südwärts nach Fallhafen!"><br><b>Startmenü</b><br><sub>Dein nächstes Ziel steht immer oben.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/eis.png" alt="Softeis, eine Spezialität aus Stratos City. Es heilt alle Statusprobleme."><br><b>Stratos-Eis</b><br><sub>Softeis im Schneesturm.</sub></td>
+  </tr>
+</table>
+
+</details>
 
 Wie sich Texte über die Versionen verbessert haben, zeigen die Vorher-Nachher-Bilder im [Änderungsprotokoll](CHANGELOG.md).
 
@@ -78,17 +197,30 @@ Alle offenen Punkte mit Nummer und Status: **[docs/BEKANNTE_FEHLER.md](docs/BEKA
 
 ## Wie wir übersetzt haben
 
-Deutsche Sätze sind rund 12 % länger als englische, und in einer 32-MB-ROM ist fast kein Platz frei. Deshalb wird jede Zeile in Pixeln gemessen und jeder Verweis auf einen Text geprüft, bevor eine neue Version entsteht. Danach spielen ein Bot und Menschen.
+Deutsch ist fast immer länger als Englisch, und in der 32-MB-ROM ist kaum noch Platz. Also zählen wir Pixel: Eine Dialogzeile hat 208 davon, und keine mehr. Danach wird gespielt, vom Bot und von Menschen.
 
-KI-Werkzeuge helfen bei Entwürfen und Prüfungen. Über Ton, Begriffe und jede Veröffentlichung entscheiden Menschen.
+Die ersten Entwürfe kamen von einer KI. Ob ein Satz so bleibt, entscheiden Menschen.
 
 - [Die ganze Geschichte mit Zahlen](docs/WIE_WIR_UEBERSETZT_HABEN.md)
 - [Namensverzeichnis Deutsch und Englisch](docs/NAMENSVERZEICHNIS.md)
-- [Glyphwerk](https://github.com/glyphwerk/glyphwerk), unser offenes Werkzeug für GBA-Übersetzungen, und der [internationale Discord](https://discord.gg/f57UWx5xPc) dazu
+
+## Wie geht’s weiter?
+
+Mit den nächsten Spielen. Beim Übersetzen von Unbound ist [Glyphwerk](https://github.com/glyphwerk/glyphwerk) entstanden, ein offenes Werkzeug, mit dem jetzt weitere ROM-Hacks auf Deutsch gehen.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="website/assets/hack_radical_red.png" alt="Deutsches Titelbild unseres Teststands von Radical Red"><br><b>Radical Red</b><br><sub>Alle Texte sind übersetzt, jetzt wird getestet.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/hack_rocket.png" alt="Originales Titelbild der Rocket Edition"><br><b>Rocket Edition</b><br><sub>Gerade angefangen.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/hack_dreamstone.png" alt="Originales Titelbild von Dreamstone Mysteries"><br><b>Dreamstone Mysteries</b><br><sub>Gerade angefangen.</sub></td>
+  </tr>
+</table>
+
+Alle Hacks und ihr Stand: **[glyphwerk.github.io](https://glyphwerk.github.io/de/)** | [Discord](https://discord.gg/f57UWx5xPc)
 
 ## English
 
-A German fan translation of Pokémon Unbound for Unbound 2.1.1.1 (v2.1.4) and 1.0.1 (v1.1.4). Open the [patch page](https://patch.pokemonunboundde.studio/patcher/), pick your Unbound version and select your own **Pokémon FireRed (USA) Rev 0** or English Unbound ROM. Patching happens in your browser and your ROM is not uploaded. We do not provide ROMs. Back up your save first.
+A German fan translation of Pokémon Unbound for Unbound 2.1.1.1 and 1.0.1. Open the [patch page](https://patch.pokemonunboundde.studio/patcher/), pick your Unbound version and select your own **Pokémon FireRed (USA) Rev 0** or English Unbound ROM. Patching happens in your browser and your ROM is not uploaded. We do not provide ROMs. Back up your save first.
 
 Found something odd? Tell us on [Discord](https://discord.gg/fSkhHppgcv) or open an [issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose). English is fine.
 

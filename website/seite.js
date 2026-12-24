@@ -1,35 +1,8 @@
 'use strict';
+// Die Platzhalter füllt patcher/website_versionen.py beim Ausliefern
 const patches={
-  "1": {
-    "version": "v1.1.4",
-    "game": "1.0.1",
-    "release": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.4",
-    "fr": {
-      "url": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/download/v1.1.4/pokemon_unbound_de_v1.1.4_von_firered_usa.bps",
-      "size": "17,2",
-      "sha256": "4606cf211e3cf6ed285ba1f66ec348ba38b210e9cfd8dfcab0287559eecc43f3"
-    },
-    "en": {
-      "url": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/download/v1.1.4/pokemon_unbound_de_v1.1.4.bps",
-      "size": "1,0",
-      "sha256": "96bb6537c440d33f61e06f79d84dc5f96c7f75b9d0ff5f6d440b434db69e940e"
-    }
-  },
-  "2": {
-    "version": "v2.1.4",
-    "game": "2.1.1.1",
-    "release": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.4",
-    "fr": {
-      "url": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/download/port-v2.1.4/pokemon_unbound_de_port_2.1.1.1_v2.1.4_von_firered_usa_rev0.bps",
-      "size": "17,9",
-      "sha256": "e8af85999d7839e68b773a9666a6d311e4899970a2546c2fb90aaa54fd0825c9"
-    },
-    "en": {
-      "url": "https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/download/port-v2.1.4/pokemon_unbound_de_port_2.1.1.1_v2.1.4_von_unbound_2.1.1.1_en.bps",
-      "size": "1,1",
-      "sha256": "7e1500cc654ecfe33bf28e493313a93454b2f286ae84f33a235d1940ccb9bb4b"
-    }
-  }
+ 1:{version:'{{V1}}',game:'1.0.1',release:'{{R1}}',fr:{url:'/patcher/{{P1FR}}',size:'{{S1FR}}'},en:{url:'/patcher/{{P1EN}}',size:'{{S1EN}}'}},
+ 2:{version:'{{V2}}',game:'2.1.1.1',release:'{{R2}}',fr:{url:'/patcher/{{P2FR}}',size:'{{S2FR}}'},en:{url:'/patcher/{{P2EN}}',size:'{{S2EN}}'}}
 };
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const menu=$('#menu'),toggle=$('#menuknopf');
@@ -46,6 +19,7 @@ function update(){
  $('#englisch').textContent='Unbound EN '+p.game;
  $('#info').textContent=p.version+' für '+(b==='fr'?'FireRed (USA) Rev 0':'Unbound EN '+p.game)+' · '+p[b].size+' MB';
  $('#bps').href=p[b].url;
+ $('#bps').download='pokemon_unbound_de_'+p.version+'_von_'+(b==='fr'?'firered_usa':'unbound_en')+'.bps';
  $('#bps span').textContent='BPS herunterladen';
  $('#sums').href=p.release;
 }
@@ -65,8 +39,8 @@ for(let modal of [chooser,photo]){
  if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close();
  };
 }
-const shots=$('#shots'),slides=all('#shots a'),titles=all('.titelbilder a');
-let pictures=slides;
+const tabs=all('.reiter button'),titles=all('.titelbilder a');
+let shots,slides,pictures;
 const step=()=>slides[1].offsetLeft-slides[0].offsetLeft;
 let index=0;
 function count(){
@@ -81,7 +55,7 @@ function openPicture(i){
  photo.querySelector('strong').textContent=el.dataset.label||el.innerText;
  if(!photo.open)photo.showModal();
 }
-for(const group of [slides,titles])group.forEach((s,i)=>s.onclick=e=>{
+for(const group of [...all('.shots').map(p=>[...p.children]),titles])group.forEach((s,i)=>s.onclick=e=>{
  if(!photo.showModal)return;
  e.preventDefault();pictures=group;openPicture(i)
 });
@@ -95,9 +69,26 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Escape')navigation(false);
  if(photo.open&&['ArrowRight','ArrowLeft'].includes(e.key))advance(e.key==='ArrowRight'?1:-1)
 });
-shots.onscroll=count;
+function showTab(tab,focus){
+ for(const t of tabs){
+  const on=t===tab;
+  t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;
+  document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+ }
+ shots=document.getElementById(tab.getAttribute('aria-controls'));
+ slides=[...shots.children];shots.scrollLeft=0;count();
+ if(focus)tab.focus();
+}
+tabs.forEach((tab,i)=>{
+ tab.onclick=()=>showTab(tab);
+ tab.onkeydown=e=>{
+  const by={ArrowRight:1,ArrowLeft:-1}[e.key];
+  if(by)showTab(tabs[(i+by+tabs.length)%tabs.length],true);
+ };
+});
+for(const panel of all('.shots'))panel.onscroll=count;
 window.addEventListener('resize',count);
-count();update();
+showTab(tabs[0]);update();
 const film=$('video');
 for(const chapter of all('[data-time]'))chapter.onclick=()=>{
  film.currentTime=Number(chapter.dataset.time);
