@@ -4,18 +4,18 @@
 
 Die deutsche Fan-Übersetzung von Pokémon Unbound (German translation patch). Story, Kämpfe, Menüs, Items, Attacken, Missionen und Pokédex sind auf Deutsch, mit den offiziellen Pokémon-Begriffen.
 
-### [➜ Jetzt im Browser patchen](https://patch.pokemonunboundde.studio/)
+### [➜ Jetzt im Browser patchen](https://patch.pokemonunboundde.studio/patcher/)
 
 | Dein Unbound | Unsere Version | Für wen |
 |---|---|---|
 | **2.1.1.1** (aktuell) | [**v2.1.4**](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.4) | alle, die neu anfangen |
 | **1.0.1** | [**v1.1.4**](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.4) | alle mit einem Spielstand aus 1.0.1 |
 
-[Webseite](https://patch.pokemonunboundde.studio/spiel/) | [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) | [Änderungen](CHANGELOG.md) | [Unbound-Wiki](https://unboundwiki.de) | [Discord](https://discord.gg/fSkhHppgcv) | [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) | [English](#english)
+[Webseite](https://patch.pokemonunboundde.studio/) | [Patch-Anleitung](docs/PATCH_ANLEITUNG.md) | [Änderungen](CHANGELOG.md) | [Unbound-Wiki](https://unboundwiki.de) | [Discord](https://discord.gg/fSkhHppgcv) | [Reddit](https://www.reddit.com/r/PokemonUnboundDE/) | [English](#english)
 
 ## So geht’s
 
-1. Öffne die [Patch-Seite](https://patch.pokemonunboundde.studio/), auch am Handy, und wähle deine Unbound-Version.
+1. Öffne die [Patch-Seite](https://patch.pokemonunboundde.studio/patcher/), auch am Handy, und wähle deine Unbound-Version.
 2. Wähle deine eigene ROM aus: **Pokémon FireRed (USA) Rev 0** oder die englische Unbound-ROM derselben Version. Sie bleibt auf deinem Gerät.
 3. Lade die deutsche ROM herunter und spiele sie zum Beispiel in mGBA, Delta oder RetroArch.
 
@@ -88,7 +88,7 @@ KI-Werkzeuge helfen bei Entwürfen und Prüfungen. Über Ton, Begriffe und jede 
 
 ## English
 
-A German fan translation of Pokémon Unbound for Unbound 2.1.1.1 (v2.1.4) and 1.0.1 (v1.1.4). Open the [patch page](https://patch.pokemonunboundde.studio/), pick your Unbound version and select your own **Pokémon FireRed (USA) Rev 0** or English Unbound ROM. Patching happens in your browser and your ROM is not uploaded. We do not provide ROMs. Back up your save first.
+A German fan translation of Pokémon Unbound for Unbound 2.1.1.1 (v2.1.4) and 1.0.1 (v1.1.4). Open the [patch page](https://patch.pokemonunboundde.studio/patcher/), pick your Unbound version and select your own **Pokémon FireRed (USA) Rev 0** or English Unbound ROM. Patching happens in your browser and your ROM is not uploaded. We do not provide ROMs. Back up your save first.
 
 Found something odd? Tell us on [Discord](https://discord.gg/fSkhHppgcv) or open an [issue](https://github.com/pokemon-unbound-de/pokemon-unbound-de/issues/new/choose). English is fine.
 
