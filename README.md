@@ -211,7 +211,7 @@ Mit den nächsten Spielen. Beim Übersetzen von Unbound ist [Glyphwerk](https://
 <table>
   <tr>
     <td width="33%" valign="top"><img src="website/assets/hack_radical_red.png" alt="Deutsches Titelbild unseres Teststands von Radical Red"><br><b>Radical Red</b><br><sub>Alle Texte sind übersetzt, jetzt wird getestet.</sub></td>
-    <td width="33%" valign="top"><img src="website/assets/hack_rocket.png" alt="Originales Titelbild der Rocket Edition"><br><b>Rocket Edition</b><br><sub>Gerade angefangen.</sub></td>
+    <td width="33%" valign="top"><img src="website/assets/hack_rocket.png" alt="Originales Titelbild der Rocket Edition"><br><b>Rocket Edition</b><br><sub>Die erste deutsche Fassung steht, jetzt wird getestet.</sub></td>
     <td width="33%" valign="top"><img src="website/assets/hack_dreamstone.png" alt="Originales Titelbild von Dreamstone Mysteries"><br><b>Dreamstone Mysteries</b><br><sub>Gerade angefangen.</sub></td>
   </tr>
 </table>
