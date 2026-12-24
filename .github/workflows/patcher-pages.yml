@@ -47,12 +47,20 @@ jobs:
           if find patcher website -type f \( -iname '*.gba' -o -iname '*.sav' -o -iname '*.ss0' \) | grep -q .; then
             echo 'STOP: ROM/save found in patcher source'; exit 1
           fi
-          mkdir -p "$RUNNER_TEMP/patcher-site"
-          cp patcher/index.html patcher/style.css patcher/app.js patcher/rom_erkennung.js patcher/rom_kennungen.json patcher/release.json patcher/stats_config.json patcher/ROMPATCHER_LICENSE.txt "$RUNNER_TEMP/patcher-site/"
-          cp -R patcher/rom-patcher-js patcher/patches "$RUNNER_TEMP/patcher-site/"
-          mkdir -p "$RUNNER_TEMP/patcher-site/assets"
-          cp patcher/assets/aklove_cutout.png "$RUNNER_TEMP/patcher-site/assets/"
-          cp -R website "$RUNNER_TEMP/patcher-site/spiel"
+          # Startadresse = Webseite, Patcher unter /patcher/, alte Adresse /spiel/ leitet weiter
+          SITE="$RUNNER_TEMP/patcher-site"
+          mkdir -p "$SITE/patcher/assets" "$SITE/spiel/en" "$SITE/spiel/assets"
+          cp -R website/. "$SITE/"
+          cp patcher/index.html patcher/style.css patcher/app.js patcher/rom_erkennung.js patcher/rom_kennungen.json patcher/release.json patcher/stats_config.json patcher/ROMPATCHER_LICENSE.txt "$SITE/patcher/"
+          cp -R patcher/rom-patcher-js patcher/patches "$SITE/patcher/"
+          cp patcher/assets/aklove_cutout.png "$SITE/patcher/assets/"
+          # Daten bleiben zusaetzlich am alten Ort, falls jemand sie direkt abruft
+          cp patcher/release.json patcher/rom_kennungen.json "$SITE/"
+          cp -R patcher/patches "$SITE/"
+          cp website/assets/vorschau_og.jpg "$SITE/spiel/assets/"
+          for p in "" "en/"; do
+            printf '<!DOCTYPE html><meta charset="utf-8"><title>Pokémon Unbound auf Deutsch</title><link rel="canonical" href="https://patch.pokemonunboundde.studio/%s"><meta http-equiv="refresh" content="0;url=/%s"><a href="/%s">Pokémon Unbound auf Deutsch</a>\n' "$p" "$p" "$p" > "$SITE/spiel/${p}index.html"
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
