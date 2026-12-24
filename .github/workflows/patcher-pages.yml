@@ -57,6 +57,7 @@ jobs:
           # Daten bleiben zusaetzlich am alten Ort, falls jemand sie direkt abruft
           cp patcher/release.json patcher/rom_kennungen.json "$SITE/"
           cp -R patcher/patches "$SITE/"
+          python patcher/website_versionen.py "$SITE"
           cp website/assets/vorschau_og.jpg "$SITE/spiel/assets/"
           for p in "" "en/"; do
             printf '<!DOCTYPE html><meta charset="utf-8"><title>Pokémon Unbound auf Deutsch</title><link rel="canonical" href="https://patch.pokemonunboundde.studio/%s"><meta http-equiv="refresh" content="0;url=/%s"><a href="/%s">Pokémon Unbound auf Deutsch</a>\n' "$p" "$p" "$p" > "$SITE/spiel/${p}index.html"

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pokémon Unbound auf Deutsch | Patch, Anleitung und Community</title>
-<meta name="description" content="Spiele Pokémon Unbound auf Deutsch. Wähle den deutschen Patch für 2.1.1.1 oder 1.0.1, entdecke echte Spielbilder und lerne die Menschen hinter der Übersetzung kennen.">
-<meta name="theme-color" content="#fffaf0"><meta property="og:title" content="Pokémon Unbound auf Deutsch"><meta property="og:description" content="Die deutsche Fanübersetzung für Borrius. Mit Patch, Anleitung und Spielbildern.">
+<meta name="description" content="Pokémon Unbound komplett auf Deutsch: kostenloser Patch für Unbound 2.1.1.1 und 1.0.1, Anleitung, über 50 Bilder aus dem Spiel und Hilfe auf Discord.">
+<meta name="theme-color" content="#fffaf0"><meta property="og:title" content="Pokémon Unbound auf Deutsch"><meta property="og:description" content="Die deutsche Fanübersetzung für Borrius. Kostenloser Patch, Anleitung und über 50 Bilder aus dem Spiel.">
 <link rel="alternate" hreflang="de" href="https://patch.pokemonunboundde.studio/"><link rel="alternate" hreflang="en" href="https://patch.pokemonunboundde.studio/en/">
 <link rel="canonical" href="https://patch.pokemonunboundde.studio/">
 <meta property="og:locale" content="de_DE"><meta property="og:type" content="website"><meta property="og:url" content="https://patch.pokemonunboundde.studio/">
@@ -26,7 +26,7 @@
 <header><div class="wrap bar">
 <a class="brand" href="#oben"><img width="42" height="36" alt="" src="assets/berg.svg">Unbound <b>DE</b></a>
 <nav id="menu" aria-label="Hauptmenü">
-<a href="#film">Trailer</a><a href="#einblicke">Bilder</a><a href="#projekt">Das Projekt</a><a href="#hilfe">Spielhilfe</a><a href="https://unboundwiki.de/">Wiki <svg><use href="#out"/></svg></a>
+<a href="#film">Trailer</a><a href="#einblicke">Bilder</a><a href="#projekt">Das Projekt</a><a href="#weiter">Weitere Hacks</a><a href="#hilfe">Spielhilfe</a><a href="https://unboundwiki.de/">Wiki <svg><use href="#out"/></svg></a>
 </nav>
 <div class="actions"><a class="discord" href="https://discord.gg/fSkhHppgcv"><svg><use href="#discord"/></svg>Discord</a>
 <button id="menuknopf" aria-label="Menü öffnen" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
@@ -37,17 +37,17 @@
 <div class="copy">
 <div class="kicker">Eine Fanübersetzung für Borrius</div>
 <h1>Pokémon Unbound<br><em>auf Deutsch.</em></h1>
-<p>Erkunde Borrius mit deutschen Dialogen, Menüs und Pokédex-Einträgen. Kostenlos für beide Spielversionen.</p>
+<p>Lothar droht dir auf Deutsch, Prof. Lärch belehrt dich auf Deutsch, und Karpador bekommt im Pokédex auf Deutsch sein Fett weg.</p>
 <div class="buttons"><a class="btn red" href="https://patch.pokemonunboundde.studio/patcher/"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 2v20l16-10Z"/></svg>Jetzt patchen</a>
 <a class="btn" href="#downloads" id="download"><svg><use href="#down"/></svg>Patch herunterladen</a></div>
-<small>Du brauchst eine eigene ROM. <a href="#hilfe">So geht’s</a></small>
+<small>Kostenlos. Du brauchst nur deine eigene ROM. <a href="#hilfe">So geht’s</a></small>
 </div>
 </div>
 </section>
 <section class="wrap cinema" id="film">
 <div class="movie"><video controls playsinline preload="none" width="1200" height="800" aria-label="Gameplay mit deutschen Texten und Musik" poster="assets/poster.png" src="assets/borrius.mp4">Dein Browser kann das Video nicht anzeigen.</video></div>
 <div class="program"><div class="kicker">Trailer · 01:00</div><h2>Eine Minute <br>in Borrius</h2>
-<p>Im Schnee wartet Alice mit einer Frage. Bei Galavan stehen dir gleich zwei Pokémon gegenüber. Welche Attacke wählst du?</p>
+<p>Alice stellt im Schnee eine Frage, Galavan schickt gleich zwei Pokémon, und Maxima hat auch noch etwas vor.</p>
 <div class="chapters" aria-label="Im Trailer springen">
 <button data-time="0"><b>00:00</b> Unterwegs in Borrius <span>▶</span></button>
 <button data-time="12"><b>00:12</b> Alice und das Glück <span>▶</span></button>
@@ -56,90 +56,157 @@
 </div>
 <p class="credit">Spielszenen aus v2.1.2. Ein Bot hat sie im Emulator mit Tasteneingaben aus mehreren Spielständen aufgenommen. Die Musik entstand für den Trailer.</p>
 <a class="filmfile" href="assets/borrius.mp4" download>Video herunterladen · MP4, 9,4 MB</a></div></section>
-<section class="wrap gallery" id="einblicke">
+<section class="wrap gallery" id="einblicke" aria-label="Bilder aus dem Spiel">
 <div class="topline"><div><div class="kicker">Aus dem Spiel</div><h2>Einblicke in Borrius</h2></div>
 <div class="slider"><span id="counter" aria-live="polite"></span><button aria-label="Vorherige Bilder" data-step="-1"><svg class="prev"><use href="#right"/></svg></button><button aria-label="Weitere Bilder" data-step="1"><svg><use href="#right"/></svg></button></div></div>
-<div class="shots" id="shots">
+<div class="reiter" role="tablist" aria-label="Spielbilder nach Thema"><button role="tab" id="r-unterwegs" aria-controls="b-unterwegs" aria-selected="true">Unterwegs</button><button role="tab" id="r-leute" aria-controls="b-leute" aria-selected="false" tabindex="-1">Leute</button><button role="tab" id="r-kaempfe" aria-controls="b-kaempfe" aria-selected="false" tabindex="-1">Kämpfe</button><button role="tab" id="r-geschichte" aria-controls="b-geschichte" aria-selected="false" tabindex="-1">Geschichte</button><button role="tab" id="r-entdecken" aria-controls="b-entdecken" aria-selected="false" tabindex="-1">Entdecken</button></div>
+<div class="shots" id="b-unterwegs" role="tabpanel" aria-labelledby="r-unterwegs">
 <a href="assets/frosthoehen.png" data-label="Frosthöhen"><img src="assets/frosthoehen.png" width="960" height="640" alt="Verschneites Dorf, ein Bewohner sagt: Technik ist fantastisch!"><span><b>Frosthöhen</b> Hier beginnt deine Reise.</span></a>
 <a href="assets/bruecke.png" data-label="Aschevulkan"><img src="assets/bruecke.png" width="960" height="640" alt="Zwischen Lavaströmen: Hast du das Gefühl, dass die Brücken stabil sind?"><span><b>Aschevulkan</b> So etwas fragt man besser vorher.</span></a>
-<a href="assets/doppelkampf.png" data-label="Zu zweit im Kampf"><img src="assets/doppelkampf.png" width="960" height="640" alt="Doppelkampf: Kaumalat und Staravia gegen Kleinstein und Rotomurf"><span><b>Zu zweit im Kampf</b> Jax kämpft an deiner Seite.</span></a>
-<a href="assets/mission.png" data-label="Missionen"><img loading="lazy" src="assets/mission.png" width="960" height="640" alt="Neue Mission: Heim für einen Obdachlosen"><span><b>Missionen</b> Ganz Borrius braucht deine Hilfe.</span></a>
+<a href="assets/picknick.png" data-label="Route 8"><img src="assets/picknick.png" width="960" height="640" alt="Im Schneetreiben: Picknicks machen überall Spaß, genau wie Pokémon!"><span><b>Route 8</b> Bei minus zehn Grad auch?</span></a>
 <a href="assets/blumen.png" data-label="Blütenparadies"><img loading="lazy" src="assets/blumen.png" width="960" height="640" alt="Mitten im Blumenfeld: Kennst du eigentlich Gracidea-Blumen?"><span><b>Blütenparadies</b> Der Name passt.</span></a>
-<a href="assets/untergrund.png" data-label="Schatzsuche"><img loading="lazy" src="assets/untergrund.png" width="960" height="640" alt="Bestimmt gräbst du einen Schatz aus, bevor die Wand einstürzt."><span><b>Schatzsuche</b> Hammer oder Spitzhacke?</span></a>
+<a href="assets/regen.png" data-label="Route 10"><img loading="lazy" src="assets/regen.png" width="960" height="640" alt="Herbstwald im Regen: Hier regnet es immer! Warum regnet es hier immer?"><span><b>Route 10</b> Ja, wirklich immer.</span></a>
+<a href="assets/bank.png" data-label="Siechheim"><img loading="lazy" src="assets/bank.png" width="960" height="640" alt="Die Figur sitzt im Regen auf einer Bank: Du hast dich auf die Bank gesetzt."><span><b>Siechheim</b> Die Bank ist nass. Egal.</span></a>
+<a href="assets/meteorit.png" data-label="Kraterdorf"><img loading="lazy" src="assets/meteorit.png" width="960" height="640" alt="Im Krater: Ein geheimnisvoller Meteorit, der von den Sternen herabgefallen ist."><span><b>Kraterdorf</b> Der Krater kommt nicht von ungefähr.</span></a>
+<a href="assets/statue.png" data-label="Drescheim"><img loading="lazy" src="assets/statue.png" width="960" height="640" alt="Statue auf dem Dorfplatz: Es ist eine Statue des legendären Feuer-Pokémon Lavados."><span><b>Drescheim</b> Lavados wacht über den Platz.</span></a>
+<a href="assets/maler.png" data-label="Kunst am Vulkan"><img loading="lazy" src="assets/maler.png" width="960" height="640" alt="Ein Maler zwischen Lavaströmen: Die Lava hier ist die Inspiration für all meine größten Werke."><span><b>Kunst am Vulkan</b> Andere mieten sich ein Atelier.</span></a>
+<a href="assets/tehldorf.png" data-label="Tehldorf"><img loading="lazy" src="assets/tehldorf.png" width="960" height="640" alt="Ein Dorfbewohner: Eines Tages bring ich Tehldorf auf die Landkarte."><span><b>Tehldorf</b> Viel Glück dabei.</span></a>
+<a href="assets/eishoehle.png" data-label="Eishöhle"><img loading="lazy" src="assets/eishoehle.png" width="960" height="640" alt="Schild in der Eishöhle, daneben ein Chaneira: Wenn du mit diesem Chaneira sprichst"><span><b>Eishöhle</b> Chaneira hat hier Sprechstunde.</span></a>
+<a href="assets/hafenstadt.png" data-label="Bei Nacht"><img loading="lazy" src="assets/hafenstadt.png" width="960" height="640" alt="Pokémon-Center in einer Stadt bei Nacht"><span><b>Bei Nacht</b> In Borrius wird es abends wirklich dunkel.</span></a>
+</div>
+<div class="shots" id="b-leute" role="tabpanel" aria-labelledby="r-leute">
+<a href="assets/kuehlschrank.png" data-label="Falsches Haus"><img loading="lazy" src="assets/kuehlschrank.png" width="960" height="640" alt="Eine Bewohnerin: Nein! Weg von meinem Kühlschrank!"><span><b>Falsches Haus</b> Dabei wollten wir nur mal schauen.</span></a>
+<a href="assets/welten.png" data-label="Bescheidenheit"><img loading="lazy" src="assets/welten.png" width="960" height="640" alt="In einer Wohnung: Gerettete Welten bisher: 15."><span><b>Bescheidenheit</b> Irgendwer muss ja mitzählen.</span></a>
+<a href="assets/laerch.png" data-label="Prof. Lärch"><img loading="lazy" src="assets/laerch.png" width="960" height="640" alt="Professor Lärch im Schnee: Und mein Titel lautet Professor, nicht alter Mann!"><span><b>Prof. Lärch</b> Darauf legt er Wert.</span></a>
+<a href="assets/onix.png" data-label="Kein Onix"><img loading="lazy" src="assets/onix.png" width="960" height="640" alt="Ein kleines Mädchen: Ich bin klein, nicht dumm. Das ist nicht Onix!"><span><b>Kein Onix</b> Einen Versuch war es wert.</span></a>
 <a href="assets/angler.png" data-label="Am Wasser"><img loading="lazy" src="assets/angler.png" width="960" height="640" alt="Siehst du den Typen da oben? Der angelt da schon seit Tagen."><span><b>Am Wasser</b> Geduld ist auch hier eine Tugend.</span></a>
-<a href="assets/fallorden.png" data-label="Ein neuer Orden"><img loading="lazy" src="assets/fallorden.png" width="960" height="640" alt="Hier. Ein Fallorden, mit Grüßen von Mel."><span><b>Ein neuer Orden</b> Mel macht daraus keine große Sache.</span></a>
+<a href="assets/streber.png" data-label="Schule schwänzen"><img loading="lazy" src="assets/streber.png" width="960" height="640" alt="Auf einer Brücke im Regen: Nur die Streber gehen tatsächlich zur Schule."><span><b>Schule schwänzen</b> Steht mitten auf der Brücke und hat Zeit.</span></a>
+<a href="assets/haende.png" data-label="Kalte Hände"><img loading="lazy" src="assets/haende.png" width="960" height="640" alt="Ein Bewohner in Blizzardia: Wo der Wind eiskalt ist, sind es auch meine Hände."><span><b>Kalte Hände</b> Wird Poesie, wenn man lange genug friert.</span></a>
+<a href="assets/markt.png" data-label="Im Poké Markt"><img loading="lazy" src="assets/markt.png" width="960" height="640" alt="Ein Kunde: Es heißt, manche der hässlichsten Leute kaufen im Poké Markt."><span><b>Im Poké Markt</b> Wir kaufen heute mal woanders ein.</span></a>
+<a href="assets/juwelen.png" data-label="Schwestern"><img loading="lazy" src="assets/juwelen.png" width="960" height="640" alt="Im Tunnel: Ich bin die Schwester der Juwelen-Familie, die am besten riecht."><span><b>Schwestern</b> Jede ist in irgendwas die Beste.</span></a>
+<a href="assets/schlurp.png" data-label="Schlurp"><img loading="lazy" src="assets/schlurp.png" width="960" height="640" alt="Eine Bewohnerin: Kennst du das Pokémon Schlurp? Diesen großen, süßen rosa Klops?"><span><b>Schlurp</b> Über Geschmack lässt sich streiten.</span></a>
+<a href="assets/fernseher.png" data-label="Nicht ansprechbar"><img loading="lazy" src="assets/fernseher.png" width="960" height="640" alt="In einem Wohnzimmer: Seine Augen kleben am Fernseher."><span><b>Nicht ansprechbar</b> Kennt man.</span></a>
+</div>
+<div class="shots" id="b-kaempfe" role="tabpanel" aria-labelledby="r-kaempfe">
+<a href="assets/doppelkampf.png" data-label="Zu zweit im Kampf"><img loading="lazy" src="assets/doppelkampf.png" width="960" height="640" alt="Doppelkampf: Kaumalat und Staravia gegen Kleinstein und Rotomurf"><span><b>Zu zweit im Kampf</b> Jax kämpft an deiner Seite.</span></a>
+<a href="assets/vulnona.png" data-label="Schneeweiß"><img loading="lazy" src="assets/vulnona.png" width="960" height="640" alt="Kampf: Was soll Schneppke tun? Gegenüber steht ein weißes Vulnona."><span><b>Schneeweiß</b> Vulnona aus Alola, Level 27.</span></a>
+<a href="assets/fuegro.png" data-label="Zwei gegen zwei"><img loading="lazy" src="assets/fuegro.png" width="960" height="640" alt="Doppelkampf gegen Fuegro und Pumpdjinn"><span><b>Zwei gegen zwei</b> Das wird ein langer Kampf.</span></a>
+<a href="assets/schwach.png" data-label="Klare Ansage"><img loading="lazy" src="assets/schwach.png" width="960" height="640" alt="Trainer im Schnee: Schick bloß keine schwachen Pokémon in den Kampf!"><span><b>Klare Ansage</b> Wir haben ein Schneppke dabei. Zählt das?</span></a>
+<a href="assets/prozent.png" data-label="Hundert Prozent"><img loading="lazy" src="assets/prozent.png" width="960" height="640" alt="In der dunklen Arena: Meinen Berechnungen zufolge ist der Sieg zu 100 Prozent sicher!"><span><b>Hundert Prozent</b> Das werden wir ja sehen.</span></a>
+<a href="assets/falkner.png" data-label="Arena in Blizzardia"><img loading="lazy" src="assets/falkner.png" width="960" height="640" alt="Auf schmalen Stegen über dem Abgrund: Falkner fürchten solche Höhen nicht!"><span><b>Arena in Blizzardia</b> Höhenangst solltest du keine haben.</span></a>
+<a href="assets/lothar.png" data-label="Schattenvogt Lothar"><img loading="lazy" src="assets/lothar.png" width="960" height="640" alt="Kampfbeginn: Schattenvogt Lothar fordert dich heraus!"><span><b>Schattenvogt Lothar</b> Mit ihm bekommst du es öfter zu tun.</span></a>
+<a href="assets/farbeagle.png" data-label="Doppelt gemalt"><img loading="lazy" src="assets/farbeagle.png" width="960" height="640" alt="Doppelkampf gegen zwei Farbeagle"><span><b>Doppelt gemalt</b> Was der eine kann, kann der andere auch.</span></a>
+<a href="assets/onixkampf.png" data-label="Da ist ja ein Onix"><img loading="lazy" src="assets/onixkampf.png" width="960" height="640" alt="Kampf: Curelei gegen Onix"><span><b>Da ist ja ein Onix</b> Curelei freut sich.</span></a>
 <a href="assets/motorrad.png" data-label="Kampf auf Rädern"><img loading="lazy" src="assets/motorrad.png" width="960" height="640" alt="Biker nach dem Kampf: Hat’s dir gefallen, meine Pokémon anzuschauen?"><span><b>Kampf auf Rädern</b> Auch Verlierer haben das letzte Wort.</span></a>
-<a href="assets/pokedex.png" data-label="Pokédex"><img loading="lazy" src="assets/pokedex.png" width="960" height="640" alt="Pokédex-Eintrag zu Karpador"><span><b>Pokédex</b> Karpador kommt nicht gut weg.</span></a>
+<a href="assets/fallorden.png" data-label="Ein neuer Orden"><img loading="lazy" src="assets/fallorden.png" width="960" height="640" alt="Hier. Ein Fallorden, mit Grüßen von Mel."><span><b>Ein neuer Orden</b> Mel macht daraus keine große Sache.</span></a>
+</div>
+<div class="shots" id="b-geschichte" role="tabpanel" aria-labelledby="r-geschichte">
+<a href="assets/kai.png" data-label="Kai wartet schon"><img loading="lazy" src="assets/kai.png" width="960" height="640" alt="Kai in Frosthöhen: Du hast es endlich rausgeschafft!"><span><b>Kai wartet schon</b> Pünktlichkeit ist nicht deine Stärke.</span></a>
+<a href="assets/team.png" data-label="Dein erstes Team"><img loading="lazy" src="assets/team.png" width="960" height="640" alt="Kai: Diese Pokémon sind wohl dankbar und wollen sich uns anschließen!"><span><b>Dein erstes Team</b> Drei Pokémon, eine Entscheidung.</span></a>
+<a href="assets/paket.png" data-label="Botengang"><img loading="lazy" src="assets/paket.png" width="960" height="640" alt="Professor Lärch im Labor: Du hast mein Paket mitgebracht!"><span><b>Botengang</b> So fangen große Abenteuer an.</span></a>
+<a href="assets/held.png" data-label="Die Reise eines Helden"><img loading="lazy" src="assets/held.png" width="960" height="640" alt="Missionsziel aktualisiert: Sprich mit Prof. Lärchs Freund in Drescheim!"><span><b>Die Reise eines Helden</b> So heißt deine Hauptmission.</span></a>
+<a href="assets/polizei.png" data-label="Unauffällig bleiben"><img loading="lazy" src="assets/polizei.png" width="960" height="640" alt="Lothar: Das Letzte, was wir jetzt brauchen, ist die Polizei im Nacken."><span><b>Unauffällig bleiben</b> Klappt im roten Umhang nur mäßig.</span></a>
+<a href="assets/halt.png" data-label="Halt, Schatten!"><img loading="lazy" src="assets/halt.png" width="960" height="640" alt="Jax stellt am Vulkan die Schatten"><span><b>Halt, Schatten!</b> Jax redet nicht lange drum herum.</span></a>
+<a href="assets/tuer.png" data-label="Jax steht in der Tür"><img loading="lazy" src="assets/tuer.png" width="960" height="640" alt="Jax: Glaubst du, ich lass dich hier einfach rausspazieren!?"><span><b>Jax steht in der Tür</b> Und da steht er gut.</span></a>
+<a href="assets/ivoria.png" data-label="Ivoria"><img loading="lazy" src="assets/ivoria.png" width="960" height="640" alt="Ivoria vor einem Höhleneingang: Und nur für den Fall, dass Kai mir folgt"><span><b>Ivoria</b> Sie hat an alles gedacht.</span></a>
+<a href="assets/alice_turm.png" data-label="Alice"><img loading="lazy" src="assets/alice_turm.png" width="960" height="640" alt="Alice vor der Arena: Francis, ich habe vergessen, dir etwas zu zeigen!"><span><b>Alice</b> Sie kommt noch mal zurück.</span></a>
 <a href="assets/stimme.png" data-label="Wer spricht da?"><img loading="lazy" src="assets/stimme.png" width="960" height="640" alt="Ätherische Stimme: Hinfort von diesem Ort, sonst stürzt ihr ins Nichts!"><span><b>Wer spricht da?</b> Das finde lieber selbst heraus.</span></a>
-</div><p class="note">Beim Spielen entstanden: von Nevio und von unserem Testbot, der sich allein durch Borrius kämpft. Zum Vergrößern antippen.</p>
+</div>
+<div class="shots" id="b-entdecken" role="tabpanel" aria-labelledby="r-entdecken">
+<a href="assets/mission.png" data-label="Missionen"><img loading="lazy" src="assets/mission.png" width="960" height="640" alt="Neue Mission: Heim für einen Obdachlosen"><span><b>Missionen</b> Ganz Borrius braucht deine Hilfe.</span></a>
+<a href="assets/fallschaden.png" data-label="Kein Fallschaden"><img loading="lazy" src="assets/fallschaden.png" width="960" height="640" alt="Neue Mission: Übe die geheime Kampfkunst des sicheren Sprungs: 555-mal."><span><b>Kein Fallschaden</b> Noch 487 Sprünge. Los.</span></a>
+<a href="assets/schweife.png" data-label="Neun Schweife im Schnee"><img loading="lazy" src="assets/schweife.png" width="960" height="640" alt="Neue Mission: Finde den Dieb, der ihr Pokémon stahl."><span><b>Neun Schweife im Schnee</b> Der Star tritt ohne sein Pokémon nicht auf.</span></a>
+<a href="assets/untergrund.png" data-label="Schatzsuche"><img loading="lazy" src="assets/untergrund.png" width="960" height="640" alt="Bestimmt gräbst du einen Schatz aus, bevor die Wand einstürzt."><span><b>Schatzsuche</b> Hammer oder Spitzhacke?</span></a>
+<a href="assets/pokedex.png" data-label="Pokédex"><img loading="lazy" src="assets/pokedex.png" width="960" height="640" alt="Pokédex-Eintrag zu Karpador"><span><b>Pokédex</b> Karpador kommt nicht gut weg.</span></a>
+<a href="assets/gelatroppo.png" data-label="Noch ein Eintrag"><img loading="lazy" src="assets/gelatroppo.png" width="960" height="640" alt="Pokédex-Eintrag zu Gelatroppo"><span><b>Noch ein Eintrag</b> Einfrieren ist auch eine Lösung.</span></a>
+<a href="assets/umlaute.png" data-label="Dein Name"><img loading="lazy" src="assets/umlaute.png" width="960" height="640" alt="Namenseingabe mit Ä, Ö, Ü und ß"><span><b>Dein Name</b> Jörg, Käthe und Weiß passen jetzt auch.</span></a>
+<a href="assets/fliegen.png" data-label="Fliegen"><img loading="lazy" src="assets/fliegen.png" width="960" height="640" alt="In einer verschneiten Stadt: Nach Kraterdorf fliegen?"><span><b>Fliegen</b> Schneller als zu Fuß durch den Regen.</span></a>
+<a href="assets/angel.png" data-label="Profiangel"><img loading="lazy" src="assets/angel.png" width="960" height="640" alt="Profiangel erhalten! Eine gute, neuwertige Angel."><span><b>Profiangel</b> Damit beißt schon mehr an als Karpador.</span></a>
+<a href="assets/startmenue.png" data-label="Startmenü"><img loading="lazy" src="assets/startmenue.png" width="960" height="640" alt="Startmenü mit dem Hinweis: Folge dem KBT-Schnellweg südwärts nach Fallhafen!"><span><b>Startmenü</b> Dein nächstes Ziel steht immer oben.</span></a>
+<a href="assets/eis.png" data-label="Stratos-Eis"><img loading="lazy" src="assets/eis.png" width="960" height="640" alt="Softeis, eine Spezialität aus Stratos City. Es heilt alle Statusprobleme."><span><b>Stratos-Eis</b> Softeis im Schneesturm.</span></a>
+</div>
+<p class="note">Die meisten Bilder hat unser Testbot gemacht. Er heißt Francis und schlägt sich allein durch Borrius. Der Rest ist von Nevio und aus früheren Fassungen. Zum Vergrößern antippen.</p>
 </section>
 <section class="start" id="downloads"><div class="wrap columns">
 <div><div class="kicker">Deine Version</div><h2>Welcher Patch passt?</h2>
-<p>Schau zuerst auf die Versionsnummer im englischen Titelbild. Wenn du mit FireRed neu anfängst, empfehlen wir Unbound 2.1.1.1.</p>
-<p>Mach vor einem Update eine Kopie deines Spielstands. Bleib beim Weiterspielen in deiner bisherigen Linie.</p></div>
+<p>Du fängst neu an? Dann nimm 2.1.1.1.</p>
+<p>Du steckst schon mitten in 1.0.1? Dann bleib dabei, dein Spielstand gehört zu dieser Version. Und mach vor jedem Update eine Kopie davon. Wirklich.</p></div>
 <div class="versions">
-<article><div><h3>Unbound 2.1.1.1</h3><span>Deutscher Patch v2.1.4</span></div><a class="btn" data-open="2" href="https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.4" aria-label="Downloads für Unbound 2.1.1.1">Download <svg><use href="#down"/></svg></a></article>
-<article><div><h3>Unbound 1.0.1</h3><span>Deutscher Patch v1.1.4</span></div><a class="btn" data-open="1" href="https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.4" aria-label="Downloads für Unbound 1.0.1">Download <svg><use href="#down"/></svg></a></article>
+<article><div><h3>Unbound 2.1.1.1</h3><span>Deutscher Patch <a href="{{R2}}">{{V2}}</a></span></div><a class="btn" data-open="2" href="{{R2}}" aria-label="Downloads für Unbound 2.1.1.1">Download <svg><use href="#down"/></svg></a></article>
+<article><div><h3>Unbound 1.0.1</h3><span>Deutscher Patch <a href="{{R1}}">{{V1}}</a></span></div><a class="btn" data-open="1" href="{{R1}}" aria-label="Downloads für Unbound 1.0.1">Download <svg><use href="#down"/></svg></a></article>
 <p class="note">Für Online-Kämpfe über linkcable.app kannst du im <a href="https://patch.pokemonunboundde.studio/patcher/">Browser-Patcher</a> unter 2.x auch v2.0.0 wählen.</p>
 </div>
 </div></section>
 <section class="wrap space" id="projekt"><div class="kicker">Hinter den Kulissen</div><h2>Wie Borrius Deutsch lernte</h2>
 <div class="report">
 <div class="essay">
-<h3>Wie lange darf eine Pause dauern?</h3>
-<p>Vor dem Kampf steht Alice im Schnee und fragt dich nach dem Glück. Du drückst A. Erst dann verrät sie dir, was sie selbst davon hält.</p>
-<p>Probier den kleinen Moment hier aus. Die Bilder stammen direkt aus der deutschen Version.</p>
+<h3>Glaubst du an Glück?</h3>
+<p>Das fragt Alice, mitten im Schnee. Dann wartet sie. Erst wenn du A drückst, sagt sie, was sie selbst davon hält.</p>
+<p>Passt beides in ein Fenster? Ja. Aber dann ist die Pause weg, und mit ihr der ganze Moment. Drück ruhig mal A.</p>
 </div>
 <figure class="reader"><button id="speech" aria-label="Nächste Dialogseite von Alice"><img src="assets/frage.png" width="240" height="160" loading="lazy" alt="Alice fragt „Glaubst du an Glück?“"><span><kbd>A</kbd> <b>Antwort lesen</b> <i>1 / 2</i></span></button></figure>
 </div>
 <div class="report swap">
-<figure><img src="assets/missionslog.png" loading="lazy" alt="Im Missionslog stehen vier vollständig lesbare grüne Statusangaben"><figcaption>Vier Zeilen, viermal „Fertig“. Für den Status bleibt nur der schmale Streifen rechts.</figcaption></figure>
-<div class="essay"><h3>Was Nevio der KI beigebracht hat</h3>
-<p>In der Dialogwerkstatt hat Nevio 348 Zeilen umgeschrieben. 166 davon landeten direkt in v2.1.0, 217 in v1.1.0. Einige passten in beide Fassungen. Die übrige Arbeit sieht man in dieser Zahl kaum.</p>
-<p>Immer wieder las Nevio einen Vorschlag, sagte Nein und erklärte, was ihn störte. Wie würde er selbst das jemandem sagen? Würde diese Figur so reden? Seine Korrekturen bekamen die KI-Assistenten als Beispiele für die nächste Szene mit. So konnten sie seinen Ton aufgreifen. Menschen spielten die Dialoge nach und entschieden, was bleiben durfte.</p>
-<p>Ein kurzer Satz wie „Ich nicht.“ funktioniert bei Alice gerade deshalb, weil er für einen Augenblick allein steht. Wer alles in einem Satz erklärt, nimmt ihr die Pointe.</p></div></div>
+<figure><img src="assets/missionslog.png" loading="lazy" alt="Im Missionslog stehen vier vollständig lesbare grüne Statusangaben"><figcaption>Viermal „Fertig“. Mehr als dieses eine Wort passt rechts auch kaum hin.</figcaption></figure>
+<div class="essay"><h3>„So redet doch keiner“</h3>
+<p>Die ersten Entwürfe kamen von einer KI. Viele waren richtig und trotzdem falsch: zu brav, zu lang, zu sehr Schulaufsatz. Nevio hat 348 Zeilen selbst umgeschrieben und dabei erklärt, was ihn stört.</p>
+<p>Diese Korrekturen gingen als Beispiele zurück an die KI. Beim nächsten Dialog saß der Ton dann schon eher. Ob ein Satz bleibt, haben Menschen entschieden, die ihn im Spiel gelesen haben.</p>
+<p>166 der Zeilen stecken seit v2.1.0 im Spiel, 217 seit v1.1.0. Manche passten in beide Fassungen.</p></div></div>
 <div class="report">
-<div class="essay"><h3>Ein Screenshot verändert die Prüfung</h3>
-<p>Nevio fiel ein kleines Ü auf. Die beiden Punkte berührten den Rahmen des Attackenfensters. Beim ersten Versuch rückte das Ü nach unten. Jetzt hing es tiefer als der Rest des Wortes und stieß fast an die nächste Linie. Wieder zurück ans Zeichenbrett.</p>
-<p>Aus solchen Rückmeldungen entstanden Regeln für die Werkzeuge. Grundlinie, Abstand zum Rahmen und Platz zur nächsten Zeile gehören zusammen. Und wenn im Missionslog rechts ein Wort abgeschnitten wird, prüfen wir auch die anderen Einträge in dieser Spalte.</p>
-<p>Unten kannst du selbst einen Satz ausprobieren. Er steht in der Schrift aus dem Spiel, und mehr als 208 Pixel sind in einer Zeile nicht drin.</p>
+<div class="essay"><h3>Ärger mit einem Ü</h3>
+<p>Im Kampfmenü klebten die Punkte vom Ü am Rahmen. Also schoben wir es nach unten. Jetzt hing es unter der Zeile wie ein schiefes Bild. Also noch mal von vorn.</p>
+<p>Seitdem messen unsere Werkzeuge nach, ob ein Buchstabe auf der Linie sitzt und genug Luft zum Rahmen hat. Findet jemand ein abgeschnittenes Wort, suchen wir gleich im ganzen Spiel nach denselben Stellen.</p>
+<p>Eine Zeile im Dialogfenster ist 208 Pixel breit. Klingt nach viel? Probier es aus, es ist die Schrift aus dem Spiel.</p>
 <div class="demo"><label for="satz">Passt dein Satz ins Spiel?</label>
 <textarea id="satz" rows="2" wrap="off" maxlength="120" spellcheck="false">Karpador, ich wähle dich!
 Bitte enttäusch mich nicht.</textarea>
 <div class="fenster" aria-hidden="true"><p id="z1"></p><p id="z2"></p></div><small id="urteil" role="status"></small></div>
 </div>
-<div class="duet"><figure><img src="assets/kampfmenue.png" loading="lazy" alt="Vier deutsche Attackennamen im Kampfmenü"><figcaption>Vier Attacken neben dem Typ und den verbleibenden AP.</figcaption></figure>
-<figure><img src="assets/entwicklung.png" loading="lazy" alt="Glückwunsch! Efoserp entwickelt sich zu Serpiroyal!"><figcaption>In diese Nachricht setzt das Spiel zwei Namen ein. Auch lange Namen brauchen Platz.</figcaption></figure></div>
+<div class="duet"><figure><img src="assets/kampfmenue.png" loading="lazy" alt="Vier deutsche Attackennamen im Kampfmenü"><figcaption>Vier Attacken teilen sich ein kleines Fenster.</figcaption></figure>
+<figure><img src="assets/entwicklung.png" loading="lazy" alt="Glückwunsch! Efoserp entwickelt sich zu Serpiroyal!"><figcaption>Hier setzt das Spiel zwei Namen ein. Auch die längsten müssen passen.</figcaption></figure></div>
 </div>
 <div class="report"><div class="essay"><h3>Manche Wörter sind gemalt</h3>
-<p>Dieses Firmenschild ist kein Text, sondern ein Bild. Für die deutsche Fassung haben wir es Pixel für Pixel neu gezeichnet.</p>
-<p>Links siehst du das englische Original, rechts unsere Fassung. Dass es rechts dunkler ist, liegt an der Uhrzeit: In Borrius wird es abends dunkel.</p></div>
+<p>Ein Schild an einem Haus ist für das Spiel kein Text, sondern ein Bild. Da hilft kein Wörterbuch, da hilft nur Pixel setzen. Aus CUBE CORP wurde so die WÜRFEL AG.</p>
+<p>Rechts ist es dunkler, weil das Bild abends entstanden ist. Borrius hat einen echten Tagesablauf.</p></div>
 <div class="image-pair"><figure><img loading="lazy" src="assets/cube_vorher.png" width="960" height="640" alt="Englisches Original: Schild CUBE CORP über dem Eingang"><figcaption>Original</figcaption></figure><figure><img loading="lazy" src="assets/cube_nachher.png" width="960" height="640" alt="Deutsche Fassung: Schild WÜRFEL AG über dem Eingang"><figcaption>Deutsch</figcaption></figure></div></div>
-<div class="report history"><div class="essay"><h3>Von der ersten Alpha bis zum Finale</h3>
-<p>Skeli und sein Team haben Borrius auf der Grundlage von Pokémon FireRed erschaffen. Für die deutsche Fassung haben wir Dialoge, Menüs und Grafiken bearbeitet und zwei Fassungen des Spiels begleitet.</p>
-<p>Eine Blindprobe mit 60 Texten half, Fehler von persönlichen Vorlieben zu unterscheiden. Und nach dem Finale meldeten Spielerinnen und Spieler noch Probleme mit Gewinnpunkten, Kampfklassen und der Kampfbilanz. Am 17. Dezember erschien dafür ein Update. Viele weitere Funde aus der Community stecken im großen Sammel-Update vom 23. Dezember.</p>
+<div class="report history"><div class="essay"><h3>Von August bis Weihnachten</h3>
+<p>Borrius haben Skeli und sein Team gebaut, auf der Grundlage von Pokémon FireRed. Wir haben es übersetzt, und zwar gleich zweimal, denn es sind zwei Fassungen des Spiels im Umlauf.</p>
+<p>Fertig waren wir öfter. Nach dem Finale am 8. Dezember kamen eure Meldungen, erst wenige, dann viele. Vieles davon steckt im Update vom 23. Dezember.</p>
 <a class="textlink" href="https://github.com/pokemon-unbound-de/pokemon-unbound-de/blob/main/docs/WIE_WIR_UEBERSETZT_HABEN.md">Zum Projektbericht <svg><use href="#out"/></svg></a>
 </div>
 <ol class="timeline">
-<li><time>August 2026</time><h3>Die erste Alpha</h3>Die erste öffentliche Testfassung erscheint auf GitHub.</li>
-<li><time>Oktober 2026</time><h3>Spielen und gegenlesen</h3>Die Beta bringt die Übersetzung auf mehr Geräte. Rückmeldungen fließen in die nächsten Fassungen ein.</li>
-<li><time>30. November 2026</time><h3>Zwei Wege nach Borrius</h3>v1.0.1 erscheint zusammen mit einem ersten Release-Kandidaten für die neuere Spielversion.</li>
-<li><time>8. Dezember 2026</time><h3>Das Finale</h3>v2.1.0 und v1.1.0 erscheinen am selben Tag. Beide Spiele lassen sich jetzt mit den überarbeiteten Dialogen spielen.</li>
-<li><time>17. Dezember 2026</time><h3>Eure ersten Funde</h3>v2.1.2 und v1.1.2 beheben Fehler, die ihr nach dem Finale gemeldet habt.</li>
-<li><time>23. Dezember 2026</time><h3>Das große Sammel-Update</h3>Mit v2.1.4 und v1.1.4 sprechen dich die Figuren passend an, egal ob du als Junge oder als Mädchen spielst. Viele Texte klingen natürlicher.</li>
+<li><time>August 2026</time><h3>Die erste Alpha</h3>Holprig, aber deutsch.</li>
+<li><time>Oktober 2026</time><h3>Die Beta</h3>Zum ersten Mal spielen auch andere mit. Und finden eine Menge.</li>
+<li><time>30. November 2026</time><h3>Zwei Wege nach Borrius</h3>v1.0.1 erscheint, dazu ein erster Kandidat für das neuere Unbound 2.1.1.1.</li>
+<li><time>8. Dezember 2026</time><h3>Das Finale</h3>v2.1.0 und v1.1.0 kommen am selben Tag.</li>
+<li><time>17. Dezember 2026</time><h3>Eure ersten Funde</h3>v2.1.2 und v1.1.2 beheben, was ihr nach dem Finale gemeldet habt.</li>
+<li><time>23. Dezember 2026</time><h3>Das große Sammel-Update</h3>Seit v2.1.4 und v1.1.4 merkt Borrius, ob du als Junge oder als Mädchen unterwegs bist.</li>
 </ol></div></section>
 <section class="tech"><div class="wrap space"><div class="kicker">Technik</div><h2>Wie entsteht ein ROM-Hack?</h2>
-<div class="three"><article><img class="techpic" loading="lazy" src="assets/ufer.png" width="240" height="160" alt="Figur am Ufer zwischen Wegen, Bäumen und Wasser"><h3>Eine Welt gestalten</h3><p>Eine Karte besteht aus kleinen Bildkacheln. In einem Editor legt man Wege und Häuser an. Skripte bestimmen, wann eine Figur spricht oder ein Kampf beginnt.</p></article>
-<article><img class="techpic" loading="lazy" src="assets/alice.png" width="240" height="160" alt="Die Antwort von Alice im Dialogfenster"><h3>Texte einpassen</h3><p>Für die Übersetzung lesen wir Texte aus und erhalten die Platzhalter für Namen und Werte. Ein typisches Dialogfenster bietet 208 Pixel. Ein „W“ braucht mehr Platz als ein „i“.</p></article>
-<article><img class="techpic" loading="lazy" src="assets/arena.png" width="240" height="160" alt="Galavan vor dem Arenakampf"><h3>Testen und teilen</h3><p>Nach dem Einfügen prüfen wir die Verweise und spielen Szenen im Emulator. Die Unterschiede zur Ausgangsdatei werden als BPS-Patch verteilt. Die Spieldatei bleibt bei dir.</p></article></div>
-<a class="textlink" href="https://github.com/glyphwerk/glyphwerk">Unser offenes Werkzeug Glyphwerk <svg><use href="#out"/></svg></a></div></section>
+<div class="three"><article><img class="techpic" loading="lazy" src="assets/ufer.png" width="240" height="160" alt="Figur am Ufer zwischen Wegen, Bäumen und Wasser"><h3>Eine Welt gestalten</h3><p>Jede Karte ist ein Mosaik aus kleinen Kacheln: Baum, Weg, Hauswand. Dazu kommen Skripte. Die legen fest, wer dich anspricht und wer dich gleich herausfordert.</p></article>
+<article><img class="techpic" loading="lazy" src="assets/alice.png" width="240" height="160" alt="Die Antwort von Alice im Dialogfenster"><h3>Texte einpassen</h3><p>Wir holen die Texte aus dem Spiel, übersetzen sie und setzen sie zurück. Deutsch ist fast immer länger als Englisch, und ein „W“ ist breiter als ein „i“. Deshalb zählen wir Pixel statt Buchstaben.</p></article>
+<article><img class="techpic" loading="lazy" src="assets/arena.png" width="240" height="160" alt="Galavan vor dem Arenakampf"><h3>Testen und teilen</h3><p>Dann wird gespielt, von uns und vom Bot. Was du am Ende herunterlädst, ist ein Patch: eine Datei, in der nur die Änderungen stehen. Das Spiel selbst ist nicht dabei.</p></article></div>
+</div></section>
+<section class="wrap space weiter" id="weiter"><div class="kicker">Nach Borrius</div><h2>Wie geht’s weiter?</h2>
+<p class="vor">Mit den nächsten Spielen. Beim Übersetzen von Unbound ist nebenbei ein Werkzeug entstanden, und damit gehen jetzt weitere ROM-Hacks auf Deutsch.</p>
+<div class="naechste">
+<article><img loading="lazy" src="assets/hack_radical_red.png" width="960" height="640" alt="Deutsches Titelbild unseres Teststands von Pokémon Radical Red"><h3>Radical Red</h3><p>Alle Texte sind übersetzt, jetzt wird getestet. Kanto, nur viel gemeiner.</p></article>
+<article><img loading="lazy" src="assets/hack_rocket.png" width="960" height="640" alt="Originales Titelbild von Pokémon FireRed: Rocket Edition"><h3>Rocket Edition</h3><p>Gerade angefangen. Diesmal gehörst du zu den Bösen.</p></article>
+<article><img loading="lazy" src="assets/hack_dreamstone.png" width="960" height="640" alt="Originales Titelbild von Pokémon Dreamstone Mysteries"><h3>Dreamstone Mysteries</h3><p>Gerade angefangen. Eine neue Region auf der Grundlage von Smaragd.</p></article>
+</div>
+<div class="glyphwerk"><img src="assets/glyphwerk.svg" width="92" height="92" alt="">
+<div><h3>Das Werkzeug heißt Glyphwerk</h3>
+<ol><li>Texte auslesen</li><li>Übersetzen</li><li>Platz nachmessen</li><li>Im Spiel prüfen</li></ol>
+<p>Es ist kostenlos, der Code ist offen, und Deutsch ist nur die erste Sprache.</p></div></div>
+<div class="buttons mitte"><a class="btn red" href="https://glyphwerk.github.io/de/">Alle Hacks ansehen</a><a class="btn" href="https://github.com/glyphwerk/glyphwerk">Glyphwerk auf GitHub</a></div>
+</section>
 <section class="wrap columns space" id="hilfe"><div><div class="kicker">Spielhilfe</div><h2>Los geht’s</h2><p>Im <a href="https://unboundwiki.de/">deutschen Wiki</a> findest du Hilfe beim Spielen. Fragen zum Patch kannst du auf <a href="https://discord.gg/fSkhHppgcv">Discord</a> stellen.</p></div>
 <div class="faq">
 <details open><summary>Wie spiele ich auf Deutsch?</summary><ol><li>Öffne den <a href="https://patch.pokemonunboundde.studio/patcher/">Patcher</a> und wähle deine Version.</li><li>Wähle deine eigene passende .gba-Datei. Deine ROM wird lokal im Browser verarbeitet.</li><li>Erstelle die deutsche ROM und öffne sie in einem GBA-Emulator wie mGBA oder Delta.</li></ol></details>
 <details><summary>Welche Datei brauche ich?</summary><p>Entweder Pokémon FireRed (USA) Rev 0 oder die englische Unbound-Version der gewählten Linie. Feuerrote Edition, BlattGrün, FireRed Rev 1 und bereits deutsch gepatchte Dateien passen nicht.</p><a href="https://github.com/pokemon-unbound-de/pokemon-unbound-de/blob/main/docs/PATCH_ANLEITUNG.md">Zur ausführlichen Anleitung</a></details>
-<details><summary>Woran erkenne ich meinen Patch?</summary><p>Die deutsche Versionsnummer steht unten rechts im Titelbild. Die Nummer des Patches unterscheidet sich von der englischen Spielversion. Tippe auf ein Bild, um es zu vergrößern.</p>
-<div class="titelbilder"><a href="assets/titel_2x.png"><img loading="lazy" src="assets/titel_2x.png" width="960" height="640" alt="Titelbild mit DE v2.1.4 unten rechts">2.x · v2.1.4</a>
-<a href="assets/titel_1x.png"><img loading="lazy" src="assets/titel_1x.png" width="960" height="640" alt="Titelbild mit DE v1.1.4 unten rechts">1.x · v1.1.4</a></div></details>
+<details><summary>Woran erkenne ich meinen Patch?</summary><p>Unten rechts im Titelbild steht „DE“ und eine Nummer. Aktuell sind {{V2}} für Unbound 2.1.1.1 und {{V1}} für Unbound 1.0.1.</p>
+<div class="titelbilder"><a href="assets/titel_2x.png"><img loading="lazy" src="assets/titel_2x.png" width="960" height="640" alt="Titelbild von Unbound 2.1.1.1 mit der deutschen Versionsnummer unten rechts">Unbound 2.1.1.1</a>
+<a href="assets/titel_1x.png"><img loading="lazy" src="assets/titel_1x.png" width="960" height="640" alt="Titelbild von Unbound 1.0.1 mit der deutschen Versionsnummer unten rechts">Unbound 1.0.1</a></div></details>
 <details><summary>Kann ich die englischen Ortsnamen nutzen?</summary><p>Ja. In den Optionen unter „Allgemein“ kannst du die Ortsnamen und die Namen der Storyfiguren unabhängig voneinander auf „Original“ stellen.</p></details>
 <details><summary>Wo melde ich einen Fehler?</summary><p>Schau in die <a href="https://github.com/pokemon-unbound-de/pokemon-unbound-de/blob/main/docs/BEKANNTE_FEHLER.md">Fehlerliste</a>. Fehlt dein Fund, poste im Forum #stable-bugs auf Discord die Version, den Ort, die letzten Schritte und möglichst ein Bild. Bitte keine ROM hochladen.</p></details>
 </div></section>
