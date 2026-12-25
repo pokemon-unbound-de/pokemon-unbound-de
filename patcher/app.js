@@ -21,8 +21,18 @@ const ui = {
   portHinweis: document.getElementById('port-hinweis'),
   feldHinweis: document.getElementById('field-hint'),
   basisHinweis: document.getElementById('footnote-basis'),
-  libFehler: document.getElementById('rom-patcher-row-error-message')
+  libFehler: document.getElementById('rom-patcher-row-error-message'),
+  formatWahl: document.getElementById('format-wahl'),
+  ciaPanel: document.getElementById('cia-panel'),
+  ciaDownload: document.getElementById('cia-download'),
+  ciaTidInfo: document.getElementById('cia-tid-info'),
+  ciaQrStatus: document.getElementById('cia-qr-status'),
+  ciaQrCode: document.getElementById('cia-qr-code'),
+  ciaQrUrl: document.getElementById('cia-qr-url'),
+  ciaHelperBox: document.getElementById('cia-helper-box')
 };
+const QR_HELPER_BASE = 'http://127.0.0.1:18765';
+const CIA_TEMPLATE_URL = 'assets/3ds/cia_template.bin';
 const HILFE_ADRESSE = 'neviocore@pokemonunboundde.studio';
 const GITHUB_FRIST_MS = 5000;   // Frist für den GitHub-Abgleich beim Start (28.11.)
 // Gründe ohne exakte Prüfsumme: dafür nur Größenklasse und Spielcode-Familie zählen, keine Prüfsumme (25.11.: keine fremden Hashes)
@@ -203,6 +213,134 @@ async function start() {
     let romGrund = null;     // erkannte Basis der zuletzt gewählten ROM
     let romGeladen = false;
     let zipKaputt = false;   // gewählte ZIP ließ sich nicht entpacken: Knopf bleibt aus, bis eine neue Datei gewählt ist
+    let ausgabeFormat = 'gba';
+    let ciaBlobUrl = null;
+    let ciaDaten = null;
+    let ciaDateiname = '';
+    let ciaPollTimer = null;
+    let ciaTemplateCache = null;
+
+    function ciaPollStoppen() {
+      if (ciaPollTimer) {
+        clearInterval(ciaPollTimer);
+        ciaPollTimer = null;
+      }
+    }
+
+    function knopfBeschriften() {
+      if (ausgabeFormat === 'cia' && !istSavefix(modus)) {
+        ui.apply.innerHTML = 'Deutsche 3DS-CIA erstellen <span aria-hidden="true">→</span>';
+      } else {
+        ui.apply.innerHTML = 'Deutsche ROM erstellen <span aria-hidden="true">→</span>';
+      }
+    }
+
+    function ciaPanelVerbergen() {
+      ciaPollStoppen();
+      ui.ciaPanel.hidden = true;
+      ui.ciaQrCode.hidden = true;
+      ui.ciaQrUrl.hidden = true;
+      ui.ciaHelperBox.hidden = true;
+    }
+
+    async function ciaTemplateLaden() {
+      if (ciaTemplateCache) return ciaTemplateCache;
+      const resp = await fetch(CIA_TEMPLATE_URL, { cache: 'force-cache' });
+      if (!resp.ok) throw new Error(`CIA-Vorlage nicht erreichbar (HTTP ${resp.status})`);
+      ciaTemplateCache = new Uint8Array(await resp.arrayBuffer());
+      return ciaTemplateCache;
+    }
+
+    async function ciaAnHelferSenden() {
+      if (!ciaDaten) return false;
+      const abort = new AbortController();
+      const t = setTimeout(() => abort.abort(), 1500);
+      let statusOk = false;
+      try {
+        const sr = await fetch(`${QR_HELPER_BASE}/status`, { cache: 'no-store', signal: abort.signal });
+        statusOk = sr.ok;
+      } catch (_) {
+        statusOk = false;
+      } finally {
+        clearTimeout(t);
+      }
+      if (!statusOk) {
+        ui.ciaQrStatus.textContent = 'Lokaler QR-Helfer läuft noch nicht.';
+        ui.ciaQrCode.hidden = true;
+        ui.ciaQrUrl.hidden = true;
+        ui.ciaHelperBox.hidden = false;
+        return false;
+      }
+      ui.ciaQrStatus.textContent = 'Übertrage CIA lokal an deinen QR-Helfer …';
+      ui.ciaHelperBox.hidden = true;
+      const ur = await fetch(`${QR_HELPER_BASE}/upload?name=${encodeURIComponent(ciaDateiname)}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/octet-stream' },
+        body: ciaDaten
+      });
+      if (!ur.ok) throw new Error(`QR-Helfer hat Upload abgelehnt (HTTP ${ur.status})`);
+      const info = await ur.json();
+      if (!info.url) throw new Error('QR-Helfer lieferte keine WLAN-Adresse.');
+      ui.ciaQrCode.innerHTML = window.QrGen.toSvg(info.url, 240);
+      ui.ciaQrCode.hidden = false;
+      ui.ciaQrUrl.textContent = info.url;
+      ui.ciaQrUrl.hidden = false;
+      ui.ciaQrStatus.textContent = 'Bereit! Auf dem 3DS öffnen: FBI → Remote Install → Scan QR Code';
+      ciaPollStoppen();
+      return true;
+    }
+
+    async function baueUndZeigeCia(romBytes, aktiverModus, zielName) {
+      ciaPollStoppen();
+      setStatus('Erstelle Nintendo-3DS-CIA lokal im Browser …');
+      try {
+        if (!window.CiaBuilder || !window.QrGen) {
+          throw new Error('3DS-Module wurden nicht geladen. Bitte Seite neu laden.');
+        }
+        const tplBytes = await ciaTemplateLaden();
+        const linie = istPort(aktiverModus) ? 'port' : 'v101';
+        const def = window.CiaBuilder.LINE_DEFAULTS[linie];
+        const ciaBytes = await window.CiaBuilder.build(romBytes, tplBytes, def);
+        ciaDaten = ciaBytes;
+        ciaDateiname = `${zielName}.cia`;
+        if (ciaBlobUrl) URL.revokeObjectURL(ciaBlobUrl);
+        ciaBlobUrl = URL.createObjectURL(new Blob([ciaBytes], { type: 'application/octet-stream' }));
+        ui.ciaDownload.href = ciaBlobUrl;
+        ui.ciaDownload.download = ciaDateiname;
+        ui.ciaTidInfo.textContent = `Title ID ${def.titleIdHex} (${def.productCode}): Updates behalten deinen Spielstand.`;
+        ui.ciaPanel.hidden = false;
+        setStatus(`Fertig! 3DS-CIA geprüft und bereit (${versionVon(aktiverModus)}, ${(ciaBytes.length / (1024 * 1024)).toFixed(1)} MB).`, 'good');
+        trackEvent('patch-erfolg', tagVon(aktiverModus));
+        trackEvent('cia-erfolg', tagVon(aktiverModus));
+        trackEvent('erfolg-basis', `${BASIS_VON_MODUS[aktiverModus]}-${tagVon(aktiverModus)}`);
+        const vorher = fehlerAbholen();
+        if (vorher) trackEvent('patch-erfolg-nach-fehler', vorher);
+        try {
+          const ok = await ciaAnHelferSenden();
+          if (!ok) {
+            ciaPollTimer = setInterval(() => {
+              if (ui.ciaPanel.hidden || !ciaDaten) { ciaPollStoppen(); return; }
+              ciaAnHelferSenden().catch(() => {});
+            }, 1500);
+          }
+        } catch (qrErr) {
+          ui.ciaQrStatus.textContent = `QR-Helfer-Hinweis: ${qrErr.message}`;
+          ui.ciaHelperBox.hidden = false;
+        }
+      } catch (err) {
+        setStatus(`3DS-CIA konnte nicht erstellt werden: ${err.message}`, 'bad');
+      }
+    }
+
+    if (ui.formatWahl) {
+      for (const radio of ui.formatWahl.querySelectorAll('input[name=ausgabe]')) {
+        radio.addEventListener('change', () => {
+          ausgabeFormat = radio.value === 'cia' ? 'cia' : 'gba';
+          if (ausgabeFormat !== 'cia') ciaPanelVerbergen();
+          knopfBeschriften();
+        });
+      }
+    }
 
     if (port) {
       ui.ziel.hidden = false;
@@ -312,6 +450,7 @@ async function start() {
       directPatch.href = PATCHES[modus].file;
       directPatch.download = `${PATCHES[modus].outputName}.bps`;
       bpsBeschriften();
+      knopfBeschriften();
     }
 
     // 27.11. (Spieler-Prüfung): Der Direkt-Download nennt, für welche Basis der BPS ist (vorher immer nur „BPS-Patch“,
@@ -467,6 +606,7 @@ async function start() {
         romGrund = null;
         zipKaputt = false;
         hilfeVerbergen();
+        ciaPanelVerbergen();
         trackEvent('rom-gewaehlt');
         ui.fileLabel.textContent = romFile.fileName || ui.fileInput.files[0]?.name || 'ROM ausgewählt';
         ui.fileSubtitle.textContent = 'Basis wird geprüft';
@@ -539,8 +679,16 @@ async function start() {
           throw new Error('Patch-Check fehlgeschlagen');
         }
         setStatus(`Fertig. Ergebnis geprüft (${versionVon(modus)}).`, 'good');
+        if (ausgabeFormat === 'cia' && !istSavefix(modus)) {
+          const romCopy = new Uint8Array(romFile._u8array);
+          const zielName = PATCHES[modus].outputName;
+          const aktiverModus = modus;
+          romFile.save = () => {};
+          setTimeout(() => { baueUndZeigeCia(romCopy, aktiverModus, zielName); }, 0);
+        }
       },
       ondownloadstart() {
+        if (ausgabeFormat === 'cia' && !istSavefix(modus)) return;
         trackEvent('patch-erfolg', tagVon(modus));             // Linie folgt aus dem Tag (port-v… = Port)
         // Basis-ROM je Erfolg (26.11.): „erfolg-basis-<firered|unbound101|port>-<tag>“. Nur die Art der Basis, keine
         // Prüfsumme; der Name beginnt nicht mit „patch-erfolg“, damit statistik.py Erfolge nicht doppelt zählt.

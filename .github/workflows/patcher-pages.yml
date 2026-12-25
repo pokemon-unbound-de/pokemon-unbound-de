@@ -44,16 +44,16 @@ jobs:
         run: python patcher/sync_release.py --check --expect-version "${{ github.event.release.tag_name }}"
       - name: Package site without ROMs or QA files
         run: |
-          if find patcher website -type f \( -iname '*.gba' -o -iname '*.sav' -o -iname '*.ss0' \) | grep -q .; then
-            echo 'STOP: ROM/save found in patcher source'; exit 1
+          if find patcher website -type f \( -iname '*.gba' -o -iname '*.cia' -o -iname '*.sav' -o -iname '*.ss0' \) | grep -q .; then
+            echo 'STOP: ROM/CIA/save found in patcher source'; exit 1
           fi
           # Startadresse = Webseite, Patcher unter /patcher/, alte Adresse /spiel/ leitet weiter
           SITE="$RUNNER_TEMP/patcher-site"
           mkdir -p "$SITE/patcher/assets" "$SITE/spiel/en" "$SITE/spiel/assets"
           cp -R website/. "$SITE/"
-          cp patcher/index.html patcher/style.css patcher/app.js patcher/rom_erkennung.js patcher/rom_kennungen.json patcher/release.json patcher/stats_config.json patcher/ROMPATCHER_LICENSE.txt "$SITE/patcher/"
+          cp patcher/index.html patcher/style.css patcher/app.js patcher/cia_builder.js patcher/qr_gen.js patcher/rom_erkennung.js patcher/rom_kennungen.json patcher/release.json patcher/stats_config.json patcher/ROMPATCHER_LICENSE.txt "$SITE/patcher/"
           cp -R patcher/rom-patcher-js patcher/patches "$SITE/patcher/"
-          cp patcher/assets/aklove_cutout.png "$SITE/patcher/assets/"
+          cp -R patcher/assets/. "$SITE/patcher/assets/"
           # Daten bleiben zusaetzlich am alten Ort, falls jemand sie direkt abruft
           cp patcher/release.json patcher/rom_kennungen.json "$SITE/"
           cp -R patcher/patches "$SITE/"

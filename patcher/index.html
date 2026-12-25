@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="style.css">
   <script defer src="rom-patcher-js/RomPatcher.webapp.js"></script>
   <script defer src="rom_erkennung.js"></script>
+  <script defer src="cia_builder.js"></script>
+  <script defer src="qr_gen.js"></script>
   <script defer src="app.js"></script>
   <script data-goatcounter="https://neviocore.goatcounter.com/count" data-goatcounter-settings='{"no_events":true}' async src="https://gc.zgo.at/count.js" onload="window.flushGoatEvents?.()"></script>
 </head>
@@ -39,6 +41,11 @@
         </fieldset>
         <p class="port-version-hinweis" id="port-version-hinweis" hidden></p>
         <p class="port-hinweis" id="port-hinweis" hidden></p>
+        <fieldset class="ziel format-wahl" id="format-wahl">
+          <legend>Ausgabeformat</legend>
+          <label><input type="radio" name="ausgabe" value="gba" checked> GBA-ROM (.gba) <small>Emulator / Handy / PC</small></label>
+          <label><input type="radio" name="ausgabe" value="cia"> Nintendo 3DS (.cia) <small>Virtual Console · RTC + 3D-Banner</small></label>
+        </fieldset>
         <div class="field-head"><label for="rom-patcher-input-file-rom">Deine ROM</label><span id="field-hint">.gba · FireRed USA Rev 0 oder Unbound EN 1.0.1</span></div>
         <div class="file-wrap"><input type="file" id="rom-patcher-input-file-rom" accept=".gba" disabled><div class="file-face"><span class="file-symbol" aria-hidden="true">+</span><strong id="file-label">Datei auswählen</strong><small id="file-subtitle">FireRed (USA) Rev 0 oder Unbound EN 1.0.1</small></div></div>
         <div class="verify-line" id="verify-line"><span class="verify-icon" aria-hidden="true">●</span><span id="status" role="status" aria-live="polite">Patch wird vorbereitet …</span></div>
@@ -55,6 +62,35 @@
           <p><button type="button" class="hilfe-aktion" id="hilfe-aktion" hidden>Zu 2.x wechseln (für Unbound 2.1.1.1)</button></p>
           <p class="hilfe-links"><a id="hilfe-mail" href="#">Hilfe per E-Mail</a> · <a href="https://discord.gg/fSkhHppgcv" target="_blank" rel="noopener noreferrer">Discord, Kanal #allgemein ↗</a></p>
           <small>Die E-Mail öffnet sich in deinem Mailprogramm mit Fehlergrund, Prüfsumme (MD5) und Browser. Du siehst alles vor dem Senden. Bitte keine ROM anhängen.</small>
+        </div>
+        <div class="cia-panel" id="cia-panel" hidden>
+          <div class="cia-preview">
+            <div class="cia-banner-box"><img src="assets/3ds/banner_preview.png" alt="Transparentes 3DS-Banner Pokémon Unbound Deutsche Version" width="256" height="128"></div>
+            <div class="cia-meta">
+              <img class="cia-icon" src="assets/3ds/icon_48x48.png" alt="3DS-Icon Pokémon Unbound" width="48" height="48">
+              <div>
+                <strong>Pokémon Unbound Deutsche Version</strong>
+                <small>Publisher: Nintendo, Skeli, NevioCore</small>
+                <small id="cia-tid-info">Feste Title ID: spätere Updates behalten deinen Spielstand.</small>
+              </div>
+            </div>
+          </div>
+          <a class="cia-download" id="cia-download" href="#" download>CIA-Datei speichern</a>
+          <div class="cia-qr-wrap" id="cia-qr-wrap">
+            <h3>Direkt per FBI-QR-Code installieren</h3>
+            <p class="cia-qr-status" id="cia-qr-status">Suche lokalen Heim-WLAN-QR-Helfer …</p>
+            <div class="cia-qr-code" id="cia-qr-code" hidden></div>
+            <code class="cia-qr-url" id="cia-qr-url" hidden></code>
+            <div class="cia-helper-box" id="cia-helper-box" hidden>
+              <p>Der Browser darf aus Sicherheitsgründen keinen eigenen WLAN-Server öffnen. Starte einmal den kleinen lokalen Helfer (ohne Installation, ohne Admin-Rechte), dann erscheint der QR-Code hier sofort automatisch:</p>
+              <div class="cia-helper-links">
+                <a href="assets/3ds/3DS-QR-Helfer.cmd" download="3DS-QR-Helfer.cmd">Windows: 3DS-QR-Helfer.cmd</a>
+                <a href="assets/3ds/3ds-qr-helfer.command" download="3ds-qr-helfer.command">macOS / Linux: 3ds-qr-helfer.command</a>
+              </div>
+              <small>Auf dem 3DS danach: <b>FBI → Remote Install → Scan QR Code</b>. Alternativ kannst du die CIA-Datei oben herunterladen und per SD-Karte (/cias/) oder FTPD installieren.</small>
+            </div>
+            <p class="cia-warn">Dieser QR-Code funktioniert nur in deinem eigenen Heim-WLAN. Deine ROM und CIA werden nicht auf unseren Server hochgeladen. Bitte verbreite den QR-Code und die CIA-Datei nicht weiter, da sie urheberrechtlich geschütztes Material deiner eigenen ROM enthalten.</p>
+          </div>
         </div>
       </div>
       <p class="footnote" id="footnote-basis">Du benötigst eine eigene legale Sicherung: FireRed (USA) Rev 0 oder Pokémon Unbound (EN) 1.0.1. Nicht passend: FireRed Rev 1, die deutsche Feuerrote Edition, BlattGrün, Unbound 2.x oder eine schon gepatchte deutsche ROM.</p>
