@@ -32,7 +32,7 @@ const ui = {
   ciaHelperBox: document.getElementById('cia-helper-box')
 };
 const QR_HELPER_BASE = 'http://127.0.0.1:18765';
-const CIA_TEMPLATE_URL = 'assets/3ds/cia_template.bin';
+const CIA_TEMPLATE_URL = 'assets/3ds/cia_template.bin?v=3';
 const HILFE_ADRESSE = 'neviocore@pokemonunboundde.studio';
 const GITHUB_FRIST_MS = 5000;   // Frist für den GitHub-Abgleich beim Start (28.11.)
 // Gründe ohne exakte Prüfsumme: dafür nur Größenklasse und Spielcode-Familie zählen, keine Prüfsumme (25.11.: keine fremden Hashes)
