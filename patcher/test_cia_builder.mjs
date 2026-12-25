@@ -13,11 +13,12 @@ const sha256 = u8 => crypto.createHash('sha256').update(u8).digest();
 const eqBytes = (a, b) => Buffer.from(a).equals(Buffer.from(b));
 const align64 = x => Math.ceil(x / 64) * 64;
 
+function readU16BE(u8, off) { return new DataView(u8.buffer, u8.byteOffset, u8.byteLength).getUint16(off, false); }
 function readU32LE(u8, off) { return new DataView(u8.buffer, u8.byteOffset, u8.byteLength).getUint32(off, true); }
 function readU64LE(u8, off) { return new DataView(u8.buffer, u8.byteOffset, u8.byteLength).getBigUint64(off, true); }
 function readU64BE(u8, off) { return new DataView(u8.buffer, u8.byteOffset, u8.byteLength).getBigUint64(off, false); }
 
-async function verifyCia(cia, expectedTidHex, expectedPc) {
+async function verifyCia(cia, expectedTidHex, expectedTicketIdHex, expectedVer, expectedPc) {
   const tid = BigInt('0x' + expectedTidHex);
   const hdrSz = readU32LE(cia, 0);
   const certSz = readU32LE(cia, 8);
@@ -33,7 +34,10 @@ async function verifyCia(cia, expectedTidHex, expectedPc) {
   const cxi = cia.subarray(off, off + contentSz); off += align64(contentSz);
   const meta = cia.subarray(off, off + metaSz);
 
-  // 7 Title IDs
+  // 7 Title IDs + unique Ticket ID + Title Version
+  assert.equal(readU64BE(tik, 0x1d0), BigInt('0x' + expectedTicketIdHex), 'Ticket ID');
+  assert.equal(readU16BE(tik, 0x1e6), expectedVer, 'Ticket Title Version');
+  assert.equal(readU16BE(tmd, 0x1dc), expectedVer, 'TMD Title Version');
   assert.equal(readU64BE(tik, 0x1dc), tid, 'Ticket TID');
   assert.equal(readU64BE(tmd, 0x18c), tid, 'TMD TID');
   assert.equal(readU64LE(cxi, 0x108), tid, 'NCCH PartitionID');
@@ -99,11 +103,14 @@ const fakeRom = new Uint8Array(32 * 1024 * 1024);
 for (let i = 0; i < fakeRom.length; i += 4096) fakeRom[i] = (i >>> 12) & 0xff;
 
 const tpl = CiaBuilder.parseTemplate(tplBytes);
+const testVersions = { port: ['v2.1.4', 2068], v101: ['v1.1.4', 1044] };
 for (const key of ['port', 'v101']) {
   const def = CiaBuilder.LINE_DEFAULTS[key];
-  const cia = await CiaBuilder.build(fakeRom, tpl, def);
-  await verifyCia(cia, def.titleIdHex, def.productCode);
-  console.log(`OK  CIA ${key}: ${def.titleIdHex} / ${def.productCode} (${cia.length} bytes, 11/11 SHA-256 + 7/7 TID)`);
+  const [verStr, verNum] = testVersions[key];
+  assert.equal(CiaBuilder.parseVersionNum(verStr), verNum, `parseVersionNum(${verStr})`);
+  const cia = await CiaBuilder.build(fakeRom, tpl, Object.assign({}, def, { version: verStr }));
+  await verifyCia(cia, def.titleIdHex, def.ticketIdHex, verNum, def.productCode);
+  console.log(`OK  CIA ${key}: ${def.titleIdHex} / tik=${def.ticketIdHex} / ver=${verNum} (${verStr}) / ${def.productCode} (${cia.length} bytes, 11/11 SHA-256 + 7/7 TID)`);
 }
 
 // QR-Code Test

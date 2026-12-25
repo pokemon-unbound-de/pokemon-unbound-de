@@ -300,7 +300,11 @@ async function start() {
         const tplBytes = await ciaTemplateLaden();
         const linie = istPort(aktiverModus) ? 'port' : 'v101';
         const def = window.CiaBuilder.LINE_DEFAULTS[linie];
-        const ciaBytes = await window.CiaBuilder.build(romBytes, tplBytes, def);
+        const ciaBytes = await window.CiaBuilder.build(
+          romBytes,
+          tplBytes,
+          Object.assign({}, def, { version: versionVon(aktiverModus) })
+        );
         ciaDaten = ciaBytes;
         ciaDateiname = `${zielName}.cia`;
         if (ciaBlobUrl) URL.revokeObjectURL(ciaBlobUrl);
