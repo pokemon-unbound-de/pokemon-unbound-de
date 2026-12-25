@@ -76,7 +76,13 @@ async function verifyCia(cia, expectedTidHex, expectedPc) {
   // Magic checks
   assert.equal(Buffer.from(files.banner.subarray(0, 4)).toString('ascii'), 'CBMD', 'CBMD magic');
   const cwavOff = readU32LE(files.banner, 0x84);
-  assert.equal(Buffer.from(files.banner.subarray(cwavOff, cwavOff + 4)).toString('ascii'), 'CWAV', 'CWAV magic');
+  const cwav = files.banner.subarray(cwavOff);
+  assert.equal(Buffer.from(cwav.subarray(0, 4)).toString('ascii'), 'CWAV', 'CWAV magic');
+  assert.equal(Buffer.from(cwav.subarray(0x40, 0x44)).toString('ascii'), 'INFO', 'CWAV INFO magic');
+  assert.equal(cwav[0x48], 1, 'CWAV encoding PCM16');
+  assert.equal(readU32LE(cwav, 0x4c), 22050, 'CWAV sample rate 22050');
+  assert.equal(readU32LE(cwav, 0x5c), 2, 'CWAV stereo channel count');
+  assert.equal(Buffer.from(cwav.subarray(0xa0, 0xa4)).toString('ascii'), 'DATA', 'CWAV DATA magic');
   assert.equal(Buffer.from(files.icon.subarray(0, 4)).toString('ascii'), 'SMDH', 'SMDH magic');
   const pub = Buffer.from(files.icon.subarray(8 + 0x180, 8 + 0x200)).toString('utf16le').replace(/\0+$/, '');
   assert.equal(pub, 'Nintendo, Skeli, NevioCore', 'SMDH Publisher');
