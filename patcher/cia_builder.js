@@ -22,12 +22,14 @@
 
   const LINE_DEFAULTS = {
     'port': {
-      titleIdHex: '0004000000DE2000',
+      titleIdHex: '0004000000DE2100',
+      ticketIdHex: '0004DE2100000001',
       productCode: 'AGB-P-UB2D',
       label: 'Linie 2.x (Unbound 2.1.1.1)'
     },
     'v101': {
-      titleIdHex: '0004000000DE1000',
+      titleIdHex: '0004000000DE1100',
+      ticketIdHex: '0004DE1100000001',
       productCode: 'AGB-P-UB1D',
       label: 'Linie 1.x (Unbound 1.0.1)'
     }
@@ -64,12 +66,26 @@
     }
   }
 
+  function writeU16BE(arr, off, val) {
+    arr[off] = (val >>> 8) & 0xff;
+    arr[off + 1] = val & 0xff;
+  }
+
   function writeU64BE(arr, off, bigVal) {
     let v = BigInt(bigVal);
     for (let i = 7; i >= 0; i--) {
       arr[off + i] = Number(v & 0xffn);
       v >>= 8n;
     }
+  }
+
+  function parseVersionNum(versionStr) {
+    const m = String(versionStr || '').match(/(\d+)\.(\d+)(?:\.(\d+))?/);
+    if (!m) return 1;
+    const major = Math.min(63, parseInt(m[1], 10));
+    const minor = Math.min(63, parseInt(m[2], 10));
+    const patch = Math.min(15, m[3] ? parseInt(m[3], 10) : 0);
+    return (major << 10) | (minor << 4) | patch;
   }
 
   function parseTitleId(hex) {
@@ -164,6 +180,10 @@
       : (templateBytes && templateBytes.cia_hdr ? templateBytes : parseTemplate(new Uint8Array(templateBytes)));
 
     const titleId = parseTitleId(options.titleIdHex || LINE_DEFAULTS.port.titleIdHex);
+    const ticketId = parseTitleId(options.ticketIdHex || LINE_DEFAULTS.port.ticketIdHex);
+    const titleVersion = Number.isInteger(options.titleVersion)
+      ? (options.titleVersion & 0xffff)
+      : parseVersionNum(options.version);
     const productCode = String(options.productCode || LINE_DEFAULTS.port.productCode);
     if (productCode.length > 16) {
       throw new Error('Product Code darf maximal 16 Zeichen lang sein.');
@@ -218,13 +238,16 @@
     cxi.set(exefs, exefsOff);
     cxi.set(tpl.romfs, romfsOff);
 
-    // Patch Ticket Title ID (BE)
+    // Patch Ticket ID, Title ID, and Title Version (BE)
     const tik = new Uint8Array(tpl.tik);
+    writeU64BE(tik, 0x1d0, ticketId);
     writeU64BE(tik, 0x1dc, titleId);
+    writeU16BE(tik, 0x1e6, titleVersion);
 
-    // Patch TMD Title ID, CCR, CIR0, and Header hash
+    // Patch TMD Title ID, Title Version, CCR, CIR0, and Header hash
     const tmd = new Uint8Array(tpl.tmd);
     writeU64BE(tmd, 0x18c, titleId);
+    writeU16BE(tmd, 0x1dc, titleVersion);
     writeU64BE(tmd, 0xb0c, cxi.length);
     tmd.set(await sha256(cxi), 0xb14);
     const ccr = tmd.subarray(0xb04, 0xb34);
@@ -256,6 +279,7 @@
 
   return {
     LINE_DEFAULTS,
+    parseVersionNum,
     parseTemplate,
     build
   };
