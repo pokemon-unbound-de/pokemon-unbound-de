@@ -30,6 +30,7 @@ playtest/*.gbc
 *.7z
 *.rar
 *.bin
+!patcher/assets/3ds/cia_template.bin
 releases/
 dist/
 build/
