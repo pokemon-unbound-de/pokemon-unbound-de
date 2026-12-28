@@ -235,13 +235,13 @@ Pokémon Unbound ist ein Spiel von **Skeli** und Team. Deutsche Fan-Übersetzung
 <details>
 <summary>Meilensteine und Mitmachen</summary>
 
-<!-- MEILENSTEINE:START (automatisch, Stand 23.12.2026) -->
+<!-- MEILENSTEINE:START (automatisch, Stand 28.12.2026) -->
 ## Meilensteine
 
 | Schritt | Stand |
 |---|---|
-| v2.1.4 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (23.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
-| v1.1.4 für Unbound 1.0.1 | ✔ veröffentlicht, final |
+| v2.1.5 für Unbound 2.1.1.1 (aktuell) | ✔ veröffentlicht (28.12.2026), final · v2.0.0 bleibt für Online auf linkcable.app wählbar |
+| v1.1.5 für Unbound 1.0.1 | ✔ veröffentlicht, final |
 | Pokédex-Einträge offiziell (#117) | ✔ für Unbound 2.1.1.1: 676 von 994, für Unbound 1.0.1: 661 von 901 aus den offiziellen Spielen |
 | Legacy-Einstellung (Originalnamen) | ✔ in v2.1.0 und v1.1.0 |
 
