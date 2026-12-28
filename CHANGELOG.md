@@ -1,5 +1,109 @@
 # Pokémon Unbound auf Deutsch: Änderungsprotokoll
 
+## v2.1.5 / v1.1.5 (2026-12-28)
+
+Kleines Sammel-Update für beide Linien. Deine Spielstände bleiben gültig. **Sichere sie trotzdem vor dem Update.** Welche Version du spielst, steht unten rechts im Titelbild.
+
+- **Briefe schreiben:** Die Knöpfe sind deutsch statt „GROUP MODE“, „DELETE“ und „CANCEL“, viele Wörter sind verbessert, und die Listen folgen dem deutschen Alphabet.
+- **Heilen:** Im Pokémon-Center und bei anderen Helfern heißt es jetzt „dein Team“. Das stimmt bei einem Pokémon genauso wie bei sechs.
+- **Trainerinnen:** „Ass-Trainerin Monika“, „PKMN-Hüterin Ljuba“, „Seherin Leonie“: Das Spiel achtet jetzt bei jedem Gegner selbst auf die richtige Form.
+- **Ivoria:** Sie heißt jetzt „Licht-Vögtin“ und „Schattenvögtin“.
+- **Trainernamen:** Namen, die nicht zum Bild passten, sind berichtigt, etwa „Wanderer Finn“ statt „Wanderin Ulrike“.
+- **Diebe und Eva:** Aus „Dieb Hedda“ und „Dieb Gül“ werden „Jesko“ und „Milan“, und Züchterin Eva heißt in jedem Rückkampf „Eva“.
+- **Zwillinge:** „Zwillingspaar Mayo & May fordert dich heraus“, damit stimmen auch die übrigen Kampfmeldungen.
+- **Attacken:** „Turbotempo“ statt „Extremespeed“, „Dampfschwall“ statt „Dampfpumpe“, „Umwandlung 2“ statt „Umwandlung2“. In Linie 1.x heißen die Icognito-Formen jetzt auch so.
+- **Dynamax-Raids:** Der Text vor dem Fangen verschwindet nicht mehr hinter der Auswahl. In Linie 1.x steht dort jetzt „Fangen“ und „Ende“.
+- **Teamauswahl:** „ERSTES, ZWEITES, DRITTES“ statt „ERSTE, ZWEITE, DRITTE“.
+- **Power-Quiz:** „Grün“ mit ü zählt als richtige Antwort, in Linie 1.x auch „dritte“. Der Hinweis zum KBT-Schnellweg passt jetzt zur Antwort.
+- **Namensfeld:** „Flambirex-Boss“ läuft nicht mehr hinter „Ja / Nein“.
+- **Glibunkel-Show:** Die Ansagen in Polderdorf sind jetzt richtiges Deutsch.
+- **Tonoptionen:** „Bonus: Zyrus“ statt „Cyrus“ in Linie 2.x, „Arena“ statt „Gym“ in Linie 1.x.
+
+### Vorher und nachher
+
+**Brief schreiben: Menü ganz auf Deutsch**
+
+![Brief schreiben: Menü ganz auf Deutsch, Bild 1](docs/releases/v2.1.5/bilder/H4BRIEF_1.png)
+![Brief schreiben: Menü ganz auf Deutsch, Bild 2](docs/releases/v2.1.5/bilder/H4BRIEF_2.png)
+![Brief schreiben: Menü ganz auf Deutsch, Bild 3](docs/releases/v2.1.5/bilder/H4BRIEF_3.png)
+![Brief schreiben: Menü ganz auf Deutsch, Bild 4](docs/releases/v2.1.5/bilder/H4BRIEF_4.png)
+
+**Pokémon-Center: „dein Team“ statt „dein Pokémon“**
+
+![Pokémon-Center: „dein Team“ statt „dein Pokémon“, Bild 1](docs/releases/v2.1.5/bilder/H4CENTER_1.png)
+![Pokémon-Center: „dein Team“ statt „dein Pokémon“, Bild 2](docs/releases/v2.1.5/bilder/H4CENTER_2.png)
+![Pokémon-Center: „dein Team“ statt „dein Pokémon“, Bild 3](docs/releases/v2.1.5/bilder/H4CENTER_3.png)
+
+**Trainerinnen heißen jetzt auch so**
+
+![Trainerinnen heißen jetzt auch so, Bild 1](docs/releases/v2.1.5/bilder/H4TRAINERIN_1.png)
+![Trainerinnen heißen jetzt auch so, Bild 2](docs/releases/v2.1.5/bilder/H4TRAINERIN_2.png)
+![Trainerinnen heißen jetzt auch so, Bild 3](docs/releases/v2.1.5/bilder/H4TRAINERIN_3.png)
+![Trainerinnen heißen jetzt auch so, Bild 4](docs/releases/v2.1.5/bilder/H4TRAINERIN_4.png)
+![Trainerinnen heißen jetzt auch so, Bild 5](docs/releases/v2.1.5/bilder/H4TRAINERIN_5.png)
+
+**Ivoria ist eine Vögtin**
+
+![Ivoria ist eine Vögtin, Bild 1](docs/releases/v2.1.5/bilder/H4IVORIA_1.png)
+![Ivoria ist eine Vögtin, Bild 2](docs/releases/v2.1.5/bilder/H4IVORIA_2.png)
+
+**Name und Trainerbild passen zusammen**
+
+![Name und Trainerbild passen zusammen, Bild 1](docs/releases/v2.1.5/bilder/H4NAMEN_1.png)
+![Name und Trainerbild passen zusammen, Bild 2](docs/releases/v2.1.5/bilder/H4NAMEN_2.png)
+![Name und Trainerbild passen zusammen, Bild 3](docs/releases/v2.1.5/bilder/H4NAMEN_3.png)
+![Name und Trainerbild passen zusammen, Bild 4](docs/releases/v2.1.5/bilder/H4NAMEN_4.png)
+
+**Zwei Diebe und Züchterin Eva**
+
+![Zwei Diebe und Züchterin Eva, Bild 1](docs/releases/v2.1.5/bilder/H4DIEBE_1.png)
+![Zwei Diebe und Züchterin Eva, Bild 2](docs/releases/v2.1.5/bilder/H4DIEBE_2.png)
+![Zwei Diebe und Züchterin Eva, Bild 3](docs/releases/v2.1.5/bilder/H4DIEBE_3.png)
+
+**„Zwillingspaar … fordert dich heraus“**
+
+![„Zwillingspaar … fordert dich heraus“, Bild 1](docs/releases/v2.1.5/bilder/H4ZWILLINGE_1.png)
+![„Zwillingspaar … fordert dich heraus“, Bild 2](docs/releases/v2.1.5/bilder/H4ZWILLINGE_2.png)
+
+**„Turbotempo“ und weitere offizielle Namen**
+
+![„Turbotempo“ und weitere offizielle Namen, Bild 1](docs/releases/v2.1.5/bilder/H4TURBOTEMPO_1.png)
+![„Turbotempo“ und weitere offizielle Namen, Bild 2](docs/releases/v2.1.5/bilder/H4TURBOTEMPO_2.png)
+![„Turbotempo“ und weitere offizielle Namen, Bild 3](docs/releases/v2.1.5/bilder/H4TURBOTEMPO_3.png)
+![„Turbotempo“ und weitere offizielle Namen, Bild 4](docs/releases/v2.1.5/bilder/H4TURBOTEMPO_4.png)
+![„Turbotempo“ und weitere offizielle Namen, Bild 5](docs/releases/v2.1.5/bilder/H4TURBOTEMPO_5.png)
+
+**Dynamax-Raid: Text ist wieder ganz zu lesen**
+
+![Dynamax-Raid: Text ist wieder ganz zu lesen, Bild 1](docs/releases/v2.1.5/bilder/H4RAID_1.png)
+![Dynamax-Raid: Text ist wieder ganz zu lesen, Bild 2](docs/releases/v2.1.5/bilder/H4RAID_2.png)
+
+**Teamauswahl: „ERSTES, ZWEITES, DRITTES“**
+
+![Teamauswahl: „ERSTES, ZWEITES, DRITTES“, Bild 1](docs/releases/v2.1.5/bilder/H4TEAM_1.png)
+![Teamauswahl: „ERSTES, ZWEITES, DRITTES“, Bild 2](docs/releases/v2.1.5/bilder/H4TEAM_2.png)
+
+**Power-Quiz: „Grün“ und „dritte“ zählen**
+
+![Power-Quiz: „Grün“ und „dritte“ zählen, Bild 1](docs/releases/v2.1.5/bilder/H4QUIZ_1.png)
+![Power-Quiz: „Grün“ und „dritte“ zählen, Bild 2](docs/releases/v2.1.5/bilder/H4QUIZ_2.png)
+![Power-Quiz: „Grün“ und „dritte“ zählen, Bild 3](docs/releases/v2.1.5/bilder/H4QUIZ_3.png)
+![Power-Quiz: „Grün“ und „dritte“ zählen, Bild 4](docs/releases/v2.1.5/bilder/H4QUIZ_4.png)
+
+**Namensfeld beim Flambirex-Boss**
+
+![Namensfeld beim Flambirex-Boss, Bild 1](docs/releases/v2.1.5/bilder/H4BOSS_1.png)
+
+**Glibunkel-Show in Polderdorf**
+
+![Glibunkel-Show in Polderdorf, Bild 1](docs/releases/v2.1.5/bilder/H4GLIBUNKEL_1.png)
+![Glibunkel-Show in Polderdorf, Bild 2](docs/releases/v2.1.5/bilder/H4GLIBUNKEL_2.png)
+
+**Tonoptionen: „Zyrus“ und „Arena“**
+
+![Tonoptionen: „Zyrus“ und „Arena“, Bild 1](docs/releases/v2.1.5/bilder/H4TON_1.png)
+![Tonoptionen: „Zyrus“ und „Arena“, Bild 2](docs/releases/v2.1.5/bilder/H4TON_2.png)
+
 ## v2.1.4 / v1.1.4 (2026-12-23)
 
 Pokémon Unbound ist ein Spiel von Skeli; dies ist eine inoffizielle Fan-Übersetzung.
